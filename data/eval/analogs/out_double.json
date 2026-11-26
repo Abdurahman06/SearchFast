@@ -1,0 +1,213 @@
+{
+ "annotator": "ai-analog-annotator-4",
+ "labels": {
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+   "l": "yes",
+   "r": "8 Мп, 2.8 мм, уличная, PoE; корпус цилиндр"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSN201": {
+   "l": "no",
+   "r": "1.3 Мп ниже 2 Мп, объектив 4 мм"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSI214": {
+   "l": "no",
+   "r": "внутренняя камера, оригинал уличный"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSN211": {
+   "l": "no",
+   "r": "1.3 Мп ниже 2 Мп"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+   "l": "no",
+   "r": "внутренняя Wi-Fi поворотная, без улицы и PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+   "l": "partial",
+   "r": "2 Мп уличная PoE, но объектив 3.6 мм"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+   "l": "yes",
+   "r": "8 Мп, 2.8 мм, уличная турель с PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hikvision:DS2CD2T83G24I": {
+   "l": "yes",
+   "r": "8 Мп, 2.8 мм, уличная, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+   "l": "yes",
+   "r": "4 Мп, 2.8 мм, уличная, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+   "l": "yes",
+   "r": "2 Мп, 2.8 мм, уличная турель с PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:IPCT020": {
+   "l": "yes",
+   "r": "2 Мп, 2.8 мм, IP67, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "l": "no",
+   "r": "внутренняя Wi-Fi камера, без PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:28MM": {
+   "l": "unclear",
+   "r": "8 Мп, 2.8 мм, PoE; уличное исполнение не подтверждено"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hikvision:DS2CD2043G2IU": {
+   "l": "partial",
+   "r": "4 Мп уличная PoE, но объектив 4 мм"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:2812MM": {
+   "l": "yes",
+   "r": "4 Мп, вариофокал 2.8-12 покрывает 2.8, уличная"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+   "l": "no",
+   "r": "нет Wi-Fi и поворота, проводная фиксированная"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2322WDI": {
+   "l": "no",
+   "r": "2 Мп, проводная фиксированная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hiwatch:IPCT020": {
+   "l": "no",
+   "r": "2 Мп, проводная фиксированная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:activecam:ACD7121IR1": {
+   "l": "no",
+   "r": "2 Мп, проводная PoE, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2047G2LU": {
+   "l": "no",
+   "r": "проводная фиксированная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2043G2IU": {
+   "l": "no",
+   "r": "проводная фиксированная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+   "l": "yes",
+   "r": "4 Мп Wi-Fi поворотная внутренняя, аудио, microSD"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hiwatch:DSI400": {
+   "l": "no",
+   "r": "проводная фиксированная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "l": "partial",
+   "r": "3 Мп Wi-Fi, но без поворотного механизма"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+   "l": "no",
+   "r": "программное обеспечение, не камера"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+   "l": "no",
+   "r": "двухволоконный LX 1310, оригинал одноволоконный WDM"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:tp-link:TLSM331T": {
+   "l": "no",
+   "r": "медный RJ45-модуль вместо оптического"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:snr:SNRSFPW5320": {
+   "l": "no",
+   "r": "зеркальная пара Tx1550/Rx1310"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+   "l": "no",
+   "r": "медный RJ45-модуль вместо оптического"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:tp-link:TLSM321B2": {
+   "l": "no",
+   "r": "зеркальный BiDi Tx1550/Rx1310, 2 км"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+   "l": "no",
+   "r": "медный RJ45-модуль вместо оптического"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+   "l": "no",
+   "r": "медный SFP+ 10G RJ45, не оптика"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PMEB2A": {
+   "l": "partial",
+   "r": "24 PoE, 193 Вт, управляемый; стоечный 24-портовый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tp-link:RJ45SFP": {
+   "l": "no",
+   "r": "порты 10/100, оригинал гигабитный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PF5A": {
+   "l": "partial",
+   "r": "24 PoE, 193 Вт, настраиваемый L2; стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS1026MPA1A": {
+   "l": "no",
+   "r": "неуправляемый, оригинал с облачным управлением"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110010MPPV2A3A": {
+   "l": "yes",
+   "r": "8GE PoE, 2 SFP, 242 Вт, smart L2"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer": {
+   "l": "no",
+   "r": "неуправляемый, оригинал управляемый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:keenetic:KN4710": {
+   "l": "no",
+   "r": "неуправляемый, бюджет 120 Вт меньше 150"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tenda:TEF1109P8102W": {
+   "l": "no",
+   "r": "порты 10/100, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer": {
+   "l": "no",
+   "r": "порты доступа 10/100, оригинал гигабитный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPMEB3A": {
+   "l": "partial",
+   "r": "48 PoE, 740 Вт, управляемый; стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:dahua:DHSG1005LP": {
+   "l": "no",
+   "r": "5 портов, бюджет 36 Вт, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:ST3116P": {
+   "l": "no",
+   "r": "10/100 без PoE, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052PMEB1A": {
+   "l": "partial",
+   "r": "24 PoE-порта, 193 Вт, управляемый; стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:P106C": {
+   "l": "no",
+   "r": "10/100, 4 PoE, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:P116GH": {
+   "l": "no",
+   "r": "PoE-порты 10/100, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+   "l": "no",
+   "r": "5 портов, 4 PoE, бюджет 65 Вт"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+   "l": "yes",
+   "r": "8GE PoE bt, 2 SFP, 242 Вт, smart L2"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPE2A": {
+   "l": "partial",
+   "r": "48 PoE, 740 Вт, настраиваемый; стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110018PV2A": {
+   "l": "no",
+   "r": "бюджет PoE 130 Вт меньше 150 Вт"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tp-link:TLSG3452XP": {
+   "l": "partial",
+   "r": "48 PoE+, 500 Вт, управляемый; стоечный"
+  }
+ }
+}

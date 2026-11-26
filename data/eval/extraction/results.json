@@ -1,0 +1,901 @@
+{
+ "text": {
+  "micro": {
+   "precision": 0.9780775716694773,
+   "recall": 0.7774798927613941,
+   "f1": 0.8663181478715459,
+   "tp": 580,
+   "fp": 13,
+   "fn": 166
+  },
+  "macro_f1": 0.7288708841428094,
+  "by_category": {
+   "cable.twisted_pair": {
+    "precision": 1.0,
+    "recall": 0.9615384615384616,
+    "f1": 0.9803921568627451,
+    "tp": 50,
+    "fp": 0,
+    "fn": 2
+   },
+   "cctv.ip_camera": {
+    "precision": 0.9939393939393939,
+    "recall": 0.9010989010989011,
+    "f1": 0.9452449567723342,
+    "tp": 164,
+    "fp": 1,
+    "fn": 18
+   },
+   "cctv.nvr": {
+    "precision": 0.8947368421052632,
+    "recall": 0.5151515151515151,
+    "f1": 0.6538461538461537,
+    "tp": 34,
+    "fp": 4,
+    "fn": 32
+   },
+   "net.sfp": {
+    "precision": 1.0,
+    "recall": 0.5882352941176471,
+    "f1": 0.7407407407407407,
+    "tp": 20,
+    "fp": 0,
+    "fn": 14
+   },
+   "net.switch": {
+    "precision": 0.950920245398773,
+    "recall": 0.6888888888888889,
+    "f1": 0.7989690721649484,
+    "tp": 155,
+    "fp": 8,
+    "fn": 70
+   },
+   "storage.hdd": {
+    "precision": 1.0,
+    "recall": 0.839572192513369,
+    "f1": 0.9127906976744187,
+    "tp": 157,
+    "fp": 0,
+    "fn": 30
+   }
+  },
+  "by_attribute": {
+   "cable.twisted_pair.cable_cat": {
+    "precision": 1.0,
+    "recall": 0.8571428571428571,
+    "f1": 0.923076923076923,
+    "tp": 12,
+    "fp": 0,
+    "fn": 2
+   },
+   "cable.twisted_pair.conductor": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "cable.twisted_pair.pack_length": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "cable.twisted_pair.shielding": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.ip_camera.camera_form": {
+    "precision": 1.0,
+    "recall": 0.7777777777777778,
+    "f1": 0.8750000000000001,
+    "tp": 14,
+    "fp": 0,
+    "fn": 4
+   },
+   "cctv.ip_camera.focal_length": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 38,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.ip_camera.ip_rating": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 17,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.ip_camera.ir_range": {
+    "precision": 1.0,
+    "recall": 0.65,
+    "f1": 0.787878787878788,
+    "tp": 13,
+    "fp": 0,
+    "fn": 7
+   },
+   "cctv.ip_camera.onvif": {
+    "precision": 0.9230769230769231,
+    "recall": 1.0,
+    "f1": 0.9600000000000001,
+    "tp": 12,
+    "fp": 1,
+    "fn": 0
+   },
+   "cctv.ip_camera.poe_standard": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.ip_camera.power_consumption": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1
+   },
+   "cctv.ip_camera.resolution_mp": {
+    "precision": 1.0,
+    "recall": 0.8275862068965517,
+    "f1": 0.9056603773584906,
+    "tp": 24,
+    "fp": 0,
+    "fn": 5
+   },
+   "cctv.ip_camera.supply_voltage": {
+    "precision": 1.0,
+    "recall": 0.95,
+    "f1": 0.9743589743589743,
+    "tp": 19,
+    "fp": 0,
+    "fn": 1
+   },
+   "cctv.ip_camera.video_codec": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 17,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.nvr.channels": {
+    "precision": 0.875,
+    "recall": 0.5833333333333334,
+    "f1": 0.7000000000000001,
+    "tp": 7,
+    "fp": 1,
+    "fn": 5
+   },
+   "cctv.nvr.hdd_bays": {
+    "precision": 1.0,
+    "recall": 0.3,
+    "f1": 0.4615384615384615,
+    "tp": 3,
+    "fp": 0,
+    "fn": 7
+   },
+   "cctv.nvr.hdd_max_capacity": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.nvr.incoming_bitrate": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 10
+   },
+   "cctv.nvr.onvif": {
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "f1": 0.9411764705882353,
+    "tp": 8,
+    "fp": 1,
+    "fn": 0
+   },
+   "cctv.nvr.poe_ports": {
+    "precision": 1.0,
+    "recall": 0.1111111111111111,
+    "f1": 0.19999999999999998,
+    "tp": 1,
+    "fp": 0,
+    "fn": 8
+   },
+   "cctv.nvr.video_codec": {
+    "precision": 0.8181818181818182,
+    "recall": 0.8181818181818182,
+    "f1": 0.8181818181818182,
+    "tp": 9,
+    "fp": 2,
+    "fn": 2
+   },
+   "net.sfp.bidi": {
+    "precision": 1.0,
+    "recall": 0.75,
+    "f1": 0.8571428571428571,
+    "tp": 3,
+    "fp": 0,
+    "fn": 1
+   },
+   "net.sfp.connector": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1
+   },
+   "net.sfp.data_rate": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2
+   },
+   "net.sfp.ddm": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.sfp.fiber_mode": {
+    "precision": 1.0,
+    "recall": 0.25,
+    "f1": 0.4,
+    "tp": 1,
+    "fp": 0,
+    "fn": 3
+   },
+   "net.sfp.reach": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.sfp.sfp_form": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 10,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.sfp.temp_range": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.sfp.vendor_coding": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 3
+   },
+   "net.sfp.wavelength_rx": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2
+   },
+   "net.sfp.wavelength_tx": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "tp": 2,
+    "fp": 0,
+    "fn": 2
+   },
+   "net.switch.form_factor_net": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 28,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.switch.managed": {
+    "precision": 0.9714285714285714,
+    "recall": 0.9444444444444444,
+    "f1": 0.9577464788732395,
+    "tp": 34,
+    "fp": 1,
+    "fn": 2
+   },
+   "net.switch.mtbf": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.switch.poe_budget": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.switch.poe_ports": {
+    "precision": 0.8571428571428571,
+    "recall": 0.46153846153846156,
+    "f1": 0.6,
+    "tp": 6,
+    "fp": 1,
+    "fn": 7
+   },
+   "net.switch.poe_standard": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333,
+    "tp": 7,
+    "fp": 0,
+    "fn": 1
+   },
+   "net.switch.port_speed_max": {
+    "precision": 0.9473684210526315,
+    "recall": 0.782608695652174,
+    "f1": 0.8571428571428571,
+    "tp": 36,
+    "fp": 2,
+    "fn": 10
+   },
+   "net.switch.ports_rj45": {
+    "precision": 0.8823529411764706,
+    "recall": 0.75,
+    "f1": 0.8108108108108107,
+    "tp": 30,
+    "fp": 4,
+    "fn": 10
+   },
+   "net.switch.ports_sfp": {
+    "precision": 1.0,
+    "recall": 0.18421052631578946,
+    "f1": 0.3111111111111111,
+    "tp": 7,
+    "fp": 0,
+    "fn": 31
+   },
+   "net.switch.power_consumption": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1
+   },
+   "net.switch.uplink_speed": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 8
+   },
+   "storage.hdd.capacity": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 40,
+    "fp": 0,
+    "fn": 0
+   },
+   "storage.hdd.disk_form": {
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333,
+    "tp": 28,
+    "fp": 0,
+    "fn": 4
+   },
+   "storage.hdd.disk_interface": {
+    "precision": 1.0,
+    "recall": 0.7567567567567568,
+    "f1": 0.8615384615384616,
+    "tp": 28,
+    "fp": 0,
+    "fn": 9
+   },
+   "storage.hdd.rpm": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 38,
+    "fp": 0,
+    "fn": 0
+   },
+   "storage.hdd.surveillance_class": {
+    "precision": 1.0,
+    "recall": 0.575,
+    "f1": 0.7301587301587301,
+    "tp": 23,
+    "fp": 0,
+    "fn": 17
+   }
+  }
+ },
+ "full": {
+  "micro": {
+   "precision": 0.9622641509433962,
+   "recall": 0.5845272206303725,
+   "f1": 0.7272727272727273,
+   "tp": 612,
+   "fp": 24,
+   "fn": 435
+  },
+  "macro_f1": 0.5669253507017622,
+  "by_category": {
+   "cable.twisted_pair": {
+    "precision": 1.0,
+    "recall": 0.9259259259259259,
+    "f1": 0.9615384615384615,
+    "tp": 50,
+    "fp": 0,
+    "fn": 4
+   },
+   "cctv.ip_camera": {
+    "precision": 0.9939393939393939,
+    "recall": 0.5795053003533569,
+    "f1": 0.7321428571428572,
+    "tp": 164,
+    "fp": 1,
+    "fn": 119
+   },
+   "cctv.nvr": {
+    "precision": 0.9,
+    "recall": 0.391304347826087,
+    "f1": 0.5454545454545454,
+    "tp": 36,
+    "fp": 4,
+    "fn": 56
+   },
+   "net.sfp": {
+    "precision": 0.9166666666666666,
+    "recall": 0.22448979591836735,
+    "f1": 0.36065573770491804,
+    "tp": 22,
+    "fp": 2,
+    "fn": 76
+   },
+   "net.switch": {
+    "precision": 0.914572864321608,
+    "recall": 0.5634674922600619,
+    "f1": 0.6973180076628351,
+    "tp": 182,
+    "fp": 17,
+    "fn": 141
+   },
+   "storage.hdd": {
+    "precision": 1.0,
+    "recall": 0.8020304568527918,
+    "f1": 0.8901408450704225,
+    "tp": 158,
+    "fp": 0,
+    "fn": 39
+   }
+  },
+  "by_attribute": {
+   "cable.twisted_pair.cable_cat": {
+    "precision": 1.0,
+    "recall": 0.8571428571428571,
+    "f1": 0.923076923076923,
+    "tp": 12,
+    "fp": 0,
+    "fn": 2
+   },
+   "cable.twisted_pair.conductor": {
+    "precision": 1.0,
+    "recall": 0.8333333333333334,
+    "f1": 0.9090909090909091,
+    "tp": 10,
+    "fp": 0,
+    "fn": 2
+   },
+   "cable.twisted_pair.pack_length": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "cable.twisted_pair.shielding": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.ip_camera.camera_form": {
+    "precision": 1.0,
+    "recall": 0.4375,
+    "f1": 0.6086956521739131,
+    "tp": 14,
+    "fp": 0,
+    "fn": 18
+   },
+   "cctv.ip_camera.focal_length": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 38,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.ip_camera.ip_rating": {
+    "precision": 1.0,
+    "recall": 0.6296296296296297,
+    "f1": 0.7727272727272727,
+    "tp": 17,
+    "fp": 0,
+    "fn": 10
+   },
+   "cctv.ip_camera.ir_range": {
+    "precision": 1.0,
+    "recall": 0.52,
+    "f1": 0.6842105263157895,
+    "tp": 13,
+    "fp": 0,
+    "fn": 12
+   },
+   "cctv.ip_camera.onvif": {
+    "precision": 0.9230769230769231,
+    "recall": 0.3870967741935484,
+    "f1": 0.5454545454545454,
+    "tp": 12,
+    "fp": 1,
+    "fn": 19
+   },
+   "cctv.ip_camera.poe_standard": {
+    "precision": 1.0,
+    "recall": 0.35714285714285715,
+    "f1": 0.5263157894736842,
+    "tp": 10,
+    "fp": 0,
+    "fn": 18
+   },
+   "cctv.ip_camera.power_consumption": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1
+   },
+   "cctv.ip_camera.resolution_mp": {
+    "precision": 1.0,
+    "recall": 0.6153846153846154,
+    "f1": 0.761904761904762,
+    "tp": 24,
+    "fp": 0,
+    "fn": 15
+   },
+   "cctv.ip_camera.supply_voltage": {
+    "precision": 1.0,
+    "recall": 0.59375,
+    "f1": 0.7450980392156863,
+    "tp": 19,
+    "fp": 0,
+    "fn": 13
+   },
+   "cctv.ip_camera.video_codec": {
+    "precision": 1.0,
+    "recall": 0.5666666666666667,
+    "f1": 0.7234042553191489,
+    "tp": 17,
+    "fp": 0,
+    "fn": 13
+   },
+   "cctv.nvr.channels": {
+    "precision": 0.8888888888888888,
+    "recall": 0.5,
+    "f1": 0.64,
+    "tp": 8,
+    "fp": 1,
+    "fn": 8
+   },
+   "cctv.nvr.hdd_bays": {
+    "precision": 1.0,
+    "recall": 0.2857142857142857,
+    "f1": 0.4444444444444445,
+    "tp": 4,
+    "fp": 0,
+    "fn": 10
+   },
+   "cctv.nvr.hdd_max_capacity": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 6,
+    "fp": 0,
+    "fn": 0
+   },
+   "cctv.nvr.incoming_bitrate": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 10
+   },
+   "cctv.nvr.onvif": {
+    "precision": 0.8888888888888888,
+    "recall": 0.5,
+    "f1": 0.64,
+    "tp": 8,
+    "fp": 1,
+    "fn": 8
+   },
+   "cctv.nvr.poe_ports": {
+    "precision": 1.0,
+    "recall": 0.0625,
+    "f1": 0.11764705882352941,
+    "tp": 1,
+    "fp": 0,
+    "fn": 15
+   },
+   "cctv.nvr.video_codec": {
+    "precision": 0.8181818181818182,
+    "recall": 0.6428571428571429,
+    "f1": 0.7200000000000001,
+    "tp": 9,
+    "fp": 2,
+    "fn": 5
+   },
+   "net.sfp.bidi": {
+    "precision": 1.0,
+    "recall": 0.3333333333333333,
+    "f1": 0.5,
+    "tp": 3,
+    "fp": 0,
+    "fn": 6
+   },
+   "net.sfp.connector": {
+    "precision": 1.0,
+    "recall": 0.09090909090909091,
+    "f1": 0.16666666666666669,
+    "tp": 1,
+    "fp": 0,
+    "fn": 10
+   },
+   "net.sfp.data_rate": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 13
+   },
+   "net.sfp.ddm": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 3
+   },
+   "net.sfp.fiber_mode": {
+    "precision": 1.0,
+    "recall": 0.14285714285714285,
+    "f1": 0.25,
+    "tp": 2,
+    "fp": 0,
+    "fn": 12
+   },
+   "net.sfp.reach": {
+    "precision": 1.0,
+    "recall": 0.23076923076923078,
+    "f1": 0.375,
+    "tp": 3,
+    "fp": 0,
+    "fn": 10
+   },
+   "net.sfp.sfp_form": {
+    "precision": 0.8461538461538461,
+    "recall": 0.7857142857142857,
+    "f1": 0.8148148148148148,
+    "tp": 11,
+    "fp": 2,
+    "fn": 3
+   },
+   "net.sfp.temp_range": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 1
+   },
+   "net.sfp.vendor_coding": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 4
+   },
+   "net.sfp.wavelength_rx": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 7
+   },
+   "net.sfp.wavelength_tx": {
+    "precision": 1.0,
+    "recall": 0.2222222222222222,
+    "f1": 0.3636363636363636,
+    "tp": 2,
+    "fp": 0,
+    "fn": 7
+   },
+   "net.switch.form_factor_net": {
+    "precision": 0.9655172413793104,
+    "recall": 0.7,
+    "f1": 0.8115942028985508,
+    "tp": 28,
+    "fp": 1,
+    "fn": 12
+   },
+   "net.switch.managed": {
+    "precision": 0.85,
+    "recall": 0.6938775510204082,
+    "f1": 0.7640449438202247,
+    "tp": 34,
+    "fp": 6,
+    "fn": 15
+   },
+   "net.switch.mtbf": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0
+   },
+   "net.switch.poe_budget": {
+    "precision": 1.0,
+    "recall": 0.46153846153846156,
+    "f1": 0.631578947368421,
+    "tp": 6,
+    "fp": 0,
+    "fn": 7
+   },
+   "net.switch.poe_ports": {
+    "precision": 0.9166666666666666,
+    "recall": 0.673469387755102,
+    "f1": 0.7764705882352941,
+    "tp": 33,
+    "fp": 3,
+    "fn": 16
+   },
+   "net.switch.poe_standard": {
+    "precision": 1.0,
+    "recall": 0.3684210526315789,
+    "f1": 0.5384615384615384,
+    "tp": 7,
+    "fp": 0,
+    "fn": 12
+   },
+   "net.switch.port_speed_max": {
+    "precision": 0.9473684210526315,
+    "recall": 0.7346938775510204,
+    "f1": 0.8275862068965517,
+    "tp": 36,
+    "fp": 2,
+    "fn": 13
+   },
+   "net.switch.ports_rj45": {
+    "precision": 0.8823529411764706,
+    "recall": 0.625,
+    "f1": 0.7317073170731708,
+    "tp": 30,
+    "fp": 4,
+    "fn": 18
+   },
+   "net.switch.ports_sfp": {
+    "precision": 0.875,
+    "recall": 0.15217391304347827,
+    "f1": 0.2592592592592593,
+    "tp": 7,
+    "fp": 1,
+    "fn": 39
+   },
+   "net.switch.power_consumption": {
+    "precision": 1.0,
+    "recall": 0.5,
+    "f1": 0.6666666666666666,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1
+   },
+   "net.switch.uplink_speed": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 8
+   },
+   "storage.hdd.capacity": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "tp": 40,
+    "fp": 0,
+    "fn": 0
+   },
+   "storage.hdd.disk_form": {
+    "precision": 1.0,
+    "recall": 0.7435897435897436,
+    "f1": 0.8529411764705882,
+    "tp": 29,
+    "fp": 0,
+    "fn": 10
+   },
+   "storage.hdd.disk_interface": {
+    "precision": 1.0,
+    "recall": 0.717948717948718,
+    "f1": 0.835820895522388,
+    "tp": 28,
+    "fp": 0,
+    "fn": 11
+   },
+   "storage.hdd.rpm": {
+    "precision": 1.0,
+    "recall": 0.9743589743589743,
+    "f1": 0.9870129870129869,
+    "tp": 38,
+    "fp": 0,
+    "fn": 1
+   },
+   "storage.hdd.surveillance_class": {
+    "precision": 1.0,
+    "recall": 0.575,
+    "f1": 0.7301587301587301,
+    "tp": 23,
+    "fp": 0,
+    "fn": 17
+   }
+  }
+ },
+ "agreement": {
+  "slots": 225,
+  "agreement": 0.9377777777777778,
+  "value_agreement": 0.9190751445086706
+ }
+}

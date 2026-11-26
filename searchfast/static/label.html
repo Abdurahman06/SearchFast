@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Разметка эталона — SearchFast</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1d2330; --muted: #667085; --line: #e3e6eb;
+    --accent: #2f6fde; --focus: #2f6fde33;
+    --g0: #d64545; --g1: #e0902a; --g2: #3f9c5a; --g3: #1f7a43;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171c; --panel: #1c2027; --text: #e6e9ef; --muted: #98a2b3; --line: #2c323c;
+            --accent: #6b9cff; --focus: #6b9cff33; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         background: var(--bg); color: var(--text); }
+  .layout { display: grid; grid-template-columns: 300px 1fr; height: 100vh; }
+  aside { border-right: 1px solid var(--line); background: var(--panel); overflow-y: auto; }
+  aside header { padding: 14px 16px; border-bottom: 1px solid var(--line); position: sticky; top: 0;
+                 background: var(--panel); }
+  aside h1 { font-size: 16px; margin: 0 0 6px; }
+  .overall { font-size: 13px; color: var(--muted); }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin-top: 6px; }
+  .bar > i { display: block; height: 100%; background: var(--g2); }
+  .q { padding: 9px 16px; border-bottom: 1px solid var(--line); cursor: pointer; }
+  .q:hover { background: var(--focus); }
+  .q.active { background: var(--focus); border-left: 3px solid var(--accent); padding-left: 13px; }
+  .q .t { font-size: 14px; }
+  .q .m { font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; }
+  .q.done .m b { color: var(--g2); }
+  main { overflow-y: auto; padding: 18px 26px 80px; }
+  .head { display: flex; gap: 16px; align-items: baseline; flex-wrap: wrap; }
+  .head h2 { margin: 0; font-size: 22px; }
+  .chip { font-size: 12px; padding: 2px 8px; border-radius: 10px; background: var(--line); color: var(--muted); }
+  .guide { margin: 12px 0 16px; font-size: 13px; color: var(--muted); display: grid;
+           grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+  .guide div { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 7px 9px; }
+  .guide b { color: var(--text); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 11px 14px;
+          margin-bottom: 9px; display: grid; grid-template-columns: 1fr auto; gap: 12px; }
+  .card.focus { outline: 2px solid var(--accent); }
+  .card.graded { opacity: .78; }
+  .title { font-weight: 600; }
+  .title a { color: inherit; }
+  .specs { font-size: 13px; color: var(--muted); margin-top: 3px; }
+  .meta { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .grades { display: flex; gap: 6px; align-items: center; }
+  .grades button { width: 38px; height: 38px; border-radius: 8px; border: 1px solid var(--line);
+                   background: transparent; color: var(--text); font-size: 16px; font-weight: 600; cursor: pointer; }
+  .grades button.on[data-g="0"] { background: var(--g0); color: #fff; border-color: var(--g0); }
+  .grades button.on[data-g="1"] { background: var(--g1); color: #fff; border-color: var(--g1); }
+  .grades button.on[data-g="2"] { background: var(--g2); color: #fff; border-color: var(--g2); }
+  .grades button.on[data-g="3"] { background: var(--g3); color: #fff; border-color: var(--g3); }
+  .keys { position: fixed; bottom: 0; left: 300px; right: 0; padding: 8px 26px; font-size: 12px;
+          color: var(--muted); background: var(--panel); border-top: 1px solid var(--line); }
+  kbd { border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; font-size: 11px; }
+  .who { margin-top: 8px; font-size: 13px; }
+  .who input { width: 100%; padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px;
+               background: var(--bg); color: var(--text); }
+  .msg { padding: 40px; color: var(--muted); }
+  @media (max-width: 800px) {
+    .layout { grid-template-columns: 1fr; height: auto; }
+    aside { max-height: 40vh; border-right: 0; border-bottom: 1px solid var(--line); }
+    .keys { left: 0; } main { padding: 14px 16px 80px; } .guide { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside>
+    <header>
+      <h1>Разметка эталона</h1>
+      <div class="overall" id="overall">загрузка…</div>
+      <div class="bar"><i id="overallBar" style="width:0"></i></div>
+      <div class="who">Разметчик: <input id="who" placeholder="ваше имя" maxlength="60"></div>
+    </header>
+    <div id="list"></div>
+  </aside>
+  <main id="main"><div class="msg">Выберите запрос слева.</div></main>
+</div>
+<div class="keys">
+  <kbd>↑</kbd><kbd>↓</kbd> карточка · <kbd>0</kbd>–<kbd>3</kbd> оценка (и к следующей) ·
+  <kbd>N</kbd> следующий неразмеченный запрос · оценки сохраняются сразу
+</div>
+<script>
+const GUIDE = [
+  ["0", "не подходит", "другая вещь или не выполнено главное условие"],
+  ["1", "частично", "та же категория, но не выполнено важное условие"],
+  ["2", "подходит", "можно купить вместо искомого"],
+  ["3", "точно то", "именно искомый товар или идеальное совпадение"],
+];
+const TYPES = {sku: "артикул", exact_spec: "точные ТТХ", semantic: "своими словами", typo: "с опечатками", mixed: "смешанный"};
+let queries = [], current = null, focus = 0;
+const who = document.getElementById("who");
+try { who.value = localStorage.getItem("sf-annotator") || ""; } catch (e) {}
+who.addEventListener("change", () => { try { localStorage.setItem("sf-annotator", who.value.trim()); } catch (e) {} });
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+async function loadQueries() {
+  queries = await (await fetch("/api/label/queries")).json();
+  const total = queries.reduce((a, q) => a + q.total, 0), done = queries.reduce((a, q) => a + q.done, 0);
+  const full = queries.filter(q => q.total && q.done === q.total).length;
+  document.getElementById("overall").textContent =
+    `оценок ${done} из ${total} · запросов готово ${full} из ${queries.length}`;
+  document.getElementById("overallBar").style.width = (total ? 100 * done / total : 0) + "%";
+  document.getElementById("list").innerHTML = queries.map(q => `
+    <div class="q ${q.done === q.total && q.total ? "done" : ""} ${current && current.id === q.id ? "active" : ""}"
+         data-id="${q.id}">
+      <div class="t">${esc(q.text)}</div>
+      <div class="m"><span>${TYPES[q.type] || q.type} · ${esc(q.category_ru)}</span><b>${q.done}/${q.total}</b></div>
+    </div>`).join("");
+  document.querySelectorAll(".q").forEach(el => el.onclick = () => openQuery(el.dataset.id));
+}
+
+async function openQuery(id) {
+  current = await (await fetch("/api/label/" + encodeURIComponent(id))).json();
+  focus = Math.max(0, current.items.findIndex(i => i.grade == null));
+  render();
+  document.querySelectorAll(".q").forEach(el => el.classList.toggle("active", el.dataset.id === id));
+}
+
+function render() {
+  const q = current;
+  document.getElementById("main").innerHTML = `
+    <div class="head"><h2>«${esc(q.text)}»</h2>
+      <span class="chip">${TYPES[q.type] || q.type}</span><span class="chip">ожидается: ${esc(q.category_ru)}</span></div>
+    <div class="guide">${GUIDE.map(g => `<div><b>${g[0]} — ${g[1]}</b><br>${g[2]}</div>`).join("")}</div>
+    ${q.items.map((it, i) => `
+      <div class="card ${i === focus ? "focus" : ""} ${it.grade != null ? "graded" : ""}" data-i="${i}">
+        <div>
+          <div class="title">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>` : esc(it.title)}</div>
+          ${it.specs ? `<div class="specs">${esc(it.specs)}</div>` : ""}
+          <div class="meta">${esc(it.brand || "бренд не указан")} · ${it.price ? Math.round(it.price).toLocaleString("ru-RU") + " ₽" : "цены нет"}
+            · ${esc((it.suppliers || []).join(", "))}</div>
+        </div>
+        <div class="grades">${[0,1,2,3].map(g =>
+          `<button data-g="${g}" class="${it.grade === g ? "on" : ""}" title="${GUIDE[g][1]}">${g}</button>`).join("")}</div>
+      </div>`).join("")}
+    ${q.items.length ? "" : '<div class="msg">Для этого запроса нет кандидатов.</div>'}`;
+  document.querySelectorAll(".card").forEach(card => {
+    card.querySelectorAll("button").forEach(b => b.onclick = () => grade(+card.dataset.i, +b.dataset.g));
+    card.onclick = e => { if (e.target.tagName !== "BUTTON" && e.target.tagName !== "A") { focus = +card.dataset.i; render(); } };
+  });
+  const f = document.querySelector(".card.focus");
+  if (f) f.scrollIntoView({block: "nearest"});
+}
+
+async function grade(i, g) {
+  const name = who.value.trim();
+  if (!name) { alert("Введите имя разметчика слева вверху."); who.focus(); return; }
+  const it = current.items[i];
+  const r = await fetch("/api/label/" + encodeURIComponent(current.id), {
+    method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({key: it.key, grade: g, annotator: name})});
+  if (!r.ok) { alert("Не сохранилось: " + (await r.text())); return; }
+  it.grade = g;
+  const next = current.items.findIndex((x, j) => j > i && x.grade == null);
+  focus = next >= 0 ? next : Math.min(i + 1, current.items.length - 1);
+  render();
+  loadQueries();
+}
+
+function nextQuery() {
+  const idx = queries.findIndex(q => current && q.id === current.id);
+  const order = [...queries.slice(idx + 1), ...queries.slice(0, idx + 1)];
+  const q = order.find(q => q.done < q.total);
+  if (q) openQuery(q.id);
+}
+
+document.addEventListener("keydown", e => {
+  if (e.target === who || !current) return;
+  if (e.key === "ArrowDown" || e.key === "j") { focus = Math.min(focus + 1, current.items.length - 1); render(); e.preventDefault(); }
+  else if (e.key === "ArrowUp" || e.key === "k") { focus = Math.max(focus - 1, 0); render(); e.preventDefault(); }
+  else if ("0123".includes(e.key) && e.key.length === 1) grade(focus, +e.key);
+  else if (e.key === "n" || e.key === "N" || e.key === "т" || e.key === "Т") nextQuery();
+});
+
+loadQueries().then(() => { const q = queries.find(q => q.done < q.total) || queries[0]; if (q) openQuery(q.id); });
+</script>
+</body>
+</html>

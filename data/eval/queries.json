@@ -1,0 +1,605 @@
+{
+ "_note": "Черновик эталонных запросов (100 шт.). Можно править и добавлять реальные запросы монтажников; id не менять после начала разметки.",
+ "queries": [
+  {
+   "id": "sku-01",
+   "text": "TL-SG1008P",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "sku-02",
+   "text": "tlsg1008p",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "sku-03",
+   "text": "ST4000VX015",
+   "type": "sku",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "sku-04",
+   "text": "WD10PURZ",
+   "type": "sku",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "sku-05",
+   "text": "DHI-NVR4116-4KS3",
+   "type": "sku",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "sku-06",
+   "text": "nvr4108-4ks3",
+   "type": "sku",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "sku-07",
+   "text": "DS-I400",
+   "type": "sku",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "sku-08",
+   "text": "DS-I256Z",
+   "type": "sku",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "sku-09",
+   "text": "CRS326-24G-2S+IN",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "sku-10",
+   "text": "TL-SM321B-2",
+   "type": "sku",
+   "category": "net.sfp"
+  },
+  {
+   "id": "sku-11",
+   "text": "S-85DLC05D",
+   "type": "sku",
+   "category": "net.sfp"
+  },
+  {
+   "id": "sku-12",
+   "text": "MS105",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "sku-13",
+   "text": "ST3108GS",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "sku-14",
+   "text": "TEG1005D",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "sku-15",
+   "text": "ST10000VN000",
+   "type": "sku",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "sku-16",
+   "text": "WD40EZAX",
+   "type": "sku",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "sku-17",
+   "text": "DH-IPC-HFW2449SP-S-IL",
+   "type": "sku",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "sku-18",
+   "text": "DS-N208P",
+   "type": "sku",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "sku-19",
+   "text": "01-0152-R",
+   "type": "sku",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "sku-20",
+   "text": "SW-8050/D",
+   "type": "sku",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-01",
+   "text": "коммутатор 8 портов PoE гигабитный",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-02",
+   "text": "коммутатор 24 порта 1000 Мбит/с в стойку 19",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-03",
+   "text": "коммутатор 5 портов 100 Мбит/с",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-04",
+   "text": "управляемый коммутатор 24 порта 4 SFP",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-05",
+   "text": "коммутатор PoE бюджет 120 Вт",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-06",
+   "text": "неуправляемый коммутатор 16 портов",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-07",
+   "text": "коммутатор 4 порта PoE 802.3af",
+   "type": "exact_spec",
+   "category": "net.switch"
+  },
+  {
+   "id": "exact_spec-08",
+   "text": "жесткий диск 4 ТБ для видеонаблюдения",
+   "type": "exact_spec",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "exact_spec-09",
+   "text": "жесткий диск 2 ТБ SATA 3.5",
+   "type": "exact_spec",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "exact_spec-10",
+   "text": "жесткий диск 1 ТБ 5400 об/мин",
+   "type": "exact_spec",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "exact_spec-11",
+   "text": "жесткий диск 10 ТБ для NAS",
+   "type": "exact_spec",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "exact_spec-12",
+   "text": "жесткий диск 2.5 1 ТБ",
+   "type": "exact_spec",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "exact_spec-13",
+   "text": "IP-камера 4 Мп 2.8 мм",
+   "type": "exact_spec",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "exact_spec-14",
+   "text": "IP-камера 2 Мп купольная",
+   "type": "exact_spec",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "exact_spec-15",
+   "text": "IP-камера с вариофокальным объективом 2.8-12 мм",
+   "type": "exact_spec",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "exact_spec-16",
+   "text": "IP-камера PoE IP67",
+   "type": "exact_spec",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "exact_spec-17",
+   "text": "видеорегистратор 16 каналов",
+   "type": "exact_spec",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "exact_spec-18",
+   "text": "видеорегистратор 8 каналов с PoE",
+   "type": "exact_spec",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "exact_spec-19",
+   "text": "NVR 4 канала H.265",
+   "type": "exact_spec",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "exact_spec-20",
+   "text": "витая пара FTP cat5e медь 305 м",
+   "type": "exact_spec",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "exact_spec-21",
+   "text": "кабель UTP cat5e внутренний 305 м",
+   "type": "exact_spec",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "exact_spec-22",
+   "text": "кабель cat6 наружный",
+   "type": "exact_spec",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "exact_spec-23",
+   "text": "SFP модуль WDM 1310 нм",
+   "type": "exact_spec",
+   "category": "net.sfp"
+  },
+  {
+   "id": "exact_spec-24",
+   "text": "SFP модуль RJ45",
+   "type": "exact_spec",
+   "category": "net.sfp"
+  },
+  {
+   "id": "exact_spec-25",
+   "text": "SFP+ 10G модуль",
+   "type": "exact_spec",
+   "category": "net.sfp"
+  },
+  {
+   "id": "semantic-01",
+   "text": "чем запитать 6 камер по сетевому кабелю",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "semantic-02",
+   "text": "свитч для небольшого офиса на 5 компьютеров",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "semantic-03",
+   "text": "недорогой свитч для дома",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "semantic-04",
+   "text": "коммутатор для системы видеонаблюдения на 16 камер",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "semantic-05",
+   "text": "сетевое оборудование в серверную стойку на 24 порта",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "semantic-06",
+   "text": "коммутатор с оптическими портами для связи между зданиями",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "semantic-07",
+   "text": "диск для записи с камер на месяц",
+   "type": "semantic",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "semantic-08",
+   "text": "диск для регистратора",
+   "type": "semantic",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "semantic-09",
+   "text": "надёжный диск для круглосуточной записи",
+   "type": "semantic",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "semantic-10",
+   "text": "большой диск для сетевого хранилища",
+   "type": "semantic",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "semantic-11",
+   "text": "диск для ноутбука",
+   "type": "semantic",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "semantic-12",
+   "text": "камера для наблюдения за подъездом ночью",
+   "type": "semantic",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "semantic-13",
+   "text": "камера для склада с широким обзором",
+   "type": "semantic",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "semantic-14",
+   "text": "уличная камера с питанием по кабелю",
+   "type": "semantic",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "semantic-15",
+   "text": "камера чтобы видеть номера машин издалека",
+   "type": "semantic",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "semantic-16",
+   "text": "маленькая камера для дома wi-fi",
+   "type": "semantic",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "semantic-17",
+   "text": "куда записывать видео с 8 камер",
+   "type": "semantic",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "semantic-18",
+   "text": "регистратор который сам питает камеры",
+   "type": "semantic",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "semantic-19",
+   "text": "бюджетный регистратор на 4 камеры",
+   "type": "semantic",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "semantic-20",
+   "text": "кабель для интернета между домами по улице",
+   "type": "semantic",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "semantic-21",
+   "text": "провод для локальной сети в офисе бухтой",
+   "type": "semantic",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "semantic-22",
+   "text": "модуль для оптики по одному волокну",
+   "type": "semantic",
+   "category": "net.sfp"
+  },
+  {
+   "id": "semantic-23",
+   "text": "оптика на 20 км",
+   "type": "semantic",
+   "category": "net.sfp"
+  },
+  {
+   "id": "semantic-24",
+   "text": "переходник с оптики на медный порт для SFP слота",
+   "type": "semantic",
+   "category": "net.sfp"
+  },
+  {
+   "id": "semantic-25",
+   "text": "подключить камеру за 150 метров от коммутатора",
+   "type": "semantic",
+   "category": "net.switch"
+  },
+  {
+   "id": "typo-01",
+   "text": "камутатор 8 портоф",
+   "type": "typo",
+   "category": "net.switch"
+  },
+  {
+   "id": "typo-02",
+   "text": "комутатор пое",
+   "type": "typo",
+   "category": "net.switch"
+  },
+  {
+   "id": "typo-03",
+   "text": "свич гигабитный",
+   "type": "typo",
+   "category": "net.switch"
+  },
+  {
+   "id": "typo-04",
+   "text": "жоский диск 2тб",
+   "type": "typo",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "typo-05",
+   "text": "жесткий диск ведеонаблюдение",
+   "type": "typo",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "typo-06",
+   "text": "сигейт скайхок",
+   "type": "typo",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "typo-07",
+   "text": "ip камера дахуа",
+   "type": "typo",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "typo-08",
+   "text": "хайвоч камера",
+   "type": "typo",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "typo-09",
+   "text": "видео регистратр 8 каналов",
+   "type": "typo",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "typo-10",
+   "text": "регистратор хиквижн",
+   "type": "typo",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "typo-11",
+   "text": "витая пора 305м",
+   "type": "typo",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "typo-12",
+   "text": "кабель фтп",
+   "type": "typo",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "typo-13",
+   "text": "сфп модуль",
+   "type": "typo",
+   "category": "net.sfp"
+  },
+  {
+   "id": "typo-14",
+   "text": "трансивер микротик",
+   "type": "typo",
+   "category": "net.sfp"
+  },
+  {
+   "id": "typo-15",
+   "text": "tplink коммутатор",
+   "type": "typo",
+   "category": "net.switch"
+  },
+  {
+   "id": "mixed-01",
+   "text": "TP-Link коммутатор 8 портов PoE",
+   "type": "mixed",
+   "category": "net.switch"
+  },
+  {
+   "id": "mixed-02",
+   "text": "MikroTik 24 порта SFP+",
+   "type": "mixed",
+   "category": "net.switch"
+  },
+  {
+   "id": "mixed-03",
+   "text": "D-Link управляемый коммутатор",
+   "type": "mixed",
+   "category": "net.switch"
+  },
+  {
+   "id": "mixed-04",
+   "text": "Mercusys 8 портов гигабит",
+   "type": "mixed",
+   "category": "net.switch"
+  },
+  {
+   "id": "mixed-05",
+   "text": "WD Purple 4TB",
+   "type": "mixed",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "mixed-06",
+   "text": "Seagate SkyHawk 2 ТБ",
+   "type": "mixed",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "mixed-07",
+   "text": "Toshiba диск для видеонаблюдения",
+   "type": "mixed",
+   "category": "storage.hdd"
+  },
+  {
+   "id": "mixed-08",
+   "text": "Dahua камера 4 Мп уличная",
+   "type": "mixed",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "mixed-09",
+   "text": "HiWatch камера 2.8 мм",
+   "type": "mixed",
+   "category": "cctv.ip_camera"
+  },
+  {
+   "id": "mixed-10",
+   "text": "Dahua NVR 8 каналов PoE",
+   "type": "mixed",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "mixed-11",
+   "text": "Hikvision регистратор 16 каналов",
+   "type": "mixed",
+   "category": "cctv.nvr"
+  },
+  {
+   "id": "mixed-12",
+   "text": "Cabeus UTP cat5e",
+   "type": "mixed",
+   "category": "cable.twisted_pair"
+  },
+  {
+   "id": "mixed-13",
+   "text": "SNR SFP WDM",
+   "type": "mixed",
+   "category": "net.sfp"
+  },
+  {
+   "id": "mixed-14",
+   "text": "аналог TL-SG1008P дешевле",
+   "type": "mixed",
+   "category": "net.switch"
+  },
+  {
+   "id": "mixed-15",
+   "text": "Tenda коммутатор PoE 24 порта",
+   "type": "mixed",
+   "category": "net.switch"
+  }
+ ]
+}

@@ -1,0 +1,2246 @@
+{
+ "annotator": "ai-extractor-annotator-1",
+ "items": {
+  "КомТек|store:komtek-network:3452b2b6c1d12efa242f:offer": {
+   "resolution_mp": {
+    "v": 4,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 4,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 40,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "bullet",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "text"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:17ed9a02825e3de88709:offer": {
+   "ports_rj45": {
+    "v": 26,
+    "s": "knowledge"
+   },
+   "ports_sfp": {
+    "v": 2,
+    "s": "knowledge"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 24,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af",
+     "802.3at"
+    ],
+    "s": "text"
+   },
+   "poe_budget": {
+    "v": 250,
+    "s": "knowledge"
+   },
+   "managed": {
+    "v": "smart",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "rack19",
+    "s": "knowledge"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:cd6bcd49582582567698:offer": {
+   "ports_rj45": {
+    "v": 16,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 2,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": 10000,
+    "s": "text"
+   },
+   "poe_ports": {
+    "v": 16,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "passive",
+     "802.3af",
+     "802.3at"
+    ],
+    "s": "knowledge"
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "l3",
+    "s": "knowledge"
+   },
+   "form_factor_net": {
+    "v": null,
+    "s": null
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:4b8c66d9626df8c3d2d8:offer": {
+   "ports_rj45": {
+    "v": 8,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "desktop",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:92f3c9b73662892cd780:offer": {
+   "ports_rj45": {
+    "v": 0,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 12,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 10000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "l3",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": null,
+    "s": null
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:7871fcb89b11c24869ef:offer": {
+   "resolution_mp": {
+    "v": 4,
+    "s": "knowledge"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "bullet",
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": null,
+    "s": null
+   },
+   "ip_rating": {
+    "v": null,
+    "s": null
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:9720518cfd2f09c6d3ef:offer": {
+   "capacity": {
+    "v": 4,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "knowledge"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "knowledge"
+   },
+   "rpm": {
+    "v": 5400,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "resolution_mp": {
+    "v": 3,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 3.83,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 9,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "ptz",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": null,
+    "s": null
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": null,
+    "s": null
+   },
+   "onvif": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:e23c5e2a42a7b816bf62:offer": {
+   "capacity": {
+    "v": 0.32,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": null,
+    "s": null
+   },
+   "disk_form": {
+    "v": null,
+    "s": null
+   },
+   "rpm": {
+    "v": null,
+    "s": null
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:893b772b952238c25522:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:7c882fcd8a2499cea86e:offer": {
+   "ports_rj45": {
+    "v": null,
+    "s": null
+   },
+   "ports_sfp": {
+    "v": null,
+    "s": null
+   },
+   "port_speed_max": {
+    "v": 100,
+    "s": "knowledge"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 8,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "knowledge"
+   },
+   "form_factor_net": {
+    "v": "desktop",
+    "s": "knowledge"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:9b89a67c6dd5b44d7e71:offer": {
+   "ports_rj45": {
+    "v": 24,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 4,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 24,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af",
+     "802.3at"
+    ],
+    "s": "text"
+   },
+   "poe_budget": {
+    "v": 250,
+    "s": "knowledge"
+   },
+   "managed": {
+    "v": "smart",
+    "s": "knowledge"
+   },
+   "form_factor_net": {
+    "v": "rack19",
+    "s": "knowledge"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:9ea3139fa7240c13fdba:offer": {
+   "cable_cat": {
+    "v": "cat5e",
+    "s": "text"
+   },
+   "conductor": {
+    "v": null,
+    "s": null
+   },
+   "shielding": {
+    "v": "utp",
+    "s": "text"
+   },
+   "pack_length": {
+    "v": 305,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:e8162227f5d5761682b4:offer": {
+   "resolution_mp": {
+    "v": 8,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "bullet",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265"
+    ],
+    "s": "knowledge"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:5819c61d09172afa9691:offer": {
+   "ports_rj45": {
+    "v": 8,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 100,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 4,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "poe_budget": {
+    "v": 41,
+    "s": "knowledge"
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "desktop",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+   "resolution_mp": {
+    "v": 4,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "turret",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:f9cdd0499e1007197d7e:offer": {
+   "sfp_form": {
+    "v": "sfp+",
+    "s": "knowledge"
+   },
+   "data_rate": {
+    "v": 10,
+    "s": "knowledge"
+   },
+   "fiber_mode": {
+    "v": "mm",
+    "s": "knowledge"
+   },
+   "wavelength_tx": {
+    "v": 850,
+    "s": "knowledge"
+   },
+   "wavelength_rx": {
+    "v": null,
+    "s": null
+   },
+   "bidi": {
+    "v": false,
+    "s": "knowledge"
+   },
+   "connector": {
+    "v": "lc",
+    "s": "knowledge"
+   },
+   "reach": {
+    "v": 0.3,
+    "s": "knowledge"
+   },
+   "vendor_coding": {
+    "v": null,
+    "s": null
+   },
+   "ddm": {
+    "v": true,
+    "s": "knowledge"
+   },
+   "temp_range": {
+    "v": "commercial",
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:b0ad3981e0202638fbcd:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "bullet",
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:f75e39d7f99e02074ec2:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "knowledge"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": null,
+    "s": null
+   },
+   "video_codec": {
+    "v": null,
+    "s": null
+   },
+   "ip_rating": {
+    "v": null,
+    "s": null
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": null,
+    "s": null
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:ae02da8bb309f57c8d9a:offer": {
+   "channels": {
+    "v": 8,
+    "s": "text"
+   },
+   "incoming_bitrate": {
+    "v": 80,
+    "s": "text"
+   },
+   "hdd_bays": {
+    "v": 1,
+    "s": "text"
+   },
+   "hdd_max_capacity": {
+    "v": 20,
+    "s": "text"
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:e3b46ade38b6adbcd472:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "knowledge"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": null,
+    "s": null
+   },
+   "video_codec": {
+    "v": null,
+    "s": null
+   },
+   "ip_rating": {
+    "v": null,
+    "s": null
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": null,
+    "s": null
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:e4dd35c013da82b61099:offer": {
+   "cable_cat": {
+    "v": "cat5e",
+    "s": "text"
+   },
+   "conductor": {
+    "v": "cu",
+    "s": "text"
+   },
+   "shielding": {
+    "v": "utp",
+    "s": "text"
+   },
+   "pack_length": {
+    "v": 305,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:ff76dddb37da47d0c707:offer": {
+   "ports_rj45": {
+    "v": 24,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 100,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "rack19",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": 3.53,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:6aa9b6e6c8482729ed85:offer": {
+   "capacity": {
+    "v": 6,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "text"
+   },
+   "rpm": {
+    "v": 5400,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:d33f3a8f064c36e5992e:offer": {
+   "capacity": {
+    "v": 10,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "knowledge"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+   "sfp_form": {
+    "v": "sfp",
+    "s": "knowledge"
+   },
+   "data_rate": {
+    "v": 1,
+    "s": "knowledge"
+   },
+   "fiber_mode": {
+    "v": "copper",
+    "s": "knowledge"
+   },
+   "wavelength_tx": {
+    "v": null,
+    "s": null
+   },
+   "wavelength_rx": {
+    "v": null,
+    "s": null
+   },
+   "bidi": {
+    "v": null,
+    "s": null
+   },
+   "connector": {
+    "v": "rj45",
+    "s": "knowledge"
+   },
+   "reach": {
+    "v": 0.1,
+    "s": "knowledge"
+   },
+   "vendor_coding": {
+    "v": null,
+    "s": null
+   },
+   "ddm": {
+    "v": null,
+    "s": null
+   },
+   "temp_range": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:5271db86ef8ec58494db:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 4,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 12,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "ptz",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": null,
+    "s": null
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 9,
+    "s": "text"
+   },
+   "onvif": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:dd0c61c3f63c14704b67:offer": {
+   "cable_cat": {
+    "v": "cat5e",
+    "s": "text"
+   },
+   "conductor": {
+    "v": "cu",
+    "s": "text"
+   },
+   "shielding": {
+    "v": "utp",
+    "s": "text"
+   },
+   "pack_length": {
+    "v": 305,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:06ce66108c4e29977c51:offer": {
+   "resolution_mp": {
+    "v": 4,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": null,
+    "s": null
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": null,
+    "s": null
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+   "sfp_form": {
+    "v": "sfp",
+    "s": "text"
+   },
+   "data_rate": {
+    "v": null,
+    "s": null
+   },
+   "fiber_mode": {
+    "v": "copper",
+    "s": "text"
+   },
+   "wavelength_tx": {
+    "v": null,
+    "s": null
+   },
+   "wavelength_rx": {
+    "v": null,
+    "s": null
+   },
+   "bidi": {
+    "v": null,
+    "s": null
+   },
+   "connector": {
+    "v": "rj45",
+    "s": "text"
+   },
+   "reach": {
+    "v": 0.1,
+    "s": "text"
+   },
+   "vendor_coding": {
+    "v": null,
+    "s": null
+   },
+   "ddm": {
+    "v": null,
+    "s": null
+   },
+   "temp_range": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:95b3edffb87e15db8bc2:offer": {
+   "cable_cat": {
+    "v": "cat5e",
+    "s": "text"
+   },
+   "conductor": {
+    "v": "cu",
+    "s": "text"
+   },
+   "shielding": {
+    "v": "ftp",
+    "s": "text"
+   },
+   "pack_length": {
+    "v": 305,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:16e3c392a66053c44704:offer": {
+   "capacity": {
+    "v": 2,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "text"
+   },
+   "rpm": {
+    "v": 5400,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:08b1511f61ee9763233f:offer": {
+   "ports_rj45": {
+    "v": 5,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 4,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af",
+     "802.3at"
+    ],
+    "s": "knowledge"
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "desktop",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:cf7e4d1d3fd313e30084:offer": {
+   "capacity": {
+    "v": 10,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "text"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:0b20af62c398083b00f0:offer": {
+   "channels": {
+    "v": 16,
+    "s": "knowledge"
+   },
+   "incoming_bitrate": {
+    "v": null,
+    "s": null
+   },
+   "hdd_bays": {
+    "v": 1,
+    "s": "knowledge"
+   },
+   "hdd_max_capacity": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+   "cable_cat": {
+    "v": "cat5e",
+    "s": "text"
+   },
+   "conductor": {
+    "v": null,
+    "s": null
+   },
+   "shielding": {
+    "v": "ftp",
+    "s": "text"
+   },
+   "pack_length": {
+    "v": 305,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:aff1abe6a2f22b536910:offer": {
+   "capacity": {
+    "v": 2,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "text"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:2ee09727e0b65fadaa5f:offer": {
+   "resolution_mp": {
+    "v": 4,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": null,
+    "s": null
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:5b7a61583c86754800da:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "text"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:8d860d7f3709b98c5e3e:offer": {
+   "ports_rj45": {
+    "v": 5,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "desktop",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:72ae9fcdaa8990d77f54:offer": {
+   "channels": {
+    "v": 32,
+    "s": "knowledge"
+   },
+   "incoming_bitrate": {
+    "v": null,
+    "s": null
+   },
+   "hdd_bays": {
+    "v": 4,
+    "s": "knowledge"
+   },
+   "hdd_max_capacity": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:ec7ee7c0457720b83ea6:offer": {
+   "capacity": {
+    "v": 22,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "text"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:5396cd7f091dfe7144fd:offer": {
+   "ports_rj45": {
+    "v": 8,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 2,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 8,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af",
+     "802.3at",
+     "802.3bt"
+    ],
+    "s": "text"
+   },
+   "poe_budget": {
+    "v": 242,
+    "s": "text"
+   },
+   "managed": {
+    "v": "smart",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": null,
+    "s": null
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:9f7c4c2306f09953af1c:offer": {
+   "resolution_mp": {
+    "v": 4,
+    "s": "knowledge"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "bullet",
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "knowledge"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "text"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:ee8d9e8fb43da8fc01fa:offer": {
+   "ports_rj45": {
+    "v": null,
+    "s": null
+   },
+   "ports_sfp": {
+    "v": null,
+    "s": null
+   },
+   "port_speed_max": {
+    "v": 1000,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 24,
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af",
+     "802.3at"
+    ],
+    "s": "text"
+   },
+   "poe_budget": {
+    "v": 384,
+    "s": "text"
+   },
+   "managed": {
+    "v": "l2",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": null,
+    "s": null
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:edd7403c8789ea3154f8:offer": {
+   "ports_rj45": {
+    "v": 24,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 100,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "rack19",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:97b15308d75a8cbc07be:offer": {
+   "capacity": {
+    "v": 16,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sas",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "knowledge"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:d4c2bde89627874ac2b8:offer": {
+   "ports_rj45": {
+    "v": 5,
+    "s": "text"
+   },
+   "ports_sfp": {
+    "v": 0,
+    "s": "text"
+   },
+   "port_speed_max": {
+    "v": 2500,
+    "s": "text"
+   },
+   "uplink_speed": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": null,
+    "s": null
+   },
+   "poe_budget": {
+    "v": null,
+    "s": null
+   },
+   "managed": {
+    "v": "unmanaged",
+    "s": "text"
+   },
+   "form_factor_net": {
+    "v": "desktop",
+    "s": "text"
+   },
+   "mtbf": {
+    "v": null,
+    "s": null
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:31c39a3338015f6b66cc:offer": {
+   "channels": {
+    "v": 8,
+    "s": "text"
+   },
+   "incoming_bitrate": {
+    "v": 60,
+    "s": "text"
+   },
+   "hdd_bays": {
+    "v": 1,
+    "s": "text"
+   },
+   "hdd_max_capacity": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 8,
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:b824913c6d630a3874cf:offer": {
+   "resolution_mp": {
+    "v": 8,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": 30,
+    "s": "text"
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КСК / KSKSHOP|store:ksk-network:f66850c1bafacc50b06c:offer": {
+   "capacity": {
+    "v": 22,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sas",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "knowledge"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:4a570d1d9431e2fb1415:offer": {
+   "capacity": {
+    "v": 2,
+    "s": "text"
+   },
+   "disk_interface": {
+    "v": "sata3",
+    "s": "text"
+   },
+   "disk_form": {
+    "v": "3.5",
+    "s": "text"
+   },
+   "rpm": {
+    "v": 7200,
+    "s": "text"
+   },
+   "surveillance_class": {
+    "v": false,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:cd9cc391bf778ec52ecd:offer": {
+   "channels": {
+    "v": 8,
+    "s": "text"
+   },
+   "incoming_bitrate": {
+    "v": null,
+    "s": null
+   },
+   "hdd_bays": {
+    "v": 1,
+    "s": "knowledge"
+   },
+   "hdd_max_capacity": {
+    "v": null,
+    "s": null
+   },
+   "poe_ports": {
+    "v": 0,
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": null,
+    "s": null
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:1abb7f900ae7c3716a69:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.7,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "text"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "text"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "text"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "text"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "text"
+   },
+   "onvif": {
+    "v": true,
+    "s": "text"
+   }
+  },
+  "КомТек|store:komtek-network:e8f4eb29fb324e2688d4:offer": {
+   "sfp_form": {
+    "v": "sfp",
+    "s": "text"
+   },
+   "data_rate": {
+    "v": 1,
+    "s": "knowledge"
+   },
+   "fiber_mode": {
+    "v": "sm",
+    "s": "text"
+   },
+   "wavelength_tx": {
+    "v": 1550,
+    "s": "knowledge"
+   },
+   "wavelength_rx": {
+    "v": 1310,
+    "s": "knowledge"
+   },
+   "bidi": {
+    "v": true,
+    "s": "text"
+   },
+   "connector": {
+    "v": null,
+    "s": null
+   },
+   "reach": {
+    "v": 20,
+    "s": "knowledge"
+   },
+   "vendor_coding": {
+    "v": null,
+    "s": null
+   },
+   "ddm": {
+    "v": null,
+    "s": null
+   },
+   "temp_range": {
+    "v": null,
+    "s": null
+   }
+  },
+  "КомТек|store:komtek-network:7b7a1405d5293c4edc23:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 3.6,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "dome",
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265",
+     "h265p"
+    ],
+    "s": "knowledge"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:209dfd32113a01755df0:offer": {
+   "resolution_mp": {
+    "v": 2,
+    "s": "text"
+   },
+   "focal_length": {
+    "v": 2.8,
+    "s": "text"
+   },
+   "ir_range": {
+    "v": null,
+    "s": null
+   },
+   "camera_form": {
+    "v": "turret",
+    "s": "knowledge"
+   },
+   "video_codec": {
+    "v": [
+     "h264",
+     "h265"
+    ],
+    "s": "knowledge"
+   },
+   "ip_rating": {
+    "v": "ip67",
+    "s": "knowledge"
+   },
+   "poe_standard": {
+    "v": [
+     "802.3af"
+    ],
+    "s": "knowledge"
+   },
+   "power_consumption": {
+    "v": null,
+    "s": null
+   },
+   "supply_voltage": {
+    "v": 12,
+    "s": "knowledge"
+   },
+   "onvif": {
+    "v": true,
+    "s": "knowledge"
+   }
+  },
+  "КомТек|store:komtek-network:522b34ee84080c85d857:offer": {
+   "cable_cat": {
+    "v": "cat5e",
+    "s": "text"
+   },
+   "conductor": {
+    "v": "cu",
+    "s": "text"
+   },
+   "shielding": {
+    "v": "ftp",
+    "s": "text"
+   },
+   "pack_length": {
+    "v": 305,
+    "s": "text"
+   }
+  }
+ }
+}

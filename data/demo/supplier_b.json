@@ -1,0 +1,7 @@
+[
+  {"code": "B-77", "name": "SFP 1.25G 1310nm 20km LC", "descr": "Оптический модуль одномодовый, 1000BASE-LX", "vendor": "Noname", "partnumber": "SFP-1310-20", "price_rub": "450", "availability": "много", "delivery_days": "1", "cat": "sfp"},
+  {"code": "B-78", "name": "SFP 1.25G 1550nm 80km LC DDM", "descr": "Модуль SM, совместим с Cisco", "vendor": "Фабрика-1", "partnumber": "F1-S1550-80C", "price_rub": "1900", "availability": "есть", "delivery_days": "1", "cat": "sfp"},
+  {"code": "B-79", "name": "SFP 1.25G 1310nm 10km LC DDM", "descr": "Модуль SM, совместим с Cisco", "vendor": "Фабрика-3", "partnumber": "F3-S1310-10C", "price_rub": "600", "availability": "есть", "delivery_days": "2", "cat": "sfp"},
+  {"code": "B-80", "name": "SFP WDM BiDi Tx1310/Rx1550nm 20km LC DDM", "descr": "Модуль по одному волокну, совместим с Cisco", "vendor": "Фабрика-2", "partnumber": "F2-BD3155-20C", "price_rub": "800", "availability": "есть", "delivery_days": "1", "cat": "sfp"},
+  {"code": "B-81", "name": "SFP 1.25G 1310nm 20km LC DDM", "descr": "Модуль SM, совместим с Cisco, без бренда", "vendor": "Фабрика-2", "partnumber": "F2-LX20-CS", "price_rub": "990", "availability": "есть", "delivery_days": "1", "cat": "sfp"}
+]

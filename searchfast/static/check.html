@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проверка разметки — SearchFast</title>
+<style>
+  :root { --bg:#f5f6f8; --panel:#fff; --text:#1b2130; --muted:#657085; --line:#e2e5ea; --soft:#eef1f5;
+          --accent:#2563d9; --ok:#1f8a4c; --bad:#c43d3d; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#12151a; --panel:#1b1f26; --text:#e5e8ee; --muted:#9aa3b2; --line:#2b313b; --soft:#232831;
+            --accent:#6f9dff; --ok:#4cc27f; --bad:#ef6b6b; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 18px 16px 60px; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  .muted { color: var(--muted); } .small { font-size: 13px; }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; margin: 8px 0 16px; }
+  .bar i { display:block; height:100%; background: var(--ok); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
+  .q { font-size: 19px; font-weight: 700; margin: 4px 0 12px; }
+  .prod { background: var(--soft); border-radius: 10px; padding: 12px 14px; }
+  .prod .t { font-weight: 600; }
+  .prod .d { font-size: 13.5px; color: var(--muted); margin-top: 4px; }
+  .ai { margin-top: 14px; font-size: 16px; }
+  .g { display:inline-block; min-width: 28px; text-align:center; font-weight: 700; border-radius: 7px; padding: 1px 8px;
+       background: var(--accent); color: #fff; }
+  .scale { font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .btns { display:flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+  button { font: inherit; cursor: pointer; border-radius: 10px; border: 1px solid var(--line); padding: 10px 16px;
+           background: var(--panel); color: var(--text); }
+  .yes { background: var(--ok); border-color: var(--ok); color: #fff; font-weight: 600; }
+  .no { background: var(--bad); border-color: var(--bad); color: #fff; font-weight: 600; }
+  .fix { display: none; margin-top: 12px; } .fix.show { display: block; }
+  .fix button { min-width: 48px; }
+  .nav { display:flex; justify-content: space-between; margin-top: 14px; }
+  .done { text-align: center; padding: 40px 10px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Проверка ИИ-разметки</h1>
+  <div class="muted small">Согласны ли вы с оценкой? Отвечайте как человек, который покупает оборудование.
+    Если не уверены — отвечайте «согласен» только когда оценка кажется разумной.</div>
+  <div class="bar"><i id="bar" style="width:0"></i></div>
+  <div id="view">загрузка…</div>
+</div>
+<script>
+const SCALE = {0: "не подходит", 1: "частично (важное условие не выполнено)", 2: "подходит, можно взять вместо", 3: "именно то, что искали"};
+const TYPES = {sku: "поиск по артикулу", exact_spec: "точные характеристики", semantic: "своими словами", typo: "с опечатками", mixed: "бренд + характеристики"};
+let items = [], i = 0;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+async function load() {
+  const r = await fetch("/api/check");
+  if (!r.ok) { document.getElementById("view").textContent = await r.text(); return; }
+  items = await r.json();
+  i = Math.max(0, items.findIndex(x => !x.answer));
+  if (items.every(x => x.answer)) i = items.length;
+  render();
+}
+
+function render() {
+  const answered = items.filter(x => x.answer).length;
+  document.getElementById("bar").style.width = (100 * answered / items.length) + "%";
+  if (i >= items.length) {
+    const agree = items.filter(x => x.answer && x.answer.agree).length;
+    document.getElementById("view").innerHTML = `<div class="card done"><b>Готово: ${answered} из ${items.length}.</b><br>
+      Согласие с ИИ-разметкой: ${answered ? Math.round(100 * agree / answered) : 0}%.<br>
+      <span class="muted small">Можно вернуться и изменить ответы кнопкой «Назад».</span>
+      <div class="nav"><button onclick="i=items.length-1;render()">← Назад</button><span></span></div></div>`;
+    return;
+  }
+  const x = items[i];
+  document.getElementById("view").innerHTML = `<div class="card">
+    <div class="muted small">${i + 1} из ${items.length} · ${TYPES[x.type] || x.type}</div>
+    <div class="muted small">Запрос пользователя:</div>
+    <div class="q">«${esc(x.query)}»</div>
+    <div class="muted small">Найденный товар:</div>
+    <div class="prod"><div class="t">${esc(x.title)}</div>${x.description ? `<div class="d">${esc(x.description)}</div>` : ""}</div>
+    <div class="ai">Оценка ИИ: <span class="g">${x.grade}</span> — ${SCALE[x.grade]}</div>
+    <div class="muted small">Причина: ${esc(x.reason)}</div>
+    <div class="btns">
+      <button class="yes" id="yes">✓ Согласен</button>
+      <button class="no" id="no">✗ Не согласен</button>
+    </div>
+    <div class="fix" id="fix"><div class="small">Какая оценка правильная?</div>
+      <div class="btns">${[0,1,2,3].map(g => `<button data-g="${g}" title="${SCALE[g]}">${g}</button>`).join("")}</div>
+      <div class="scale">0 — не подходит · 1 — частично · 2 — подходит · 3 — именно то</div></div>
+    ${x.answer ? `<div class="small muted" style="margin-top:10px">Ваш ответ: ${x.answer.agree ? "согласен" : "не согласен, правильно " + x.answer.grade}</div>` : ""}
+    <div class="nav"><button onclick="if(i>0){i--;render()}">← Назад</button>
+      <button onclick="i++;render()">Пропустить →</button></div>
+  </div>`;
+  document.getElementById("yes").onclick = () => save(true, null);
+  document.getElementById("no").onclick = () => document.getElementById("fix").classList.add("show");
+  document.querySelectorAll("#fix [data-g]").forEach(b => b.onclick = () => save(false, +b.dataset.g));
+}
+
+async function save(agree, grade) {
+  const x = items[i];
+  const r = await fetch("/api/check", {method: "POST", headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({qid: x.qid, key: x.key, agree, grade})});
+  if (!r.ok) { alert("Не сохранилось: " + await r.text()); return; }
+  x.answer = {agree, grade};
+  i++; render();
+}
+load();
+</script>
+</body>
+</html>

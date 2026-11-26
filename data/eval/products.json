@@ -1,0 +1,4131 @@
+{
+ "mpn:western digital:WD141PURP": {
+  "title": "Жесткий диск WD Purple Pro [WD141PURP] 14TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 14 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 59660.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-14tb-purple-pro-wd141purp/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS151052XA2A": {
+  "title": "Коммутатор D-Link DGS-1510-52X/A2A Настраиваемый стекируемый коммутатор SmartPro уровня 2+ с 48 портами 10/100/1000Base-T и 4 портами 10GBase-X SFP+",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Порты с PoE: 0",
+  "price": 78499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/224250/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:osnovo:SW72402L2": {
+  "title": "Коммутатор OSNOVO SW-72402/L2 Управляемый (L2+) гигабитный на 26 портов",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 26. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 27999.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183803/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:snr:SNRS2985G48T": {
+  "title": "Управляемый коммутатор уровня 2 SNR-S2985G-48T",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 59299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/273569/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+  "title": "Кабель NewMax FTP CCA, 4 пары, Кат.5e, PVC, серый, 305 метров",
+  "brand": "LANMASTER",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: CCA (омеднённый алюминий). Экранирование: FTP. Длина в упаковке: 305 м",
+  "price": 7199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/217585/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG2008P": {
+  "title": "Коммутатор TP-Link TL-SG2008P",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 12930.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2008p/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SW8050D": {
+  "title": "Коммутатор Osnovo SW-8050/D 5G 4PoE+ 90W неуправляемый",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 4. Управление: Неуправляемый",
+  "price": 7699.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/289793/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST16000NM000J": {
+  "title": "Жесткий диск Seagate [ST16000NM000J] 16TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 16 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин",
+  "price": 101299.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/232787/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST28000NT000": {
+  "title": "Жесткий диск Seagate Ironwolf Pro [ST28000NT000] 28TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 28 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 141399.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/186034/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSF1024D": {
+  "title": "Коммутатор TP-Link TL-SF1024D",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\". Потребляемая мощность: 3.53 Вт",
+  "price": 5570.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1024d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tenda:TEF1105P438W": {
+  "title": "Коммутатор Tenda TEF1105P-4-38W 5PORT 10/100M",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0",
+  "price": 2999.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/281364/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer": {
+  "title": "Жесткий диск WD Blue 2TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 17699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/283668/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer": {
+  "title": "Витая пара U/UTP CCA Cat5e PVC/LDPE 4х2х0,52 (305м) внешний",
+  "brand": "GEKAR-LAN",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: CCA (омеднённый алюминий). Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 4199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/288770/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST2000VX016": {
+  "title": "Жесткий диск Seagate 2Tb SkyHawk (ST2000VX016)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 17660.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-2tb-skyhawk-st2000vx016/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD60EZAX": {
+  "title": "Жесткий диск Western Digital 6Tb Blue (WD60EZAX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 6 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 29410.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-6tb-blue-wd60ezax/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mercusys:MS105G": {
+  "title": "Коммутатор Mercusys MS105G 5G неуправляемый",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 790.0,
+  "url": "https://komtek.net.ru/kommutator-mercusys-ms105g/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST22000NM001E": {
+  "title": "Жесткий диск Seagate [ST22000NM001E] 22TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 22 ТБ. Интерфейс: SAS. Скорость вращения: 7200 об/мин",
+  "price": 97999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/254763/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:toshiba:DT02ABA400V": {
+  "title": "Жесткий диск Toshiba 4Tb (DT02ABA400V)",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 15380.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-toshiba-4tb-dt02aba400v/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:snr:SNRSFPW5320": {
+  "title": "Модуль SFP SNR WDM (SNR-SFP-W53-20)",
+  "brand": "SNR",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP. BiDi (WDM, одно волокно): да",
+  "price": 1490.0,
+  "url": "https://komtek.net.ru/modul-sfp-snr-wdm-snr-sfp-w53-20/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:92f3c9b73662892cd780:offer": {
+  "title": "Коммутатор Managed L3 Switch 12x10GBase-X SFP+, RJ45 Console",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Управляемый L3",
+  "price": 61199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/218679/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mikrotik:CRS32824P4S": {
+  "title": "Коммутатор MikroTik CRS328-24P-4S+RM",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 50020.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs328-24p-4srm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSN204": {
+  "title": "Видеорегистратор HiWatch DS-N204(D)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+",
+  "price": 3500.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-n204-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+  "title": "IP-камера Dahua DH-IPC-HFW1839TCP-A-IL-0280B-S6 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Поддержка ONVIF: да",
+  "price": 7430.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hfw1839tcp-a-il-0280b-s6-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:itk:LC3C5E04129": {
+  "title": "Витая пара U/UTP кат.5E 4x2x24AWG LSZH черный (305м) ITK LC3-C5E04-129",
+  "brand": "ITK",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 20399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/230963/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+  "title": "Модуль SFP WDM, дальность до 3км (6dB), 1310нм (SNR) (560/18)",
+  "brand": "SNR",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP. Тип волокна: Одномодовое (SM). Длина волны передатчика: 1310 нм. BiDi (WDM, одно волокно): да. Дальность: 3 км",
+  "price": 745.0,
+  "url": "https://komtek.net.ru/modul-sfp-wdm-dalnost-do-3km-6db-1310nm-snr-560-18/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:69c13a3d03a69d98e88a:offer": {
+  "title": "Жесткий диск WD Ultrastar 7K8 0B36400 8TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SAS. Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 61599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/275513/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+  "title": "Коммутатор Trassir TR-NS13111S-120-8PoE",
+  "brand": "Trassir",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 8",
+  "price": 12199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183537/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD240PURP": {
+  "title": "Жесткий диск WD Surveillance Purple Pro [WD240PURP] 24TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 24 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 111599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/192144/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+  "title": "Сетевой коммутатор Smart L2 Surveillance Switch 8х1000Base-T PoE 802.3bt 90W, 2x1000Base-X SFP, PoE Budget 242W, Long-range PoE up to 250m",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3bt (PoE++). Бюджет PoE: 242 Вт. Управление: Smart / Web-управляемый",
+  "price": 29599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/239911/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hikvision:DS2CD2T83G24I": {
+  "title": "IP-камера Hikvision DS-2CD2T83G2-4I 2.8mm",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 8 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 80 м. Тип корпуса камеры: Цилиндрическая. Поддержка ONVIF: да",
+  "price": 10820.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2t83g2-4i-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:45ec966f047a0236a10d:offer": {
+  "title": "Управляемый коммутатор SNR уровня 2, 8 портов 10/100/1000Base-T и 2 порта 100/1000BASE-X (SFP)",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 10. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Скорость uplink: 100 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 19099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/188131/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:28MM": {
+  "title": "IP-камера HiWatch DS-I852M 2.8mm (DS-I852M(2.8MM))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Видеокодеки: H.264, H.265, H.265+",
+  "price": 3460.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i203-e-2.8mm-ds-i203-e-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WUH722020CLE6L4": {
+  "title": "Жесткий диск WD Ultrastar DC HC555 [WUH722020CLE6L4] 20TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 20 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 107699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/272896/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD40EFPX": {
+  "title": "Жесткий диск 4TB RED PLUS WD40EFPX WDC",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 5400 об/мин",
+  "price": 24399.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/252510/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1008P": {
+  "title": "Коммутатор TP-Link SMB TL-SG1008P Коммутатор 8-port Gigabit Switch с 4 портами PoE",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 4. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 5010.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1008p/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:neomax:NM11011": {
+  "title": "Кабель NEOMAX [NM11011] U/UTP cat.5e 4 пары (305 м) 0.48 мм (24 AWG) Медь LSZH, серый",
+  "brand": "NEOMAX",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 12299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/patch_kordy/283253/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST16000NM002H": {
+  "title": "Жесткий диск Seagate [ST16000NM002H] 16TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 16 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин",
+  "price": 86099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/223192/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T": {
+  "title": "Жесткий диск Toshiba L200 Mobile [HDWL120UZSVA/HDKGB84ZKA01T] 2TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 2.5\". Скорость вращения: 5400 об/мин",
+  "price": 16499.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/261570/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:ip-com:G1124P24250W": {
+  "title": "24-портовый гигабитный стоечный коммутатор IP-COM G1124P-24-250W с 24-портовым PoE",
+  "brand": "IP-COM",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 1000 Мбит/с. Бюджет PoE: 250 Вт. Исполнение: Для стойки 19\"",
+  "price": 28099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/259540/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD40EZZX": {
+  "title": "Жесткий диск Western Digital 4Tb Blue (WD40EZZX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 18740.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-4tb-blue-wd40ezzx/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hikvision:DS7616NXIK2": {
+  "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+  "brand": "Hikvision",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да. Число каналов: 16. Макс. ёмкость на слот: 16 ТБ",
+  "price": 15010.0,
+  "url": "https://komtek.net.ru/videoregistrator-hikvision-ds-7616nxi-k2-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD33PURZ": {
+  "title": "Жесткий диск WD Surveillance Purple [WD33PURZ] 3TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 3 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 18999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/284746/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:optimus:UM1E98P": {
+  "title": "Коммутатор Optimus UM1-E9/8P mini",
+  "brand": "Optimus",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 8. Стандарт PoE: IEEE 802.3af. Бюджет PoE: 90 Вт. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 15300.0,
+  "url": "https://komtek.net.ru/kommutator-optimus-um1-e9-8p-mini/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST12000VN0008": {
+  "title": "Жесткий диск Seagate Ironwolf [ST12000VN0008] 12TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 12 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 58999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/284560/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD43PURZ": {
+  "title": "Жесткий диск WD Purple Surveillance [WD43PURZ] 4TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 19600.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-4tb-purple-wd43purz/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST2000DM005": {
+  "title": "Жесткий диск Seagate 2Tb Barracuda (ST2000DM005)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 12890.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-2tb-barracuda-st2000dm005/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121052MPPE2A": {
+  "title": "Настраиваемый коммутатор D-Link DGS-1210-52MPP/E2A PROJ WebSmart с 48 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (порты 1-48 с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 740 Вт)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Порты SFP/SFP+: 4. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 740 Вт",
+  "price": 116399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/262314/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:SG105": {
+  "title": "Коммутатор Tenda SG105 Гигабитный с 5 портами",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 490.0,
+  "url": "https://komtek.net.ru/kommutator-tenda-sg105-5port-10-100-1000-fast-ethernet/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+  "title": "Модуль SFP с интерфейсом RJ45, до 100м (SNR) (560/15)",
+  "brand": "SNR",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP. Разъём: RJ-45. Дальность: 0.1 км",
+  "price": 1940.0,
+  "url": "https://komtek.net.ru/modul-sfp-s-interfeysom-rj45-do-100m-snr-560-15/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hikvision:28MM": {
+  "title": "IP-камера Hikvision DS-2CD2T87G2H-LI 2.8mm (DS-2CD2T87G2H-LI(2.8MM))",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Фокусное расстояние: 2.8 мм. Поддержка ONVIF: да",
+  "price": 9310.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2043g2-iu-2.8mm-ds-2cd2043g2-iu-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST12000NM0027": {
+  "title": "Жесткий диск Seagate [ST12000NM0027] 12TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 12 ТБ. Интерфейс: SAS. Скорость вращения: 7200 об/мин",
+  "price": 75999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/188070/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:origo:OS1108A1A": {
+  "title": "Неуправляемый 8-портовый коммутатор ORIGO OS1108/A1A 100 Мбит/с",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 1199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/254692/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mikrotik:CRS31816P2S": {
+  "title": "Коммутатор MikroTik CRS318-16P-2S+OUT",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 27040.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs318-16p-2sout/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSH216QA": {
+  "title": "Видеорегистратор HiWatch DS-H216QA(D)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265. Поддержка ONVIF: да. Число каналов: 4",
+  "price": 10330.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-h216qa-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121028PF5A": {
+  "title": "Коммутатор DGS-1210-28P/F5A Настраиваемый L2 PoE-коммутатор, 24x1000Base-T, 4хCombo 1000Base-T/SFP",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 2. Управление: Управляемый L2",
+  "price": 47899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/239829/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hikvision:DS2CD2322WDI": {
+  "title": "IP-камера Hikvision DS-2CD2322WD-I 4mm",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Разрешение: 2 Мп. Фокусное расстояние: 4 мм. Видеокодеки: H.264. Поддержка ONVIF: да",
+  "price": 15130.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2322wd-i-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDW1239VP-A-IL-0280B-S7 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм",
+  "price": 3640.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdw1239vp-a-il-0280b-s7-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121028PMEB2A": {
+  "title": "Управляемый коммутатор D-Link DGS-1210-28P/ME/B2A 2 уровня с 24 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (24 порта с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 193 Вт)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты SFP/SFP+: 4. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 193 Вт. Управление: Управляемый L2",
+  "price": 77499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/258931/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer": {
+  "title": "Видеорегистратор TRASSIR MiniNVR 4216R AnyIP",
+  "brand": "Trassir",
+  "category": "cctv.nvr",
+  "specs": "",
+  "price": 65980.0,
+  "url": "https://komtek.net.ru/videoregistrator-trassir-mininvr-4216r-anyip/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121010F1A": {
+  "title": "Коммутатор D-link DGS-1210-10/F1A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 9130.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1210-10-f1a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST16000VE004": {
+  "title": "Жесткий диск Seagate [ST16000VE004] 16TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 16 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 87199.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/222456/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mercusys:MS105": {
+  "title": "Коммутатор Mercusys MS105, 5 портов Ethernet 100 Мбит/с",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1080.0,
+  "url": "https://komtek.net.ru/kommutator-mercusys-ms105/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tenda:TEF1005D": {
+  "title": "Коммутатор TENDA 5PORT 10/100M TEF1005D",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0",
+  "price": 1399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/274185/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS121028MEA2B": {
+  "title": "Коммутатор D-link DGS-1210-28/ME/A2B",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 20960.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1210-28-me-a2b/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+  "title": "IP-камера Dahua DH-IPC-HFW2449SP-S-IL-0280B 2.8мм",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 4 Мп. Фокусное расстояние: 2.8 мм. Тип корпуса камеры: Цилиндрическая. Поддержка ONVIF: да",
+  "price": 5730.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hfw2449sp-s-il-0280b-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:3501d2b2a7685d7776cd:offer": {
+  "title": "Жесткий диск Seagate Barracuda 500GB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 0.5 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 7699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/241421/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS121052PMEB1A": {
+  "title": "Коммутатор D-Link DGS-1210-52P/ME/B1A, L2 Managed Switch with 48 10/100/1000Base-T ports and 4 1000Base-X SFP ports (8 PoE ports 802.3af/802.3at (30 W), 16 PoE ports 802.3af (15,4 W), PoE Budget 193 W). 16K Mac",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 4. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 193 Вт. Управление: Управляемый L2",
+  "price": 118799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/190855/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:L2L2": {
+  "title": "Коммутатор TP-Link 24-port Gigabit Managed PoE switch with 4 10G SFP+ ports, support 802.3af/at PoE, 1 console port, 19-inch rack mount, support L2/L2+ features.",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 31499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/184550/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:TEG1016G": {
+  "title": "Коммутатор Tenda TEG1016G",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 3920.0,
+  "url": "https://komtek.net.ru/kommutator-tenda-teg1016g/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDBW3241FP-AS-0306B 3.6mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 2 Мп. Фокусное расстояние: 3.6 мм",
+  "price": 7100.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdbw3241fp-as-0306b-3.6mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSF1005LP": {
+  "title": "Коммутатор TP-Link TL-SF1005LP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 4. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3010.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1005lp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSM321A2": {
+  "title": "Модуль SFP TP-Link TL-SM321A-2",
+  "brand": "TP-Link",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 1500.0,
+  "url": "https://komtek.net.ru/modul-sfp-tp-link-tl-sm321a-2/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST4000NT001": {
+  "title": "Жесткий диск Seagate IronWolf Pro [ST4000NT001] 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 38699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/247449/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG2218P": {
+  "title": "Коммутатор TP-Link TL-SG2218P JetStream Smart с 16 гигабитными портами PoE+ и 2 гигабитными портами SFP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Для стойки 19\"",
+  "price": 27040.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2218p/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSH104GA": {
+  "title": "Видеорегистратор HiWatch DS-H104GA(B)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Поддержка ONVIF: да",
+  "price": 3850.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-h104ga-b/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:e8c5708653e3e91b759b:offer": {
+  "title": "Коммутатор 48-port Gigabit PoE+ L2+ switch, 48 802.3af/at PoE+ ports, 4 Gb SFP slots, 1 RJ-45 + 1Micro-USB console ports, 348W PoE budget",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 348 Вт. Управление: Управляемый L2",
+  "price": 118799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/190239/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:toshiba:DT02ABA200V": {
+  "title": "Жесткий диск Toshiba Surveillance SMR [DT02ABA200V] 2TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 12940.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-toshiba-2tb-surveillance-dt02aba200v/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD85PURZ": {
+  "title": "Жесткий диск WD Purple [WD85PURZ] 8TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5640 об/мин. Для видеонаблюдения: да",
+  "price": 41490.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-8tb-purple-wd85purz/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:snr:SNRS2200G8TPOE": {
+  "title": "Управляемый PoE коммутатор SNR уровня 2 SNR-S2200G-8T-PoE",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Управление: Управляемый L2",
+  "price": 29299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/256575/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS121052MPMEB2A": {
+  "title": "Коммутатор D-link DGS-1210-52MP/ME/B2A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 80870.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1210-52mp-me-b2a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:67bc23543c92a54def06:offer": {
+  "title": "Жесткий диск Lenovo 1x8Tb SATA 7.2K 7XB7A00053 Hot Swapp 3.5′′",
+  "brand": "Lenovo",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 30199.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/282688/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:DSI214W": {
+  "title": "IP-камера HiWatch DS-I214W(С) 2.8mm (DS-I214W(С) (2.8 MM))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 10 м. Видеокодеки: H.264, H.265, H.265+",
+  "price": 7970.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i214w-s-2.8mm-ds-i214w-s-2.8-mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SW20600A": {
+  "title": "Коммутатор Osnovo SW-20600/A(80W) 6x100Mb 4PoE+ 80W неуправляемый",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 4. Управление: Неуправляемый",
+  "price": 4299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/274527/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mikrotik:CRS32624S": {
+  "title": "Коммутатор в стойку MikroTik CRS326-24S+2Q+RM , 24х SFP+, 2x QSFP+",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 24. Порты с PoE: 0. Исполнение: Для стойки 19\"",
+  "price": 110399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/229876/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:netis:ST3108GS": {
+  "title": "Коммутатор 8PORT 10/100/1000M ST3108GS NETIS",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0",
+  "price": 2199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/212789/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD10PURZ": {
+  "title": "Жесткий диск WD Purple [WD10PURZ] 1TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 12999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/262770/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:FS108": {
+  "title": "Коммутатор Cudy FS108",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 790.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-fs108/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121028XSMEB2A": {
+  "title": "Управляемый L2 коммутатор DGS-1210-28XS/ME/B2A с 24 портами 100/1000Base-X SFP и 4 портами 10GBase-X SFP+",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты SFP/SFP+: 24. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 59199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/221325/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:dahua:DHINVR1108HSS3H": {
+  "title": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H",
+  "brand": "Dahua",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да. Число каналов: 8. Слоты HDD: 1. Макс. ёмкость на слот: 8 ТБ",
+  "price": 4000.0,
+  "url": "https://komtek.net.ru/videoregistrator-dahua-dhi-nvr1108hs-s3-h/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS125052XMPA1A": {
+  "title": "Коммутатор D-Link DGS-1250-52XMP/A1A, L2 Smart Switch with 48 10/100/1000Base-T ports and 4 10GBase-X SFP+ ports (48 PoE ports 802.3af/802.3at (30 W), PoE Budget 370W).16K Mac address, 802.3x Flow Control, 4K",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 48. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 370 Вт. Управление: Smart / Web-управляемый",
+  "price": 105299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/243539/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:47349aca69e490bbdbaa:offer": {
+  "title": "Жесткий диск Seagate Mobile Barracuda25 Guardian 1TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 2.5\". Скорость вращения: 7200 об/мин",
+  "price": 23599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/258369/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:TEF1126P24250W": {
+  "title": "Коммутатор Tenda TEF1126P-24-250W 26-Портовый без управления FE c 24 портами PoE",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 26. Порты с PoE: 24. Бюджет PoE: 250 Вт",
+  "price": 25399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/250300/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:729211836bff63aac924:offer": {
+  "title": "IP-камера TP-LINK Tapo C100",
+  "brand": "TP-Link",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 2 Мп. Фокусное расстояние: 3.3 мм",
+  "price": 2870.0,
+  "url": "https://komtek.net.ru/ip-kamera-tp-link-tapo-c100/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:exegate:EX301067RUS": {
+  "title": "Кабель FTP Category 5e 305 м. (Exegate, 4х0,52мм, медь, внеш) только бухтами (EX301067RUS)",
+  "brand": "Exegate",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: FTP. Длина в упаковке: 305 м",
+  "price": 11910.0,
+  "url": "https://komtek.net.ru/kabel-ftp-category-5e-305-m.-exegate-4h0-52mm-med-vnesh-tolko-buhtami-ex301067rus/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer": {
+  "title": "IP-камера Dahua DH-IPC-C4KP-P-0280B 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Разрешение: 4 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Видеокодеки: H.264, H.265",
+  "price": 4040.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-c4kp-p-0280b-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSI453L": {
+  "title": "IP-камера HiWatch DS-I453L(D) 4mm (DS-I453L(D)(4mm))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 4 Мп. Фокусное расстояние: 4 мм. Дальность ИК-подсветки: 30 м",
+  "price": 8360.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i453l-d-4mm-ds-i453l-d-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mercusys:MS110P": {
+  "title": "Настольный коммутатор Mercusys MS110P с 10 портами 10/100 Мбит/с (8 портов PoE+)",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 10. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 8. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Настольный",
+  "price": 3499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/208567/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+  "title": "IP-камера TP-LINK Tapo C220",
+  "brand": "TP-Link",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 4 Мп. Тип корпуса камеры: Поворотная PTZ. Поддержка ONVIF: да",
+  "price": 3470.0,
+  "url": "https://komtek.net.ru/ip-kamera-tp-link-tapo-c220/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG2428P": {
+  "title": "Коммутатор TP-Link TL-SG2428P JetStream гигабитный Smart коммутатор на 24 порта PoE+ и 4 SFP-слота SMB",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 24. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Настольный",
+  "price": 30590.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2428p/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG3428XMP": {
+  "title": "Коммутатор TP-Link TL-SG3428XMP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 47400.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3428xmp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:2bf9467e67a24fd56871:offer": {
+  "title": "Коммутатор Managed L2 Switch 8x1000Base-T PoE, 2x1000Base-X SFP, PoE Budget 135W, RJ45 Console, 19\" w/brackets",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Бюджет PoE: 135 Вт. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 17299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/218653/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG1048": {
+  "title": "Коммутатор TP-Link TL-SG1048",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 27090.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1048/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:46b6a7c0ef765789c5ea:offer": {
+  "title": "Жесткий диск Toshiba L200 Slim 1TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 2.5\". Скорость вращения: 5400 об/мин",
+  "price": 14999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/261546/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST14000NM001G": {
+  "title": "Жесткий диск Seagate [ST14000NM001G] 14TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 14 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин",
+  "price": 73099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/288344/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+  "title": "Трансивер MikroTik S+RJ10",
+  "brand": "Mikrotik",
+  "category": "net.sfp",
+  "specs": "",
+  "price": 6250.0,
+  "url": "https://komtek.net.ru/transiver-mikrotik-srj10/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:netis:ST3108GC": {
+  "title": "Коммутатор Netis ST3108GC, неуправляемый (1000/мбит)",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 1799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/267217/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mercusys:MS106LP": {
+  "title": "Настольный коммутатор Mercusys MS106LP с 6 портами 10/100 Мбит/с (4 порта PoE+)",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 6. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 4. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Настольный",
+  "price": 2399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/245264/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:activecam:ACD8121IR2": {
+  "title": "IP-камера ActiveCam AC-D8121IR2 3.6mm",
+  "brand": "ActiveCam",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP66. Разрешение: 2 Мп. Фокусное расстояние: 3.6 мм. Дальность ИК-подсветки: 20 м. Видеокодеки: H.264. Поддержка ONVIF: да",
+  "price": 11090.0,
+  "url": "https://komtek.net.ru/ip-kamera-activecam-ac-d8121ir2-3.6mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+  "title": "Коммутатор Reyee 8-Port Gigabit L2 Managed PoE Switch, 8 Gigabit RJ45 PoE/PoE+ Ports,2 SFP Slots,125W PoE Power budget, Desktop Steel Case",
+  "brand": "Ruijie Networks",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 45. Стандарт PoE: IEEE 802.3at (PoE+). Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 12899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/251206/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+  "title": "IP-камера Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 4 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Тип корпуса камеры: Цилиндрическая. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 4090.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hfw1439tl1p-a-il-0280b-s7-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST1000VM002": {
+  "title": "Жесткий диск Seagate 1Tb Pipeline 5900rpm 64MB (ST1000VM002)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5900 об/мин. Для видеонаблюдения: да",
+  "price": 10820.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-1tb-pipeline-5900rpm-64mb-st1000vm002/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1218MP": {
+  "title": "Коммутатор TP-Link TL-SG1218MP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Макс. скорость порта: 1000 Мбит/с. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 20870.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1218mp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSM5310T": {
+  "title": "Модуль SFP TP-Link TL-SM5310-T",
+  "brand": "TP-Link",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 4010.0,
+  "url": "https://komtek.net.ru/modul-sfp-tp-link-tl-sm5310-t/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSN211": {
+  "title": "IP-камера HiWatch DS-N211 4mm",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP66. Разрешение: 1.3 Мп. Фокусное расстояние: 4 мм. Дальность ИК-подсветки: 15 м. Тип корпуса камеры: Купольная. Поддержка ONVIF: да",
+  "price": 10350.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-n211-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST10000VN000": {
+  "title": "Жесткий диск Seagate 10Tb IronWolf (ST10000VN000)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 51970.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-10tb-ironwolf-st10000vn000/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:8199afb70ed38307373d:offer": {
+  "title": "Коммутатор Tenda S105 5 Port 10/100 Fast Ethernet",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 390.0,
+  "url": "https://komtek.net.ru/kommutator-tenda-s105-5-port-10-100-fast-ethernet/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:4fe4c0377499e2d7c48a:offer": {
+  "title": "Коммутатор OSNOVO 48 портовый PoE коммутатор, 48*10/100 Base-T PoE, 2*GE Combo Uplink, PoE на порт до 30W, суммарная мощность PoE до 700W",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 100 Мбит/с. Порты с PoE: 48. Бюджет PoE: 700 Вт",
+  "price": 54299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183207/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST8000VX010": {
+  "title": "Жесткий диск Seagate [ST8000VX010] 8TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 45099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/252548/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG3428X": {
+  "title": "Коммутатор TP-Link TL-SG3428X",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 30760.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3428x/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:RJ45SFP": {
+  "title": "Коммутатор 24-port 10/100Mbps Unmanaged PoE+ Switch with 2 combo RJ-45/SFP uplink ports, metal case, rack mount, 24 802.3af/at compliant PoE+ ports, 2 gigabit combo RJ-45/SFP uplink ports, DIP switches for Extend mode, Isolation mode and Priority mode, up",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 100 Мбит/с. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 29799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/284361/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mikrotik:CRS3284C20S4S": {
+  "title": "Коммутатор 20PORT SFP 4SFP+ CRS328-4C-20S-4S+RM MIKROTIK",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 39860.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs328-4c-20s-4srm/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:cd6bcd49582582567698:offer": {
+  "title": "Коммутатор MikroTik Cloud Router Switch 318-16P-2S+OUT with 800MHz CPU, 256MB RAM, 16x Gigabit LAN with PoE-out, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), outdoor enclosure, mounting kit (power supply N",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с",
+  "price": 49799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/258648/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:DSN201": {
+  "title": "IP-камера HiWatch DS-N201 4mm",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP66. Разрешение: 1.3 Мп. Фокусное расстояние: 4 мм. Дальность ИК-подсветки: 15 м. Поддержка ONVIF: да",
+  "price": 8510.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-n201-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG2008": {
+  "title": "Коммутатор TP-Link TL-SG2008",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 9970.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2008-ru/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:40b8762a9b01d039fe88:offer": {
+  "title": "Жесткий диск Seagate Exos 7E10 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SAS. Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 41599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/231752/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST1000DM014": {
+  "title": "Жесткий диск Seagate 1Tb Barracuda (ST1000DM014)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 12690.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-1tb-barracuda-st1000dm014/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mercusys:MS105GP": {
+  "title": "Настольный коммутатор Mercusys MS105GP с 5 гигабитными портами (4 порта PoE+)",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 4. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Настольный",
+  "price": 3099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/245212/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mercusys:MS105GS": {
+  "title": "Коммутатор Mercusys MS105GS",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1000.0,
+  "url": "https://komtek.net.ru/kommutator-mercusys-ms105gs/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+  "title": "IP-камера TP-LINK Tapo C210",
+  "brand": "TP-Link",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 3 Мп. Фокусное расстояние: 3.83 мм. Видеокодеки: H.264. Поддержка ONVIF: да",
+  "price": 2740.0,
+  "url": "https://komtek.net.ru/ip-kamera-tp-link-tapo-c210/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:29c178a6497eea1ad217:offer": {
+  "title": "Жесткий диск Toshiba Surveillance S300 4TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 18699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/281661/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:TEF1109P8102W": {
+  "title": "Коммутатор 9PORT 10/100M PoE TEF1109P-8-102W TENDA",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 9. Макс. скорость порта: 100 Мбит/с. Бюджет PoE: 102 Вт",
+  "price": 7199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/185511/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST20000VE003": {
+  "title": "Жесткий диск Seagate SkyHawk AI Surveillance MTBF [ST20000VE003] 20TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 20 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 116199.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/270465/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD10EZEX": {
+  "title": "Жесткий диск Western Digital 1Tb Blue (WD10EZEX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 11490.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-1tb-blue-wd10ezex/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer": {
+  "title": "Сетевой коммутатор JetStream 24-port 10/100Mbps + 4-port Gigabit L2 Smart Switch with 24-port PoE+, PoE budget up to 250W, support PoE power management, with abundant L2 features,1U rack mountable, full managed via web UI/CLI/SSH/Telnet/SNMP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 100 Мбит/с. Стандарт PoE: IEEE 802.3at (PoE+). Бюджет PoE: 250 Вт. Управление: Smart / Web-управляемый. Исполнение: Для стойки 19\"",
+  "price": 52499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/262558/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:26977b72622532c5dcac:offer": {
+  "title": "Жесткий диск Seagate Barracuda 1TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 7399.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/221860/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG1024D": {
+  "title": "Коммутатор TP-Link TL-SG1024D",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 8820.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1024d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSF1008LP": {
+  "title": "Коммутатор TP-Link TL-SF1008LP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 4. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3780.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1008lp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:cdfa553c5d98c83dd2fc:offer": {
+  "title": "Коммутатор D-Link Gigabit Smart Switch with 24 10/100/1000Base-T ports and 4 Gigabit MiniGBIC (SFP) ports",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Smart / Web-управляемый",
+  "price": 26399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/253201/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:4e0dfbd9704ebde3867d:offer": {
+  "title": "Коммутатор JetStreamTM 16-Port 10GE SFP+ L2+ Managed Switch PORT: 16x 10G SFP+ Slots",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Порты SFP/SFP+: 16. Макс. скорость порта: 10000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 99899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/210528/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+  "title": "IP-камера TP-LINK Tapo C200",
+  "brand": "TP-Link",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 2 Мп. Фокусное расстояние: 4 мм. Тип корпуса камеры: Поворотная PTZ. Поддержка ONVIF: да",
+  "price": 2980.0,
+  "url": "https://komtek.net.ru/ip-kamera-tp-link-tapo-c200/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSH208UAF": {
+  "title": "Видеорегистратор HiWatch DS-H208UAF",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Число каналов: 8",
+  "price": 13500.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-h208uaf/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD20EZBX": {
+  "title": "Жесткий диск Western Digital 2Tb Blue (WD20EZBX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Скорость вращения: 7200 об/мин",
+  "price": 17150.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-2tb-blue-wd20ezbx/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hikvision:DS7732NXIK416P": {
+  "title": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D)",
+  "brand": "Hikvision",
+  "category": "cctv.nvr",
+  "specs": "Порты с PoE: 16. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да. Число каналов: 32. Входящий поток: 256 Мбит/с. Макс. ёмкость на слот: 16 ТБ",
+  "price": 36940.0,
+  "url": "https://komtek.net.ru/videoregistrator-hikvision-ds-7732nxi-k4-16p-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mikrotik:S85DLC05D": {
+  "title": "Модуль SFP Mikrotik S-85DLC05D",
+  "brand": "Mikrotik",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 1500.0,
+  "url": "https://komtek.net.ru/modul-sfp-mikrotik-s-85dlc05d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD44PURZ": {
+  "title": "Жесткий диск WD Purple Pro Surveillance [WD44PURZ] 4TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 17240.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-4tb-purple-wd44purz/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST4000VN006": {
+  "title": "Жесткий диск Seagate Ironwolf [ST4000VN006] 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Для видеонаблюдения: нет",
+  "price": 20200.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-4tb-ironwolf-st4000vn006/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tenda:TEG1005D": {
+  "title": "Коммутатор Tenda TEG1005D",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Исполнение: Настольный",
+  "price": 1899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/225023/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS110018PV2A": {
+  "title": "Коммутатор D-Link DGS-1100-18PV2/A 16G 2SFP 130W настраиваемый",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0",
+  "price": 23599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/277913/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DES1005CB1A": {
+  "title": "Коммутатор D-Link DES-1005C/B1A, 5x100Mbps",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 990.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/252067/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:DSN208P": {
+  "title": "Видеорегистратор HiWatch DS-N208P(C)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Число каналов: 8",
+  "price": 9350.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-n208p-c/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSM331T": {
+  "title": "Модуль SFP TP-Link TL-SM331T",
+  "brand": "TP-Link",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 1800.0,
+  "url": "https://komtek.net.ru/modul-sfp-tp-link-tl-sm331t/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG2210P": {
+  "title": "Коммутатор TP-Link SMB TL-SG2210P настольный",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 12340.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2210p-8port-10-100-1000/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SFPS1LC13G13101550": {
+  "title": "Модуль SFP OSNOVO SFP-S1LC13-G-1310-1550",
+  "brand": "OSNOVO",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 1600.0,
+  "url": "https://komtek.net.ru/modul-sfp-osnovo-sfp-s1lc13-g-1310-1550/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:FS1016": {
+  "title": "Коммутатор Cudy FS1016",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 3110.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-fs1016/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST8000NT001": {
+  "title": "Жесткий диск Seagate Ironwolf Pro [ST8000NT001] 8TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 48999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/205987/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG1218MPE": {
+  "title": "Коммутатор TP-Link TL-SG1218MPE",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Макс. скорость порта: 1000 Мбит/с. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 25600.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1218mpe/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD221PURP": {
+  "title": "Жесткий диск WD Purple PRO [WD221PURP] 22TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 22 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 118899.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/284924/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST10000NT001": {
+  "title": "Жесткий диск Seagate Ironwolf Pro [ST10000NT001] 10TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 10000 об/мин. Для видеонаблюдения: нет",
+  "price": 54199.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/247788/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:1abb7f900ae7c3716a69:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDBW2231RP-ZS 2.7-13.5мм",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 2 Мп. Фокусное расстояние: 2.7 мм. Тип корпуса камеры: Купольная. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 5640.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdbw2231rp-zs-2.7-13.5mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSM5110SR": {
+  "title": "Модуль SFP TP-Link TL-SM5110-SR",
+  "brand": "TP-Link",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 2240.0,
+  "url": "https://komtek.net.ru/modul-sfp-tp-link-tl-sm5110-sr/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS1005AG1A": {
+  "title": "Коммутатор D-link DGS-1005A/G1A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 985.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1005a-g1a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+  "title": "IP-камера Tenda CP3",
+  "brand": "Tenda",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 9 В. Разрешение: 2 Мп. Фокусное расстояние: 4 мм. Тип корпуса камеры: Поворотная PTZ. Видеокодеки: H.264",
+  "price": 1510.0,
+  "url": "https://komtek.net.ru/ip-kamera-tenda-cp3/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS1026MPA1A": {
+  "title": "Сетевое оборудование D-Link DGS-1026MP/A1A Неуправляемый коммутатор с 24 портами 10/100/1000Base-T, 2 комбо-портами 100/1000Base-T/SFP и функцией энергосбережения (24 порта с поддержкой PoE 802.3af/at (30 Вт))",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 30 Вт. Управление: Неуправляемый",
+  "price": 31099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/181082/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG2210MP": {
+  "title": "Коммутатор TP-Link TL-SG2210MP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 8. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 150 Вт. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 16560.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2210mp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS110005PDV2": {
+  "title": "Коммутатор D-Link DGS-1100-05PDV2 5G 2PoE настраиваемый",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 2",
+  "price": 7099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/182292/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD161KFGX": {
+  "title": "Жесткий диск Western Digital 16Tb Red Pro (WD161KFGX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 16 ТБ. Скорость вращения: 7200 об/мин",
+  "price": 92020.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-16tb-red-pro-wd161kfgx/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+  "title": "Кабель витая пара Cabeus UTP-4P-Cat.5e-SOLID-GY-LIGHT UTP (U/UTP), категория 5e, 4 пары 0,47мм (24 AWG), PVC нг(А)-LS, серый (305 м)",
+  "brand": "Cabeus",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 14399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/patch_kordy/226162/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD102PURP": {
+  "title": "Жесткий диск WD Purple Pro [WD102PURP] 10TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 53999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/182960/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+  "title": "IP-камера Dahua DH-IPC-HFW2249SP-S-IL-0280B-S2 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Тип корпуса камеры: Цилиндрическая. Поддержка ONVIF: да",
+  "price": 5430.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hfw2249sp-s-il-0280b-s2-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:dahua:DHINVR21084KS3": {
+  "title": "Видеорегистратор Dahua DHI-NVR2108-4KS3",
+  "brand": "Dahua",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да. Число каналов: 8. Слоты HDD: 1. Макс. ёмкость на слот: 20 ТБ",
+  "price": 5100.0,
+  "url": "https://komtek.net.ru/videoregistrator-dahua-dhi-nvr2108-4ks3/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:toshiba:HDWT840UZSVA": {
+  "title": "Жесткий диск Toshiba 4Tb S300 Surveillance (HDWT840UZSVA)",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 16050.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-toshiba-4tb-s300-surveillance-hdwt840uzsva/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSF1024": {
+  "title": "Сетевой коммутатор TP-Link SMB TL-SF1024 Коммутатор 24-port 10/100M Switch, 1U 19-inch rack-mountable steel case",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\". Потребляемая мощность: 3.53 Вт",
+  "price": 5880.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1024/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:IPCT020": {
+  "title": "IP-камера HiWatch IPC-T020(С) 2.8mm",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Степень защиты IP: IP67. Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 2110.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ipc-t020-s-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer": {
+  "title": "Коммутатор Unmanaged Switch 16x1000Base-T PoE, 2x1000Base-X SFP, PoE Budget 200W, Long-range PoE up to 250m, 19\" w/brackets",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Бюджет PoE: 200 Вт. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 18099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/218837/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:toshiba:MG09SCA16TE": {
+  "title": "Жесткий диск Toshiba 16 MG09 [MG09SCA16TE] 16TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 16 ТБ. Интерфейс: SAS. Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 87799.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/247073/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS121052MPPMEB3A": {
+  "title": "Управляемый коммутатор 2 уровня D-Link DGS-1210-52MPP/ME/B3A PROJ с 48 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (48 портов с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 740 Вт)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Порты SFP/SFP+: 4. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 740 Вт. Управление: Управляемый L2",
+  "price": 155799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/208273/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:TEG1050F": {
+  "title": "Коммутатор 48PORT 1000M 2SFP TENDA TEG1050F",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Порты SFP/SFP+: 2. Порты с PoE: 0",
+  "price": 29599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/199654/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG3428": {
+  "title": "Коммутатор TP-Link TL-SG3428",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 18840.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3428/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD64PURZ": {
+  "title": "Жесткий диск WD Purple Surveillance 256 Мб об/мин [WD64PURZ] 6TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 6 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 29070.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-6tb-purple-wd64purz/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:snr:SNRS2982G24TPOE": {
+  "title": "Управляемый PoE коммутатор SNR уровня 2 SNR-S2982G-24T-PoE",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Управление: Управляемый L2",
+  "price": 60899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/191652/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS1008AF1A": {
+  "title": "Неуправляемый коммутатор D-Link DGS-1008A/F1A с 8 портами 10/100/1000Base-T {20} (465291)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1560.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1008a-f1a/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD11PURZ": {
+  "title": "Жесткий диск SATA 1TB 6GB/S 64MB PURPLE WD11PURZ WDC",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 12799.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/194408/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1016DE": {
+  "title": "Коммутатор TP-Link TL-SG1016DE",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 9800.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1016de/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST24000NM001K": {
+  "title": "Жесткий диск Seagate Exos X24 [ST24000NM001K] 24TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 24 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 129099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/290662/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:HC555": {
+  "title": "Жесткий диск WD DC HC555 WUH722020CLE604_0B48696 20TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 20 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин",
+  "price": 107599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/216876/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mikrotik:RB260GS": {
+  "title": "Сетевой коммутатор MikroTik RB260GS RouterBOARD 260GS 5-port Gigabit smart switch with SFP cage, SwOS, plastic case, PSU",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Smart / Web-управляемый",
+  "price": 7599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/275901/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST8000DM004": {
+  "title": "Жесткий диск Seagate [ST8000DM004] 8TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: нет",
+  "price": 36850.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-8tb-barracuda-st8000dm004/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+  "title": "Кабель UTP Category 5e 305 м. (PROconnect, 4х2x0,48мм, медь, внутр) только бухтами (01-0052)",
+  "brand": "Proconnect",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 12250.0,
+  "url": "https://komtek.net.ru/kabel-utp-category-5e-305-m.-proconnect-4h2x0-48mm-med-vnutr-tolko-buhtami-01-0052/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS151028X": {
+  "title": "Сетевой коммутатор D-Link DGS-1510-28X, SmartPro с 24 портами 10/100/1000Base-T и 4 портами 10GBase-X SFP+",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты с PoE: 0",
+  "price": 38899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/185114/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST8000VX009": {
+  "title": "Жесткий диск Seagate SkyHawk Surveillance [ST8000VX009] 8TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Для видеонаблюдения: да",
+  "price": 38530.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-8tb-skyhawk-surveillance-st8000vx009/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST4000VX015": {
+  "title": "Жесткий диск Seagate [ST4000VX015] 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Для видеонаблюдения: да",
+  "price": 15460.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-4tb-skyhawk-st4000vx015/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS1016DJ1A": {
+  "title": "Коммутатор D-Link DGS-1016D/J1A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 5500.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1016d-j1a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121010PF3A": {
+  "title": "Коммутатор D-Link DGS-1210-10P/F3A 8G управляемый",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 15460.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1210-10p-f3a/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSN3082": {
+  "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Макс. ёмкость на слот: 8 ТБ",
+  "price": 10810.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-n308-2-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SW70800": {
+  "title": "Коммутатор Osnovo SW-70800 неуправляемый",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 3899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/208559/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG105PE": {
+  "title": "Коммутатор TP-Link TL-SG105PE",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 4820.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg105pe/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:ST2000DM005": {
+  "title": "Жесткий диск WD диск/ Blue [ST2000DM005] 4TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: нет",
+  "price": 20699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/274815/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG1016D": {
+  "title": "Коммутатор TP-Link TL-SG1016D 10/100/1000",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 7100.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1016d-10-100-1000/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+  "title": "Модуль SFP MikroTik S-RJ01",
+  "brand": "Mikrotik",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 2710.0,
+  "url": "https://komtek.net.ru/modul-sfp-mikrotik-s-rj01/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer": {
+  "title": "Жесткий диск Seagate Barracuda 2TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 15099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/195378/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hikvision:DS2CD2047G2HLIU": {
+  "title": "IP-камера Hikvision DS-2CD2047G2H-LIU 4mm (DS-2CD2047G2H-LIU(4MM))",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Фокусное расстояние: 4 мм",
+  "price": 10860.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2047g2h-liu-4mm-ds-2cd2047g2h-liu-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST1000VX013": {
+  "title": "Жесткий диск Seagate 1Tb SkyHawk (ST1000VX013)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 12340.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-1tb-skyhawk-st1000vx013/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSF1005D": {
+  "title": "Коммутатор TP-Link TL-SF1005D",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный. Потребляемая мощность: 2.2 Вт",
+  "price": 760.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1005d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mikrotik:CRS51816XS2XQ": {
+  "title": "Коммутатор MikroTik CRS518-16XS-2XQ",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0",
+  "price": 378399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/239369/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:keenetic:KN4710": {
+  "title": "Коммутатор Keenetic KN-4710",
+  "brand": "Keenetic",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 9. Макс. скорость порта: 1000 Мбит/с. Бюджет PoE: 120 Вт. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 9550.0,
+  "url": "https://komtek.net.ru/kommutator-keenetic-kn-4710/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDW1839TP-A-IL-0280B-S6 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 8 Мп. Фокусное расстояние: 2.8 мм. Тип корпуса камеры: Турельная. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 6500.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdw1839tp-a-il-0280b-s6-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tenda:TEG1016M": {
+  "title": "Коммутатор Tenda TEG1016M",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 2370.0,
+  "url": "https://komtek.net.ru/kommutator-tenda-teg1016m/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:GS1024": {
+  "title": "Коммутатор Cudy GS1024",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 4730.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-gs1024/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSL1226P": {
+  "title": "Коммутатор TP-Link TL-SL1226P",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 45. Стандарт PoE: IEEE 802.3at (PoE+). Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 21210.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sl1226p/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSH116GA": {
+  "title": "Видеорегистратор HiWatch DS-H116GA(B)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265. Поддержка ONVIF: да",
+  "price": 8020.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-h116ga-b/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SW62444": {
+  "title": "Коммутатор Osnovo SW-62444(400W)",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0",
+  "price": 42199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/289527/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:TEG1024D": {
+  "title": "Коммутатор TENDA TEG1024D 24-Port 10/100/1000 Gigabit Switch",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0",
+  "price": 7599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/270264/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:dahua:DHINVR41164KS3": {
+  "title": "Видеорегистратор Dahua DHI-NVR4116-4KS3",
+  "brand": "Dahua",
+  "category": "cctv.nvr",
+  "specs": "Число каналов: 16. Слоты HDD: 1",
+  "price": 11710.0,
+  "url": "https://komtek.net.ru/videoregistrator-dahua-dhi-nvr4116-4ks3/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+  "title": "Кабель информационный Lanmaster LAN-6EFTP-OUT кат.6 F/UTP общий экран 4X2X23AWG PE внешний 305м черный",
+  "brand": "LANMASTER",
+  "category": "cable.twisted_pair",
+  "specs": "Экранирование: FTP. Длина в упаковке: 305 м",
+  "price": 36499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/208067/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS110010MEA2A": {
+  "title": "Коммутатор D-link DGS-1100-10/ME/A2A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 8530.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1100-10-me-a2a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+  "title": "Кабель TWT FTP, серии XS, 4 пары, Кат.5е, для внешней прокладки, 305 м",
+  "brand": "LANMASTER",
+  "category": "cable.twisted_pair",
+  "specs": "Экранирование: FTP. Длина в упаковке: 305 м",
+  "price": 17599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/217615/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:LS1005G": {
+  "title": "Коммутатор TP-Link LS1005G",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 990.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-ls1005g/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSS908P": {
+  "title": "Коммутатор Hikvision HiWatch DS-S908P(B)",
+  "brand": "HiWatch",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0",
+  "price": 8799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/252709/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+  "title": "IP-камера Dahua DH-IPC-HFW2249SP-S-IL-0280B 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Фокусное расстояние: 2.8 мм. Тип корпуса камеры: Цилиндрическая. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 5530.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hfw2249sp-s-il-0280b-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+  "title": "IP-камера Dahua DH-IPC-T1E20P-A-0280B 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 1680.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-t1e20p-a-0280b-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:b126e7ecdd363ae6d270:offer": {
+  "title": "Жесткий диск Seagate Exos 7E10 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 34999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/237378/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+  "title": "ПО TRASSIR для IP камер",
+  "brand": "Trassir",
+  "category": "cctv.ip_camera",
+  "specs": "",
+  "price": 8860.0,
+  "url": "https://komtek.net.ru/po-trassir-dlya-ip-kamer/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:GS105P": {
+  "title": "Коммутатор Cudy GS105P",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 2150.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-gs105p/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer": {
+  "title": "IP-камера Dahua DH-IPC-HFW3249EP-AS-LED-0360B 3.6mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 2 Мп. Фокусное расстояние: 3.6 мм. Дальность ИК-подсветки: 30 м. Тип корпуса камеры: Цилиндрическая. Поддержка ONVIF: да",
+  "price": 10650.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hfw3249ep-as-led-0360b-3.6mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS110008V2": {
+  "title": "Коммутатор D-Link DGS-1100-08V2 8-ports, DGS-1100-08V2/A1A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты с PoE: 0",
+  "price": 4499.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/262090/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tenda:TEG1016D": {
+  "title": "Сетевое оборудование TENDA TEG1016D Коммутатор 16-Port 10/100/1000 Gigabit Switch",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3330.0,
+  "url": "https://komtek.net.ru/kommutator-tenda-teg1016d/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+  "title": "Кабель витая пара PROconnect FTP 4PR 24AWG, CCA, CAT5e, наружный (OUTDOOR), бухта 305 м",
+  "brand": "Proconnect",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: CCA (омеднённый алюминий). Экранирование: FTP. Длина в упаковке: 305 м",
+  "price": 6399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/264061/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:exegate:EX281815RUS": {
+  "title": "Кабель UTP Category 5e 305 м. (Exegate, 4х0,50мм, медь, внутр) только бухтами (EX281815RUS)",
+  "brand": "Exegate",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 8130.0,
+  "url": "https://komtek.net.ru/kabel-utp-category-5e-305-m.-exegate-4h0-50mm-med-vnutr-tolko-buhtami-ex281815rus/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG3452": {
+  "title": "Коммутатор TP-Link TL-SG3452",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 34310.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3452/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:91b4235d74845cb52b47:offer": {
+  "title": "Жесткий диск HDD Western Digital Surveillance Purple Pro8TB 7200rpm SATA-III 256Mb 3.5′′",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 8 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 45299.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/207700/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST4000DM004": {
+  "title": "Жесткий диск Seagate Barracuda [ST4000DM004] 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: нет",
+  "price": 16470.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-4tb-barracuda-st4000dm004/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:netis:ST3116P": {
+  "title": "Коммутатор Netis ST3116P неуправляемый настольный 16x10/100",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 2199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/182714/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:dahua:DHINVR41084KS3": {
+  "title": "Видеорегистратор Dahua DHI-NVR4108-4KS3",
+  "brand": "Dahua",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да. Число каналов: 8. Слоты HDD: 1. Макс. ёмкость на слот: 20 ТБ",
+  "price": 9600.0,
+  "url": "https://komtek.net.ru/videoregistrator-dahua-dhi-nvr4108-4ks3/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD40EZAX": {
+  "title": "Жесткий диск WD Blue [WD40EZAX] 4TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин",
+  "price": 18590.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-4tb-blue-wd40ezax/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:LS1008": {
+  "title": "Коммутатор TP-Link LS1008 8x100Mb неуправляемый",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 760.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-ls1008/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST12000VE003": {
+  "title": "Жесткий диск Seagate SkyHawk AI [ST12000VE003] 12TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 12 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 69599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/191521/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:bebefc662c88ef9633cf:offer": {
+  "title": "IP-камера TP-LINK Tapo C310",
+  "brand": "TP-Link",
+  "category": "cctv.ip_camera",
+  "specs": "Степень защиты IP: IP66. Разрешение: 3 Мп. Фокусное расстояние: 3.9 мм. Дальность ИК-подсветки: 30 м. Поддержка ONVIF: да",
+  "price": 4250.0,
+  "url": "https://komtek.net.ru/ip-kamera-tp-link-tapo-c310/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1005D": {
+  "title": "Коммутатор TP-Link TL-SG1005D",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1160.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1005d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:5db91b05d0d10ebba027:offer": {
+  "title": "Коммутатор Trassir TR-NS11191S-285-16PoE",
+  "brand": "Trassir",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 16",
+  "price": 26399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183483/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mercusys:MS108GS": {
+  "title": "Коммутатор Mercusys MS108GS",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1380.0,
+  "url": "https://komtek.net.ru/kommutator-mercusys-ms108gs/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:HC550": {
+  "title": "Жесткий диск WD DC HC550 0F38353 18TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Интерфейс: SAS. Скорость вращения: 7200 об/мин",
+  "price": 93399.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/192412/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST32000VE000": {
+  "title": "Жесткий диск Seagate Surveillance SkyHawkAI [ST32000VE000] 32TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 32 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 147199.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/192473/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:DSI400": {
+  "title": "IP-камера HiWatch DS-I400(С) 2.8 mm (DS-I400(С) (2.8 mm))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 4 Мп. Тип корпуса камеры: Цилиндрическая. Видеокодеки: H.264, H.265",
+  "price": 5470.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i400-s-2.8-mm-ds-i400-s-2.8-mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SW80804ILS": {
+  "title": "Коммутатор Osnovo SW-80804/ILS SW-80804/ILS(PORT 90W,300W) управляемый",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 80899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/198342/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:DSH216UAF": {
+  "title": "Видеорегистратор HiWatch DS-H216UAF",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 25340.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-h216uaf/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hikvision:DSS908P": {
+  "title": "Коммутатор Hikvision DS-S908P(B)",
+  "brand": "Hikvision",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 4770.0,
+  "url": "https://komtek.net.ru/kommutator-hikvision-ds-s908p-b/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:FS1024": {
+  "title": "Коммутатор Cudy FS1024",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 3370.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-fs1024/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD181PURP": {
+  "title": "Жесткий диск WD Purple Pro [WD181PURP] 18TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 18 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 106980.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-18tb-purple-pro-wd181purp/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD23PURZ": {
+  "title": "Жесткий диск WD Purple [WD23PURZ] 2TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 14280.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-2tb-purple-wd23purz/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST14000NM000J": {
+  "title": "Жесткий диск Seagate Exos X18 [ST14000NM000J] 14TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 14 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 65999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/228678/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:cudy:FS1010PG": {
+  "title": "Коммутатор Cudy FS1010PG (PoE)",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 10. Макс. скорость порта: 100 Мбит/с. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 2260.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-fs1010pg-poe/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:toshiba:MG11ACA16TE": {
+  "title": "Жесткий диск Toshiba [MG11ACA16TE] 16TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 16 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин",
+  "price": 81899.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/273707/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer": {
+  "title": "Коммутатор 16-port Gigabit PoE Easy Smart switch, 802.3af on ports 1-16, PoE budget 192 watts, desktop and rack-mountable",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3af. Управление: Smart / Web-управляемый",
+  "price": 38299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/232801/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:origo:OS1218P190WA1A": {
+  "title": "Неуправляемый PoE-коммутатор ORIGO OS1218P/190W/A1A 16x100Base-TX PoE+, 2x1000Base-T, PoE-бюджет 190 Вт, корпус металл",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3at (PoE+). Бюджет PoE: 190 Вт. Управление: Неуправляемый",
+  "price": 13599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/286782/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:activecam:ACD7121IR1": {
+  "title": "IP-камера ActiveCam AC-D7121IR1 2.8mm",
+  "brand": "ActiveCam",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 10 м",
+  "price": 13110.0,
+  "url": "https://komtek.net.ru/ip-kamera-activecam-ac-d7121ir1-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD241PURP": {
+  "title": "Жесткий диск WD Purple Pro [WD241PURP] 24TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 24 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 149699.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/216322/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG3428MP": {
+  "title": "Коммутатор TP-Link TL-SG3428MP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 48330.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3428mp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG2218": {
+  "title": "Коммутатор TP-Link TL-SG2218",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 21550.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg2218/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:FS108D": {
+  "title": "Коммутатор Cudy FS108D",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 650.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-fs108d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:7a61e8cbbd2698dad707:offer": {
+  "title": "Коммутатор Trassir TR-NS1109-120-8PoE неуправляемый",
+  "brand": "Trassir",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 8. Управление: Неуправляемый",
+  "price": 9199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183422/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:LS1008G": {
+  "title": "Коммутатор TP-Link LS1008G",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1860.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-ls1008g/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:synology:HAS530012T": {
+  "title": "Жесткий диск Synology [HAS5300-12T] 12TB",
+  "brand": "Synology",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 12 ТБ. Интерфейс: SAS. Скорость вращения: 7200 об/мин",
+  "price": 117299.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/180987/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD20EFPX": {
+  "title": "Жесткий диск WD Red Plus [WD20EFPX] 2TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин",
+  "price": 18690.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-2tb-red-plus-wd20efpx/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:512E4KN": {
+  "title": "Жесткий диск Seagate Exos X20 [512E/4KN] 20TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 101299.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/228535/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:460fe5b02012d21c5352:offer": {
+  "title": "Коммутатор Managed L2 Switch 8x1000Base-T, 2x1000Base-X SFP, RJ45 Console, 19\" w/brackets",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 13999.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/218625/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST4000VX016": {
+  "title": "Жесткий диск Seagate Skyhawk [ST4000VX016] 4TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 18380.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-4tb-skyhawk-st4000vx016/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD4003FFBX": {
+  "title": "Жесткий диск WD Red Pro [WD4003FFBX] 4TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин",
+  "price": 40599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/271592/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:cudy:GS1016": {
+  "title": "Коммутатор Cudy GS1016",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3350.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-gs1016/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1428PE": {
+  "title": "Коммутатор TP-Link TL-SG1428PE Easy Smart 28?портовый гигабитный коммутатор с 24 портами PoE+ SMB",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 24. Стандарт PoE: IEEE 802.3at (PoE+). Управление: Smart / Web-управляемый",
+  "price": 36299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/255682/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD10EARZ": {
+  "title": "Жесткий диск WD Blue [WD10EARZ] 1TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: нет",
+  "price": 13099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/266730/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG1016PE": {
+  "title": "Коммутатор TP-LINK SMB TL-SG1016PE Easy Smart гигабитный 16-портовый коммутатор с 8 портами PoE+",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 8. Стандарт PoE: IEEE 802.3at (PoE+). Управление: Smart / Web-управляемый",
+  "price": 18299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/197013/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hikvision:DS7716NXIK416P": {
+  "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+  "brand": "Hikvision",
+  "category": "cctv.nvr",
+  "specs": "Порты с PoE: 16. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да. Число каналов: 16. Макс. ёмкость на слот: 16 ТБ",
+  "price": 25900.0,
+  "url": "https://komtek.net.ru/videoregistrator-hikvision-ds-7716nxi-k4-16p-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST6000VX009": {
+  "title": "Жесткий диск Seagate 6Tb SkyHawk (ST6000VX009)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 6 ТБ. Форм-фактор диска: 3.5\". Для видеонаблюдения: да",
+  "price": 28050.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-6tb-skyhawk-st6000vx009/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSX1008": {
+  "title": "Коммутатор TP-Link TL-SX1008",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 47740.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sx1008/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:toshiba:MG10ADA10TEV": {
+  "title": "Жесткий диск Toshiba S300 AI Surveillance [MG10ADA10TE-V] 10TB",
+  "brand": "Toshiba",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 51499.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/291655/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:origo:OS3228A1A": {
+  "title": "Коммутатор OS3228/A1A",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0",
+  "price": 24799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/185390/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS110005V2A1A": {
+  "title": "Коммутатор D-link DGS-1100-05V2 (DGS-1100-05V2/A1A)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 2580.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1100-05v2-dgs-1100-05v2-a1a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:osnovo:SW7028": {
+  "title": "Гигабитный коммутатор OSNOVO SW-7028, 8 *SFP 1000Base-FX, 2 x10/100/1000Base-T",
+  "brand": "OSNOVO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Порты SFP/SFP+: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0",
+  "price": 20599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/219486/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:rexant:010152R": {
+  "title": "Кабель FTP Category 5e 305 м. (Rexant, 4х2х0.48mm, медь) только бухтами (01-0152-R)",
+  "brand": "Rexant",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: FTP. Длина в упаковке: 305 м",
+  "price": 14280.0,
+  "url": "https://komtek.net.ru/kabel-ftp-category-5e-305-m.-rexant-4h2h0.48mm-med-tolko-buhtami-01-0152-r/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:dahua:DHSG1005LP": {
+  "title": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP",
+  "brand": "Dahua",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Бюджет PoE: 36 Вт. Управление: Неуправляемый",
+  "price": 3099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/271817/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer": {
+  "title": "Коммутатор Smart L2 Switch 8х1000Base-T PoE, 2х1000Base-X SFP, PoE Budget 130W, Compact CLI",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Бюджет PoE: 130 Вт. Управление: Smart / Web-управляемый",
+  "price": 27399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/239852/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:origo:OS3254A1A": {
+  "title": "Коммутатор OS3254/A1A",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0",
+  "price": 66699.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/185442/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:ip-com:G3310F": {
+  "title": "Коммутатор управляемый IP-COM G3310F , настенный, 1000 Мбит/сек, 8 port, SFPx2",
+  "brand": "IP-COM",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Порты SFP/SFP+: 2. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 12399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/259574/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG105M2": {
+  "title": "Коммутатор TP-Link TL-SG105-M2",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3950.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg105-m2/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121010PMEB1A": {
+  "title": "Коммутатор D-link DGS-1210-10P/ME/B1A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 26190.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1210-10p-me-b1a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:origo:OS1216A1A": {
+  "title": "Неуправляемый коммутатор ORIGO OS1216/A1A 16x100Base-TX, корпус металл",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 4399.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/272664/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:origo:OS1105A1A": {
+  "title": "Неуправляемый коммутатор 5-портовый 10/100 Мбит/с ORIGO OS1105/A1A",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 999.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/254639/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST2000VX017": {
+  "title": "Жесткий диск Seagate SkyHawk [ST2000VX017] 2TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 13600.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-2tb-skyhawk-st2000vx017/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDW1230T1P-A-0280B-S7 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм. Тип корпуса камеры: Купольная",
+  "price": 2440.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdw1230t1p-a-0280b-s7-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG3452X": {
+  "title": "Коммутатор 48-портовый гигабитный управляемый уровня 2+ TP-Link TL-SG3452X JetStream с четырьмя слотами SFP+ 10 Гбит/с",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 48. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 48500.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3452x/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:ip-com:G3310P8150W": {
+  "title": "Коммутатор IP-COM G3310P-8-150W PoE с облачным управлением 8GE+2SFP",
+  "brand": "IP-COM",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 2. Бюджет PoE: 150 Вт",
+  "price": 25599.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/259594/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:2812MM": {
+  "title": "IP-камера HiWatch DS-I458Z(B) 2.8-12mm (DS-I458Z(B)(2.8-12MM))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Фокусное расстояние: 2.8 мм",
+  "price": 7050.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i458z-b-2.8-12mm-ds-i458z-b-2.8-12mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mikrotik:CRS3051G4S": {
+  "title": "Коммутатор [CRS305-1G-4S+IN] Mikrotik CRS305-1G-4S+IN",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 15370.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs305-1g-4sin/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:mikrotik:CRS35448P4S": {
+  "title": "Коммутатор MikroTik CRS354-48P-4S+2Q+RM",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 88130.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs354-48p-4s2qrm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:netis:ST3108C": {
+  "title": "Коммутатор Netis ST3108C",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 695.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-netis-st3108c/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS121028MPF3A": {
+  "title": "Настраиваемый L2 коммутатор D-Link DGS-1210-28MP/F3A с 24 портами 10/100/1000Base-T и 4 комбо-портами 100/1000Base-T/SFP (24 порта PoE 802.3af/at, PoE-бюджет 193 Вт)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты с PoE: 24. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 193 Вт. Управление: Управляемый L2",
+  "price": 56299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/211357/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:HA340": {
+  "title": "Жесткий диск WD DC HA340 WUS721210BLE6L4_0B47062 10TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 7200 об/мин",
+  "price": 59999.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/284452/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:activecam:MYACD7101IR1": {
+  "title": "IP-камера ActiveCam MYAC-D7101IR1 3.6mm «PokeCam»",
+  "brand": "ActiveCam",
+  "category": "cctv.ip_camera",
+  "specs": "Фокусное расстояние: 3.6 мм",
+  "price": 10810.0,
+  "url": "https://komtek.net.ru/ip-kamera-activecam-myac-d7101ir1-3.6mm-pokecam/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:netis:P116GH": {
+  "title": "Коммутатор NETIS 16PORT 10/100M 16POE+2XGE+SFP P116GH",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 1. Макс. скорость порта: 100 Мбит/с. Скорость uplink: 1000 Мбит/с. Порты с PoE: 16. Стандарт PoE: IEEE 802.3at (PoE+). Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 7000.0,
+  "url": "https://komtek.net.ru/kommutator-netis-p116gh-16poe2xgesfp/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST10000NM017B": {
+  "title": "Жесткий диск Seagate [ST10000NM017B] 10TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с)",
+  "price": 57800.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-10tb-exos-7e10-st10000nm017b/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:0B36040": {
+  "title": "Жесткий диск Western Digital 4Tb (HGST) Ultrastar DC HC310 (0B36040) (HUS726T4TALE6L4)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 40980.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-4tb-hgst-ultrastar-dc-hc310-0b36040-hus726t4tale6l4/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD181KRYZ": {
+  "title": "Жесткий диск Western Digital 18Tb Gold (WD181KRYZ)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 18 ТБ. Скорость вращения: 7200 об/мин",
+  "price": 96500.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-18tb-gold-wd181kryz/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSI214": {
+  "title": "IP-камера HiWatch DS-I214(B) (2.8 mm)",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Разрешение: 2 Мп. Дальность ИК-подсветки: 10 м. Поддержка ONVIF: да",
+  "price": 5660.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i214-b-2.8-mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST1000LM035": {
+  "title": "Жесткий диск Seagate [ST1000LM035] 1TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 2.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: нет",
+  "price": 14399.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/239568/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hikvision:DS2CD2123G2IS": {
+  "title": "IP-камера Hikvision DS-2CD2123G2-IS 2.8mm",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 2 Мп. Фокусное расстояние: 2.8 мм. Дальность ИК-подсветки: 30 м. Тип корпуса камеры: Купольная. Видеокодеки: H.264, H.265, H.265+",
+  "price": 8000.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2123g2-is-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1005LP": {
+  "title": "Коммутатор TP-Link TL-SG1005LP",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 4. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3310.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg1005lp/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mercusys:MS108": {
+  "title": "Коммутатор Mercusys MS108, 8 портов Ethernet 100 Мбит/с",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 640.0,
+  "url": "https://komtek.net.ru/kommutator-mercusys-ms108/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:d32d6d8bc684e2bb0664:offer": {
+  "title": "Коммутатор Tenda S105 5x100Mb неуправляемый",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/289854/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:seagate:ST1000VX005": {
+  "title": "Жесткий диск Seagate Skyhawk [ST1000VX005] 1TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 1 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5900 об/мин. Для видеонаблюдения: да",
+  "price": 6799.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/259086/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD100EFGX": {
+  "title": "Жесткий диск Western Digital 10Tb Red Plus (WD100EFGX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Скорость вращения: 7200 об/мин",
+  "price": 56870.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-10tb-red-plus-wd100efgx/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSF1008P": {
+  "title": "Коммутатор TP-Link TL-SF1008P",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3400.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1008p/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD20EARZ": {
+  "title": "Жесткий диск WD Blue [WD20EARZ] 2TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин",
+  "price": 13440.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-2tb-blue-wd20earz/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+  "title": "Кабель UTP Category 5e 305 м. (REXANT, 4х0,50мм, медь, внутр) только бухтами (01-0069)",
+  "brand": "Rexant",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 13270.0,
+  "url": "https://komtek.net.ru/kabel-utp-category-5e-305-m.-rexant-4h0-51mm-med-vnutr-tolko-buhtami-01-0069/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS110010MPPV2A3A": {
+  "title": "Коммутатор D-Link DGS-1100-10MPPV2/A3A, L2 Smart Switch with 8 10/100/1000Base-T ports and 2 1000Base-X SFP ports (6 PoE ports 802.3af/802.3at (30 W), 2 ports 802.3af/802.3at/802.3bt (90W), PoE Budget 242 W).8K",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Порты SFP/SFP+: 2. Порты с PoE: 6. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+), IEEE 802.3bt (PoE++). Бюджет PoE: 242 Вт. Управление: Smart / Web-управляемый",
+  "price": 25699.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/192991/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDW2449TP-S-LED-0280B-PRO 2.8mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Напряжение питания: 12 В. Степень защиты IP: IP67. Фокусное расстояние: 2.8 мм. Видеокодеки: H.264, H.265. Поддержка ONVIF: да",
+  "price": 6330.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdw2449tp-s-led-0280b-pro-2.8mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:snr:SNRS2982G24TE": {
+  "title": "Управляемый коммутатор уровня 2, 24 порта 10/100/1000Base-T и 4 порта 100/1000BASE-X (SFP) ( repl. SNR-S2982G-24TE )",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 28. Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Скорость uplink: 100 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 26899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/190987/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mikrotik:CRS32624G2S": {
+  "title": "Коммутатор Mikrotik CRS326-24G-2S+IN with 800 MHz CPU, 512MB RAM, 24xGigabit LAN, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), desktop case, PSU",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Настольный",
+  "price": 21150.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs326-24g-2sin/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS110018PV2A3A": {
+  "title": "Коммутатор D-link DGS-1100-18PV2/A3A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 2. Макс. скорость порта: 1000 Мбит/с. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 18760.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1100-18pv2-a3a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hikvision:DS2CD2043G2IU": {
+  "title": "IP-камера Hikvision DS-2CD2043G2-IU 4mm",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 4 Мп. Фокусное расстояние: 4 мм. Дальность ИК-подсветки: 40 м. Видеокодеки: H.265, H.265+",
+  "price": 9380.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2043g2-iu-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSF1016": {
+  "title": "Коммутатор TP-Link TL-SF1016 16port 10/100",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 4800.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1016-16port-10-100/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tenda:TEF1118P16150W": {
+  "title": "Коммутатор 16PORT TEF1118P-16-150W TENDA",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Порты с PoE: 0",
+  "price": 17299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/242982/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSL1218MP": {
+  "title": "Коммутатор TP-LINK TL-SL1218MP Неуправляемый коммутатор PoE на 16 портов 10/100 Мбит/с и 2 гигабитных порта",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 16. Управление: Неуправляемый",
+  "price": 29699.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/222442/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mercusys:MS108GP": {
+  "title": "Настольный коммутатор Mercusys MS108GP с 8 гигабитными портами (7 портов PoE+)",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 7. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Настольный",
+  "price": 5799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/245303/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:snr:SNRS2985G8TPOE": {
+  "title": "Управляемый SNR PoE коммутатор уровня 2 SNR-S2985G-8T-PoE",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Управление: Управляемый L2",
+  "price": 41099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/190926/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer": {
+  "title": "Модуль SFP WDM, дальность до 3км (6dB), 1550нм (SNR) (560/13)",
+  "brand": "SNR",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP. Тип волокна: Одномодовое (SM). Длина волны передатчика: 1550 нм. BiDi (WDM, одно волокно): да. Дальность: 3 км",
+  "price": 745.0,
+  "url": "https://komtek.net.ru/modul-sfp-wdm-dalnost-do-3km-6db-1550nm-snr-560-13/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD122PURP": {
+  "title": "Жесткий диск WD Purple PRO [WD122PURP] 12TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 12 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 72599.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/268273/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+  "title": "IP-камера TP-LINK Tapo C110",
+  "brand": "TP-Link",
+  "category": "cctv.ip_camera",
+  "specs": "Разрешение: 3 Мп",
+  "price": 2970.0,
+  "url": "https://komtek.net.ru/ip-kamera-tp-link-tapo-c110/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+  "title": "Коммутатор TP-Link 16-port 10/100Mbps + 2-port Gigabit unmanaged switch with 16 PoE+ ports, compliant with 802.3af/at PoE, 150W PoE budget, support 250m Extend Mode, priority mode and Isolation mode, rackmount, plug and play.",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 16. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 150 Вт. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 26299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/259095/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSF1006P": {
+  "title": "Коммутатор TP-Link TL-SF1006P",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 6. Макс. скорость порта: 100 Мбит/с. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 3770.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sf1006p/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:IPCB622G2ZS": {
+  "title": "IP-камера HiWatch IPC-B622-G2/ZS 2.8-12mm",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Фокусное расстояние: 2.8 мм",
+  "price": 17100.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ipc-b622-g2-zs-2.8-12mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:netis:P106C": {
+  "title": "Коммутатор 6PORT NETIS P106C 10/100M 4POE",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 6. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 4",
+  "price": 2799.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/185873/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:mercusys:MS108G": {
+  "title": "Коммутатор Mercusys MS108G",
+  "brand": "Mercusys",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1190.0,
+  "url": "https://komtek.net.ru/kommutator-mercusys-ms108g/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:588a5d4840594b65c40d:offer": {
+  "title": "Коммутатор TP-Link JetStreamTM 24-port Pure-Gigabit L2+ Managed Switch, 24 10/100/1000Mbps RJ45, 4*10G SFP+ Slots",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 38299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/263221/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+  "title": "Жесткий диск WD Red Plus 4TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 4 ТБ. Интерфейс: SATA III (6 Гбит/с). Скорость вращения: 5400 об/мин",
+  "price": 23499.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/272746/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hiwatch:DSI256Z": {
+  "title": "IP-камера HiWatch DS-I256Z(B) 2.8-12mm (DS-I256Z (2.8-12 MM) (B))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Фокусное расстояние: 2.8 мм",
+  "price": 6450.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i256z-b-2.8-12mm-ds-i256z-2.8-12-mm-b/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST24000VE002": {
+  "title": "Жесткий диск Seagate SkyHawkAI [ST24000VE002] 24TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 24 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 121099.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/230363/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+  "title": "Коммутатор TP-Link 5-Port Gigabit Easy Smart Switch with 4-Port PoE+, metal case, desktop mount, PoE budget 65W, support 802.1q VLAN, QoS, Port Isolation, Loop Prevention, IGMP, PoE Extend mode, easy management via Web UI and Easy Smart Utility.",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Стандарт PoE: IEEE 802.3at (PoE+). Бюджет PoE: 65 Вт. Управление: Smart / Web-управляемый. Исполнение: Настольный",
+  "price": 5199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/253555/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:tp-link:TLSG1008MP": {
+  "title": "Коммутатор TP-LINK TL-SG1008MP 8-портовый настольный/монтируемый в стойку гигабитный коммутатор с 8 портами PoE+",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 8. Стандарт PoE: IEEE 802.3at (PoE+). Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 11099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/223908/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG3452XP": {
+  "title": "Коммутатор TP-Link TL-SG3452XP 48G 4SFP+ 48PoE+ 500W управляемый",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 4. Порты с PoE: 48. Бюджет PoE: 500 Вт. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 58900.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg3452xp/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST20000VE002": {
+  "title": "Жесткий диск Seagate SkyHawk AI систем видеонаблюдения [ST20000VE002] 20TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 20 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: да",
+  "price": 116499.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/259582/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS1005A": {
+  "title": "Коммутатор DGS-1005A, 5x1000Mbps",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 1490.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/223976/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:netis:P110GC": {
+  "title": "Коммутатор 10PORT NETIS P110GC 10/100/1000M 8POE+2XGE",
+  "brand": "Netis",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 8. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 5070.0,
+  "url": "https://komtek.net.ru/kommutator-netis-p110gc/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSN3324": {
+  "title": "Видеорегистратор HiWatch DS-N332/4",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "",
+  "price": 37040.0,
+  "url": "https://komtek.net.ru/videoregistrator-hiwatch-ds-n332-4/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DGS110026MPV2A3A": {
+  "title": "Настраиваемый L2 коммутатор D-Link DGS-1100-26MPV2/A3A с 24 портами 10/100/1000Base-T и 2 комбо-портами 1000Base-T/SFP (24 порта PoE 802.3af/at, PoE-бюджет 370 Вт)",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты с PoE: 24. Стандарт PoE: IEEE 802.3af, IEEE 802.3at (PoE+). Бюджет PoE: 370 Вт. Управление: Управляемый L2",
+  "price": 38999.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/184299/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:western digital:WD6005FFBX": {
+  "title": "Жесткий диск Western Digital 6Tb Red Pro (WD6005FFBX)",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 6 ТБ. Скорость вращения: 7200 об/мин",
+  "price": 42250.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-western-digital-6tb-red-pro-wd6005ffbx/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSI250L": {
+  "title": "IP-камера HiWatch DS-I250L 4mm (DS-I250L (4 MM))",
+  "brand": "HiWatch",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Разрешение: 2 Мп. Фокусное расстояние: 4 мм. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 4620.0,
+  "url": "https://komtek.net.ru/ip-kamera-hiwatch-ds-i250l-4mm-ds-i250l-4-mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mikrotik:CRS3171G16S": {
+  "title": "Коммутатор MikroTik CRS317-1G-16S+RM",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 44950.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-crs317-1g-16srm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST2000DM008": {
+  "title": "Жесткий диск Seagate 2Tb Barracuda (ST2000DM008)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 7200 об/мин. Для видеонаблюдения: нет",
+  "price": 14700.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-2tb-barracuda-st2000dm008/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:mikrotik:CSS32624G2S": {
+  "title": "Коммутатор MikroTik CSS326-24G-2S+RM 24х Gigabit RJ45, 2х SFP+",
+  "brand": "Mikrotik",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 24. Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 16550.0,
+  "url": "https://komtek.net.ru/kommutator-mikrotik-css326-24g-2srm/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST2000VX008": {
+  "title": "Жесткий диск Seagate SkyHawk [ST2000VX008] 2TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 2 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 15499.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/223799/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS125052XA1A": {
+  "title": "Коммутатор D-link DGS-1250-52X/A1A",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2. Исполнение: Для стойки 19\"",
+  "price": 39880.0,
+  "url": "https://komtek.net.ru/kommutator-d-link-dgs-1250-52x-a1a/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:hiwatch:DSH208QA": {
+  "title": "Видеорегистратор HiWatch DS-H208QA(D)",
+  "brand": "HiWatch",
+  "category": "cctv.nvr",
+  "specs": "",
+  "price": 7330.0,
+  "url": "https://komtek.net.ru/videoregistrator-hikvision-ds-h208qa-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSM321B2": {
+  "title": "Модуль SFP TP-Link TL-SM321B-2",
+  "brand": "TP-Link",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 1500.0,
+  "url": "https://komtek.net.ru/modul-sfp-tp-link-tl-sm321b-2/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG1210MP": {
+  "title": "Настольный коммутатор TP-Link TL-SG1210MP 10-портовый гигабитный на 8 портов PoE+",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 10. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 8. Стандарт PoE: IEEE 802.3at (PoE+). Исполнение: Настольный",
+  "price": 17699.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183121/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:hikvision:DS2CD2047G2LU": {
+  "title": "IP-камера Hikvision DS-2CD2047G2-LU(C) 4mm (DS-2CD2047G2-LU(C)(4MM))",
+  "brand": "Hikvision",
+  "category": "cctv.ip_camera",
+  "specs": "Фокусное расстояние: 4 мм",
+  "price": 10440.0,
+  "url": "https://komtek.net.ru/ip-kamera-hikvision-ds-2cd2047g2-lu-c-4mm-ds-2cd2047g2-lu-c-4mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST10000VE001": {
+  "title": "Жесткий диск Seagate [ST10000VE001] 10TB",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 10 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Для видеонаблюдения: да",
+  "price": 49899.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/288271/",
+  "suppliers": [
+   "КСК / KSKSHOP",
+   "КомТек"
+  ]
+ },
+ "mpn:tp-link:TLSG116": {
+  "title": "Коммутатор TP-Link TL-SG116",
+  "brand": "TP-Link",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 16. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Для стойки 19\"",
+  "price": 5400.0,
+  "url": "https://komtek.net.ru/kommutator-tp-link-tl-sg116/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:3b1d9f6a165ec64564d1:offer": {
+  "title": "Коммутатор Tenda S108 8Port 10/100 Fast Ethernet",
+  "brand": "Tenda",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 100 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 450.0,
+  "url": "https://komtek.net.ru/kommutator-tenda-s108-8port-10-100-fast-ethernet/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+  "title": "IP-камера Dahua DH-IPC-HDPW1230R1P-ZS-S5 2.8-12mm",
+  "brand": "Dahua",
+  "category": "cctv.ip_camera",
+  "specs": "Стандарт PoE: IEEE 802.3af. Напряжение питания: 12 В. Степень защиты IP: IP67. Фокусное расстояние: 2.8 мм. Тип корпуса камеры: Купольная. Видеокодеки: H.264, H.265, H.265+. Поддержка ONVIF: да",
+  "price": 6470.0,
+  "url": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-hdpw1230r1p-zs-s5-2.8-12mm/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:seagate:ST6000DM003": {
+  "title": "Жесткий диск Seagate 6Tb Barracuda (ST6000DM003)",
+  "brand": "Seagate",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 6 ТБ. Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 24470.0,
+  "url": "https://komtek.net.ru/zhestkiy-disk-seagate-6tb-barracuda-st6000dm003/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+  "title": "Модуль SFP Fibertrade FT-SFP-LX-1,25-13-2-D",
+  "brand": "Fibertrade",
+  "category": "net.sfp",
+  "specs": "Форм-фактор модуля: SFP",
+  "price": 780.0,
+  "url": "https://komtek.net.ru/modul-sfp-fibertrade-ft-sfp-lx-1-25-13-2-d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:cudy:GS108D": {
+  "title": "Коммутатор Cudy GS108D",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 8. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 1200.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-gs108d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:d-link:DIS100E8WA1A": {
+  "title": "Коммутатор D-Link DIS-100E-8W/A1A, L2 Unmanaged Industrial Switch with 8 10/100Base-TX ports.1K Mac address, 802.3x Flow Control, Stand-alone, Auto MDI/MDI-X for each port, D-link Green technology, Metal case,",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 19899.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/256868/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+  "title": "Кабель NETLAN U/UTP 4 пары, Кат.5e, CU(медь), внутренний, PVC, одножильный, 100МГц, серый, 305м",
+  "brand": "NETLAN",
+  "category": "cable.twisted_pair",
+  "specs": "Категория кабеля: Cat 5e. Материал жилы: Медь. Экранирование: UTP. Длина в упаковке: 305 м",
+  "price": 10099.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/232567/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:trassir:TRNS11101208POE": {
+  "title": "Коммутатор Trassir TR-NS1110-120-8POE неуправляемый",
+  "brand": "Trassir",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 8. Управление: Неуправляемый",
+  "price": 10199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/183453/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS125028XA1A": {
+  "title": "Коммутатор D-Link DGS-1250-28X/A1A 24G 4SFP+ управляемый",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 4. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 27299.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/243256/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:cudy:GS105D": {
+  "title": "Коммутатор Cudy GS105D",
+  "brand": "Cudy",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 5. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый. Исполнение: Настольный",
+  "price": 670.0,
+  "url": "https://komtek.net.ru/kommutator-cudy-gs105d/",
+  "suppliers": [
+   "КомТек"
+  ]
+ },
+ "mpn:western digital:WD34PURZ": {
+  "title": "Жесткий диск WD Purple s CMR [WD34PURZ] 3TB",
+  "brand": "Western Digital",
+  "category": "storage.hdd",
+  "specs": "Ёмкость: 3 ТБ. Интерфейс: SATA III (6 Гбит/с). Форм-фактор диска: 3.5\". Скорость вращения: 5400 об/мин. Для видеонаблюдения: да",
+  "price": 19199.0,
+  "url": "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/181426/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:origo:OS1225A1A": {
+  "title": "Неуправляемый 25-портовый коммутатор 100 Мбит/с ORIGO OS1225/A1A с гигабитным комбо-портом",
+  "brand": "ORIGO",
+  "category": "net.switch",
+  "specs": "Порты RJ-45: 25. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 0. Управление: Неуправляемый",
+  "price": 6999.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/255031/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:snr:SNRS2989G24TX": {
+  "title": "Управляемый коммутатор SNR уровня 2 SNR-S2989G-24TX",
+  "brand": "SNR",
+  "category": "net.switch",
+  "specs": "Порты с PoE: 0. Управление: Управляемый L2",
+  "price": 45199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/221721/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ },
+ "mpn:d-link:DGS110010MPPV2A": {
+  "title": "Коммутатор D-Link DGS-1100-10MPPV2/A 8G 2SFP 8PoE+ настраиваемый",
+  "brand": "D-Link",
+  "category": "net.switch",
+  "specs": "Порты SFP/SFP+: 2. Макс. скорость порта: 1000 Мбит/с. Порты с PoE: 8",
+  "price": 26199.0,
+  "url": "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/198047/",
+  "suppliers": [
+   "КСК / KSKSHOP"
+  ]
+ }
+}

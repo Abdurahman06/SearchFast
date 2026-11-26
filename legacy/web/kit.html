@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Собрать комплект · SearchFast</title>
+  <link rel="stylesheet" href="/kit.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">SF<span>SearchFast</span></a><a href="/">Поиск товаров ↗</a></header>
+  <main>
+    <section class="intro"><span class="eyebrow">ОТ ЗАДАЧИ К СМЕТЕ · ПИЛОТ</span><h1>Собрать комплект.<br><span>Учесть детали.</span></h1><p>Оборудование, расходники и проверка ограничений — до того, как вы потратите деньги.</p>
+      <div class="scope">IP-видеонаблюдение <span>2 Мп · PoE · внутренняя проводка · локальная запись</span></div>
+    </section>
+    <div class="workspace">
+      <section class="panel editor" aria-labelledby="task-heading">
+        <div class="step">01 / ЗАДАЧА</div><h2 id="task-heading">Что нужно собрать?</h2>
+        <label for="task">Опишите задачу или сразу заполните параметры</label>
+        <textarea id="task" rows="4" maxlength="2000" placeholder="4 камеры, 80 метров кабеля, самая длинная линия 25 м, архив 7 дней, до 45 тысяч, максимум 2 магазина"></textarea>
+        <div class="actions"><button class="secondary" id="parse" type="button">Разобрать задачу</button><button class="secondary" id="voice" type="button" aria-pressed="false">🎙 Голосом</button></div>
+        <p class="hint" id="voice-status" role="status">Голосовой ввод использует сервис распознавания браузера. Приложение получает текст.</p>
+        <div id="parse-status" class="notice" role="status" hidden></div>
+        <form id="kit-form">
+          <div class="form-heading"><h3>Параметры расчёта</h3><span>Можно изменить</span></div>
+          <p class="hint">Значения ниже — пример для старта. Проверьте их под свой объект.</p>
+          <div class="fields">
+            <label>Количество камер<input name="cameras" type="number" min="1" max="16" step="1" value="4" required></label>
+            <label>Всего кабеля к камерам, м<input name="cable_m" type="number" min="1" max="2000" step="0.1" value="80" required></label>
+            <label>Самая длинная линия, м<input name="longest_run_m" type="number" min="0.1" max="2000" step="0.1" value="25" placeholder="Если неизвестно — оставьте пустым"></label>
+            <label>Архив, дней<input name="archive_days" type="number" min="1" max="365" value="7" required></label>
+            <label>Поток одной камеры, Мбит/с<input name="bitrate_mbps" type="number" min="0.1" max="16" step="0.1" value="4" required></label>
+            <label>Максимум магазинов<select name="max_stores"><option value="1">1 магазин</option><option value="2" selected>2 магазина</option><option value="3">3 магазина</option></select></label>
+          </div>
+          <p class="hint">Поток — допущение для непрерывной записи, включая звук. Это не измеренный расход выбранной камеры.</p>
+          <label>Бюджет на оборудование, ₽<input name="budget" type="number" min="1" max="10000000" step="1" value="45000" placeholder="Можно не ограничивать"></label>
+          <label>Регистратор уже есть? Укажите модель<input name="existing_recorder" maxlength="160" placeholder="Пусто — включить новый в смету"></label>
+          <p class="hint">Диск рассчитывается отдельно, даже если регистратор уже есть.</p>
+          <button class="primary" id="calculate" type="submit">Рассчитать комплект <span>→</span></button>
+        </form>
+      </section>
+      <section class="result-area" aria-labelledby="result-heading">
+        <div class="step">02 / РЕЗУЛЬТАТ</div><h2 id="result-heading">План покупки</h2>
+        <p id="status" role="status" aria-live="polite">Начните с примера или укажите свои параметры.</p>
+        <div id="empty" class="empty"><span class="empty-icon">▦</span><h3>Важна вся покупка</h3><p>Посчитаем целые упаковки, запас кабеля и диск под срок записи. Проверим порты и покажем, каких характеристик пока не хватает.</p><button type="button" class="secondary" id="example">Рассчитать пример на 4 камеры</button><p class="hint">Симферополь · цены из обновляемого каталога</p></div>
+        <div id="results"></div>
+      </section>
+    </div>
+    <footer>Пилот проверяет ограниченный набор моделей. Смета не заменяет обследование объекта и согласование оборудования у продавца.</footer>
+  </main>
+  <script src="/voice.js?v=2"></script><script src="/kit.js"></script>
+</body></html>

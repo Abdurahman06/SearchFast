@@ -1,0 +1,36 @@
+# --- секреты и окружение
+.env
+*.env
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+
+# --- большие и восстанавливаемые данные
+# нейросети скачиваются сами при первом запуске (~2,6 ГБ)
+data/models/
+# база PostgreSQL: каталог и пользователи Telegram (персональные данные)
+data/pg/
+data/*.log
+# прайсы, собранные с сайтов магазинов: тексты описаний принадлежат магазинам
+data/real/
+# → восстанавливаются командой tools/update_catalog.py
+data/real_nov/
+tools/cloudflared
+tools/cloudflared.exe
+*.bak-*
+*.zip
+
+# --- прототип: собранные страницы и базы обходчика
+legacy/data/*
+!legacy/data/stores.example.json
+!legacy/data/stores.network.json
+!legacy/data/kit_facts.json
+legacy/*.docx
+
+# --- материалы диплома с персональными данными и работы однокурсников
+thesis/
+*.docx
+*.pdf
+extracted/
+ПЕРЕДАЧА_ПРОЕКТА_ДРУГОЙ_НЕЙРОСЕТИ.md

@@ -1,0 +1,158 @@
+{
+ "exact_spec-13|mpn:hiwatch:DSI214": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-04|mpn:d-link:DGS121028MPF3A": {
+  "agree": true,
+  "grade": null
+ },
+ "sku-08|mpn:hiwatch:DSI400": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-07|mpn:d-link:DGS121052MPPMEB3A": {
+  "agree": true,
+  "grade": null
+ },
+ "typo-05|mpn:seagate:ST4000VN006": {
+  "agree": true,
+  "grade": null
+ },
+ "typo-15|mpn:tp-link:TLSG3428XMP": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-06|mpn:d-link:DGS1008AF1A": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-25|sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-19|mpn:hiwatch:DSH216QA": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-18|sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-22|sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-19|sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-16|sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-10|mpn:seagate:ST1000VM002": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-18|sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-03|mpn:tp-link:TLSG3428X": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-07|mpn:western digital:WD43PURZ": {
+  "agree": true,
+  "grade": null
+ },
+ "sku-18|mpn:hikvision:DS2CD2047G2HLIU": {
+  "agree": true,
+  "grade": null
+ },
+ "mixed-01|mpn:tp-link:TLSG2008P": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-07|sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-01|sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "typo-14|sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-05|sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-23|mpn:tp-link:TLSM321B2": {
+  "agree": true,
+  "grade": null
+ },
+ "typo-07|sku:КомТек:store:komtek-network:729211836bff63aac924:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "sku-18|mpn:hiwatch:DSH208UAF": {
+  "agree": true,
+  "grade": null
+ },
+ "mixed-10|sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-25|mpn:tp-link:TLSG2210MP": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-06|mpn:tp-link:TLSG2210P": {
+  "agree": true,
+  "grade": null
+ },
+ "sku-19|mpn:osnovo:SW72402L2": {
+  "agree": true,
+  "grade": null
+ },
+ "typo-01|mpn:osnovo:SW80804ILS": {
+  "agree": true,
+  "grade": null
+ },
+ "sku-11|mpn:d-link:DGS110005PDV2": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-12|sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "semantic-02|mpn:d-link:DES1005CB1A": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-09|sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer": {
+  "agree": true,
+  "grade": null
+ },
+ "mixed-11|mpn:hikvision:28MM": {
+  "agree": true,
+  "grade": null
+ },
+ "typo-10|mpn:hiwatch:DSN208P": {
+  "agree": true,
+  "grade": null
+ },
+ "exact_spec-08|mpn:seagate:ST4000VX016": {
+  "agree": true,
+  "grade": null
+ },
+ "sku-19|mpn:origo:OS3228A1A": {
+  "agree": true,
+  "grade": null
+ }
+}

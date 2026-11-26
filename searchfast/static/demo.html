@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SearchFast — подбор аналогов</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --panel: #fff; --text: #1b2130; --muted: #657085; --line: #e2e5ea; --soft: #eef1f5;
+    --accent: #2563d9; --accent-soft: #e6eefc;
+    --ok: #1f8a4c; --ok-soft: #e5f4ec; --warn: #b7791f; --warn-soft: #fbf1df; --bad: #c43d3d; --bad-soft: #fbe9e9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #12151a; --panel: #1b1f26; --text: #e5e8ee; --muted: #9aa3b2; --line: #2b313b; --soft: #232831;
+            --accent: #6f9dff; --accent-soft: #1e2a44; --ok: #4cc27f; --ok-soft: #173025;
+            --warn: #e2a84b; --warn-soft: #33291a; --bad: #ef6b6b; --bad-soft: #3a1f22; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 18px 20px 60px; }
+  header.top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  header.top h1 { font-size: 21px; margin: 0; }
+  header.top h1 span { color: var(--muted); font-weight: 400; }
+  .status { font-size: 13px; color: var(--muted); }
+  .searchbar { display: flex; gap: 8px; margin: 16px 0 8px; }
+  .searchbar input { flex: 1; font-size: 17px; padding: 11px 14px; border-radius: 10px; border: 1px solid var(--line);
+                     background: var(--panel); color: var(--text); }
+  .searchbar input:focus { outline: 2px solid var(--accent); border-color: transparent; }
+  button { font: inherit; cursor: pointer; }
+  .btn { padding: 10px 18px; border-radius: 10px; border: 0; background: var(--accent); color: #fff; font-weight: 600; }
+  .btn.ghost { background: var(--soft); color: var(--text); font-weight: 500; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .seg { display: inline-flex; background: var(--soft); border-radius: 9px; padding: 3px; }
+  .seg button { border: 0; background: transparent; color: var(--muted); padding: 5px 11px; border-radius: 7px; font-size: 13px; }
+  .seg button.on { background: var(--panel); color: var(--text); box-shadow: 0 1px 2px #0002; }
+  .examples { font-size: 13px; color: var(--muted); }
+  .chip { display: inline-block; font-size: 12.5px; padding: 2px 9px; border-radius: 11px; background: var(--soft);
+          color: var(--text); margin: 2px 3px 2px 0; white-space: nowrap; }
+  .chip.link { cursor: pointer; } .chip.link:hover { background: var(--accent-soft); }
+  .chip.acc { background: var(--accent-soft); color: var(--accent); }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-top: 14px; }
+  .panel h3 { margin: 0 0 8px; font-size: 14px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; }
+  .understood { display: grid; grid-template-columns: 1.3fr 1fr; gap: 18px; }
+  .timing { display: grid; grid-template-columns: 110px 1fr 70px; gap: 6px; font-size: 13px; align-items: center; }
+  .timing .b { height: 8px; border-radius: 4px; background: var(--accent); min-width: 2px; }
+  .timing .v { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 13px 16px; margin-top: 10px;
+          display: grid; grid-template-columns: 1fr 210px; gap: 16px; }
+  .card .t { font-weight: 600; } .card .t a { color: inherit; }
+  .card .sub { font-size: 13px; color: var(--muted); margin: 2px 0 6px; }
+  .price { font-size: 19px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .side { text-align: right; font-size: 13px; color: var(--muted); }
+  .side .btn { margin-top: 8px; padding: 7px 12px; font-size: 13px; }
+  .ch { font-size: 11.5px; padding: 1px 7px; border-radius: 9px; border: 1px solid var(--line); color: var(--muted); margin-right: 4px; }
+  .badge { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 9px; }
+  .badge.ok { background: var(--ok-soft); color: var(--ok); } .badge.warn { background: var(--warn-soft); color: var(--warn); }
+  .badge.bad { background: var(--bad-soft); color: var(--bad); }
+  .msgs { font-size: 13px; margin-top: 6px; }
+  .msgs div { padding-left: 18px; position: relative; }
+  .msgs .p::before { content: "?"; position: absolute; left: 3px; color: var(--warn); font-weight: 700; }
+  .msgs .w::before { content: "!"; position: absolute; left: 4px; color: var(--warn); font-weight: 700; }
+  .msgs .x::before { content: "×"; position: absolute; left: 2px; color: var(--bad); font-weight: 700; }
+  .msgs .o::before { content: "✓"; position: absolute; left: 1px; color: var(--ok); font-weight: 700; }
+  .msgs .n { color: var(--muted); }
+  .cbar { height: 6px; background: var(--soft); border-radius: 3px; margin-top: 6px; overflow: hidden; }
+  .cbar i { display: block; height: 100%; background: var(--ok); }
+  .orig { display: grid; grid-template-columns: 1fr 300px; gap: 20px; }
+  .sliders label { display: grid; grid-template-columns: 150px 1fr 44px; gap: 8px; align-items: center; font-size: 13.5px; }
+  .sliders input { width: 100%; }
+  .tabs { display: flex; gap: 6px; margin-top: 16px; flex-wrap: wrap; }
+  .tabs button { border: 1px solid var(--line); background: var(--panel); color: var(--text); padding: 7px 13px; border-radius: 9px; }
+  .tabs button.on { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .gap { background: var(--warn-soft); color: var(--warn); border-radius: 8px; padding: 7px 10px; font-size: 13px; margin-top: 8px; }
+  .explain { font-size: 14px; }
+  .muted { color: var(--muted); } .small { font-size: 13px; }
+  .empty { color: var(--muted); padding: 24px 4px; }
+  details summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+  @media (max-width: 760px) {
+    .understood, .orig, .card { grid-template-columns: 1fr; } .side { text-align: left; }
+    .sliders label { grid-template-columns: 120px 1fr 40px; } .wrap { padding: 14px 16px 50px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>SearchFast <span>· подбор аналогов сетевого оборудования</span></h1>
+    <div class="status" id="status">загрузка каталога…</div>
+  </header>
+
+  <form class="searchbar" id="form">
+    <input id="q" autocomplete="off" placeholder="Артикул или задача своими словами: «чем запитать 6 камер», «TL-SG1008P»">
+    <button class="btn" type="submit">Найти</button>
+  </form>
+  <div class="row">
+    <div class="seg" id="modes">
+      <button type="button" data-m="hybrid" class="on">Гибридный</button>
+      <button type="button" data-m="bm25">Только слова (BM25)</button>
+      <button type="button" data-m="dense">Только смысл (нейросеть)</button>
+    </div>
+    <div class="examples" id="examples">Примеры:</div>
+  </div>
+
+  <div id="view"></div>
+</div>
+
+<script>
+const EXAMPLES = ["диск для записи с камер 2 терабайта", "свитч на 8 портов гигабит", "TL-SG1008P",
+                  "уличная камера 4 мп", "оптика на 20 км", "камутатор пое"];
+const CHANNEL = {bm25: "слова", dense: "смысл", attrs: "ТТХ"};
+const TIMING = {parse: "разбор запроса", bm25: "BM25", dense: "нейросеть", attrs: "канал ТТХ", fusion: "слияние RRF"};
+const WEIGHTS = [["price", "Цена"], ["tech", "Характеристики"], ["brand_tier", "Уровень производителя"],
+                 ["warranty", "Гарантия"], ["lead_time", "Срок поставки"]];
+let mode = "hybrid", weights = {price: .35, tech: .30, brand_tier: .15, warranty: .10, lead_time: .10};
+let analog = null, tab = "compatible", lastQuery = "";
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rub = x => x == null ? "—" : Math.round(x).toLocaleString("ru-RU") + " ₽";
+const withBrand = v => v.brand && !v.title.toLowerCase().includes(v.brand.toLowerCase()) ? `${v.brand} ${v.title}` : v.title;
+const day = iso => iso ? new Date(iso).toLocaleDateString("ru-RU") : "";
+
+$("#examples").innerHTML += EXAMPLES.map(e => ` <span class="chip link">${esc(e)}</span>`).join("");
+document.querySelectorAll("#examples .chip").forEach(c => c.onclick = () => go(c.textContent));
+document.querySelectorAll("#modes button").forEach(b => b.onclick = () => {
+  mode = b.dataset.m; document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x === b));
+  if (lastQuery) go(lastQuery);
+});
+$("#form").onsubmit = e => { e.preventDefault(); const q = $("#q").value.trim(); if (q) go(q); };
+
+async function loadStatus() {
+  try {
+    const s = await (await fetch("/api/status")).json();
+    const sup = s.suppliers.map(x => `${esc(x.name)} (${x.offers} предл., ${day(x.synced_at)})`).join(", ");
+    $("#status").innerHTML = `${s.products} товаров · ${sup}`;
+  } catch (e) { $("#status").textContent = "каталог недоступен"; }
+}
+
+function go(q) {
+  location.hash = "q=" + encodeURIComponent(q) + "&m=" + mode;
+}
+
+async function runSearch(q) {
+  lastQuery = q; $("#q").value = q;
+  $("#view").innerHTML = '<div class="empty">Ищу…</div>';
+  const r = await fetch(`/api/search?q=${encodeURIComponent(q)}&mode=${mode}&k=10`);
+  if (!r.ok) { $("#view").innerHTML = `<div class="empty">Ошибка: ${esc(await r.text())}</div>`; return; }
+  const d = await r.json();
+  const u = d.understood, t = d.timings_ms;
+  const maxT = Math.max(...Object.entries(t).filter(([k]) => k !== "total").map(([, v]) => v), 1);
+  $("#view").innerHTML = `
+    <div class="panel understood">
+      <div>
+        <h3>Как система поняла запрос</h3>
+        <div>${u.category_ru ? `Категория: <span class="chip acc">${esc(u.category_ru)}</span>` : '<span class="muted">категория не определена — поиск по всему каталогу</span>'}</div>
+        ${u.constraints.length ? `<div style="margin-top:6px">Требования: ${u.constraints.map(c => `<span class="chip">${esc(c.name)}: <b>${esc(c.value)}</b></span>`).join("")}</div>` : ""}
+        ${u.expansions.length ? `<div style="margin-top:6px" class="small">Словарь понятий добавил: ${u.expansions.map(x => `<span class="chip">${esc(x)}</span>`).join("")}</div>` : ""}
+        ${u.exact_sku ? '<div style="margin-top:6px" class="small">Найдено точное совпадение артикула — оно первое.</div>' : ""}
+      </div>
+      <div>
+        <h3>Время, мс — всего ${t.total}</h3>
+        ${Object.entries(t).filter(([k]) => k !== "total").map(([k, v]) => `
+          <div class="timing"><span>${TIMING[k] || k}</span><div class="b" style="width:${100 * v / maxT}%"></div><span class="v">${v}</span></div>`).join("")}
+      </div>
+    </div>
+    ${u.out_of_domain ? `<div class="panel"><h3>Нет в ассортименте</h3>
+        Похоже, запрос не относится к ассортименту каталога: сетевое оборудование, видеонаблюдение, жёсткие диски,
+        кабель и SFP-модули. В запросе нет терминов предметной области, и нейросеть не нашла похожих товаров
+        — поэтому система не подставляет случайные результаты.</div>`
+      : d.hits.length ? d.hits.map(h => card(h)).join("") : '<div class="empty">Ничего не найдено.</div>'}`;
+  document.querySelectorAll("[data-analog]").forEach(b => b.onclick = () => { location.hash = "analog=" + b.dataset.analog; });
+}
+
+function offerLine(o) {
+  if (!o) return '<span class="muted">нет свежего предложения</span>';
+  return `${esc(o.supplier)} · ${esc(o.stock)}${o.checked_at ? " · цена на " + day(o.checked_at) : ""}`;
+}
+
+function card(h) {
+  const specs = h.specs.map(s => `<span class="chip">${esc(s.name)}: ${esc(s.value)}</span>`).join("");
+  const ch = Object.entries(h.ranks || {}).map(([k, v]) => `<span class="ch">${CHANNEL[k] || k} #${v}</span>`).join("");
+  const o = h.best;
+  return `<div class="card">
+    <div>
+      <div class="t">${o && o.url ? `<a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(h.title)}</a>` : esc(h.title)}</div>
+      <div class="sub">${esc(h.brand || "бренд не указан")} · ${esc(h.category_ru)}${h.tier ? " · " + esc(h.tier) : ""}
+        ${h.exact_sku ? ' · <b>точный артикул</b>' : ""}</div>
+      <div>${specs || '<span class="muted small">характеристики не извлечены</span>'}</div>
+      <div style="margin-top:6px">${ch}</div>
+    </div>
+    <div class="side">
+      <div class="price">${rub(o && o.price)}</div>
+      <div>${offerLine(o)}</div>
+      ${h.offers.length > 1 ? `<div>ещё ${h.offers.length - 1} предл.</div>` : ""}
+      <button class="btn" data-analog="${h.id}">Подобрать аналоги</button>
+    </div>
+  </div>`;
+}
+
+let timer = null;
+async function runAnalog(id) {
+  const qs = WEIGHTS.map(([k]) => `${k}=${weights[k]}`).join("&");
+  const r = await fetch(`/api/analogs/${id}?${qs}`);
+  if (!r.ok) { $("#view").innerHTML = `<div class="empty">Ошибка: ${esc(await r.text())}</div>`; return; }
+  analog = await r.json();
+  renderAnalog();
+}
+
+function renderAnalog() {
+  const d = analog, o = d.original;
+  const groups = [["compatible", "Совместимые", "ok"], ["needs_check", "Уточнить", "warn"],
+                  ["incompatible", "Несовместимые", "bad"], ["no_offer", "Без предложения", ""]];
+  const lead = d.compatible[0];
+  $("#view").innerHTML = `
+    <div class="row" style="margin-top:14px">
+      ${lastQuery ? `<button class="btn ghost" id="back">← к результатам «${esc(lastQuery)}»</button>` : ""}
+    </div>
+    <div class="panel orig">
+      <div>
+        <h3>Оригинал</h3>
+        <div class="t" style="font-weight:700;font-size:17px">${esc(o.title)}</div>
+        <div class="sub muted small">${esc(o.brand || "")} · ${esc(o.category_ru)} · ${o.offers.length ? o.offers.map(x => `${esc(x.supplier)}: ${rub(x.price)}, ${esc(x.stock)}`).join("; ") : "нет предложений"}</div>
+        <div style="margin-top:6px">${o.specs.map(s => `<span class="chip ${s.critical ? "acc" : ""}">${esc(s.name)}: ${esc(s.value)}</span>`).join("")}</div>
+        <div class="small muted" style="margin-top:4px">Выделены критичные характеристики — по ним проверяется совместимость.</div>
+        ${o.gaps.length ? `<div class="gap">У оригинала не указаны: ${esc(o.gaps.join(", "))} — по ним аналоги не проверялись, сверьте вручную.</div>` : ""}
+      </div>
+      <div class="sliders">
+        <h3>Веса критериев (TOPSIS)</h3>
+        ${WEIGHTS.map(([k, n]) => `<label>${n}<input type="range" min="0" max="100" value="${Math.round(weights[k] * 100)}" data-w="${k}"><span>${d.weights[n] != null ? Math.round(d.weights[n] * 100) + "%" : ""}</span></label>`).join("")}
+        <div class="small muted" style="margin-top:6px">Подбор: ${d.took_ms} мс · цены не старше ${d.fresh_days} дн.</div>
+      </div>
+    </div>
+    ${lead ? `<div class="panel explain"><h3>Вывод</h3>
+      Лучший совместимый вариант при текущих весах — <b>${esc(withBrand(lead))}</b>
+      за ${rub(lead.offer.price)} (${esc(lead.offer.supplier)}, ${esc(lead.offer.stock)}); коэффициент близости к идеалу C* = ${lead.closeness}.
+      Совместимых по критичным характеристикам: ${d.compatible.length}, требуют уточнения: ${d.needs_check.length},
+      отсеяно как несовместимые: ${d.incompatible.length}.
+      ${lead.imputed.length ? ` Для лидера неизвестны: ${esc(lead.imputed.join(", "))} — в расчёте взято худшее значение.` : ""}
+    </div>` : `<div class="panel explain"><h3>Вывод</h3>Совместимых аналогов с доступным предложением не найдено.</div>`}
+    <div class="tabs">${groups.map(([k, n, c]) => `<button data-tab="${k}" class="${tab === k ? "on" : ""}">${n} · ${d[k].length}</button>`).join("")}</div>
+    <div id="list"></div>`;
+  if ($("#back")) $("#back").onclick = () => go(lastQuery);
+  document.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; renderAnalog(); });
+  document.querySelectorAll("[data-w]").forEach(inp => inp.oninput = () => {
+    weights[inp.dataset.w] = +inp.value / 100;
+    clearTimeout(timer); timer = setTimeout(() => runAnalog(d.original.id), 180);
+  });
+  renderList(groups);
+}
+
+function renderList() {
+  const items = analog[tab];
+  if (!items.length) { $("#list").innerHTML = '<div class="empty">Пусто.</div>'; return; }
+  if (tab === "incompatible") {
+    $("#list").innerHTML = items.map(v => `<div class="card" style="grid-template-columns:1fr">
+      <div><div class="t">${esc(withBrand(v))}</div>
+      <div class="msgs">${v.reasons.map(m => `<div class="x">${esc(m)}</div>`).join("")}</div></div></div>`).join("");
+    return;
+  }
+  if (tab === "no_offer") { $("#list").innerHTML = items.map(h => card(h)).join(""); bindAnalog(); return; }
+  $("#list").innerHTML = items.map(v => `<div class="card">
+    <div>
+      <div class="row"><span class="badge ${v.status === "compatible" ? "ok" : "warn"}">#${v.rank}</span>
+        <span class="t">${v.offer && v.offer.url ? `<a href="${esc(v.offer.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>` : esc(v.title)}</span></div>
+      <div class="sub">${esc(v.brand || "бренд не указан")}${v.tier ? " · " + esc(v.tier) : " · уровень производителя не оценён"}</div>
+      <div class="msgs">
+        ${v.problems.map(m => `<div class="p">${esc(m)}</div>`).join("")}
+        ${v.warnings.map(m => `<div class="w">${esc(m)}</div>`).join("")}
+        ${v.imputed.length ? `<div class="n">неизвестно (в расчёте — худшее значение): ${esc(v.imputed.join(", "))}</div>` : ""}
+        ${v.dominated_by.length ? `<div class="n">уступает по всем критериям: ${esc(v.dominated_by.slice(0, 2).join("; "))}${v.dominated_by.length > 2 ? " и др." : ""}</div>` : ""}
+      </div>
+      <details style="margin-top:4px"><summary>проверено: ${v.passed.length} критичных характеристик</summary>
+        <div class="msgs">${v.passed.map(m => `<div class="o">${esc(m)}</div>`).join("")}</div></details>
+    </div>
+    <div class="side">
+      <div class="price">${rub(v.offer.price)}</div>
+      <div>${offerLine(v.offer)}</div>
+      ${v.offer.warranty_months ? `<div>гарантия ${v.offer.warranty_months} мес</div>` : ""}
+      <div style="margin-top:6px">C* = ${v.closeness}</div>
+      <div class="cbar"><i style="width:${100 * v.closeness}%"></i></div>
+      <button class="btn ghost" data-analog="${v.id}">Аналоги для этого</button>
+    </div>
+  </div>`).join("");
+  bindAnalog();
+}
+
+function bindAnalog() {
+  document.querySelectorAll("#list [data-analog]").forEach(b => b.onclick = () => { location.hash = "analog=" + b.dataset.analog; });
+}
+
+function route() {
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (p.get("analog")) { tab = "compatible"; runAnalog(p.get("analog")); window.scrollTo(0, 0); }
+  else if (p.get("q")) {
+    mode = p.get("m") || mode;
+    document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x.dataset.m === mode));
+    runSearch(p.get("q"));
+  } else {
+    $("#view").innerHTML = `<div class="panel"><h3>Как пользоваться</h3>
+      Введите артикул (например, <b>TL-SG1008P</b>) или опишите задачу своими словами. Система ищет одновременно по словам
+      (BM25), по смыслу (нейросеть) и по характеристикам, извлечённым из описаний товаров. Для любого найденного товара
+      можно подобрать совместимые аналоги и сравнить их по цене, характеристикам, уровню производителя, гарантии и срокам.</div>`;
+  }
+}
+window.addEventListener("hashchange", route);
+loadStatus(); route();
+</script>
+</body>
+</html>

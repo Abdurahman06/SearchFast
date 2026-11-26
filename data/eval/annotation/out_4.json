@@ -1,0 +1,1481 @@
+{
+ "annotator": "ai-annotator-4",
+ "judgments": {
+  "semantic-14": {
+   "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+    "g": 3,
+    "r": "уличная IP-камера Dahua с PoE"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+    "g": 0,
+    "r": "кабель, не камера"
+   },
+   "sku:КомТек:store:komtek-network:bebefc662c88ef9633cf:offer": {
+    "g": 1,
+    "r": "уличная, но питание адаптером, без PoE"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 3,
+    "r": "уличная IP-камера с PoE"
+   },
+   "mpn:hiwatch:DSN211": {
+    "g": 3,
+    "r": "уличная IP-камера, PoE указано"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 3,
+    "r": "уличная турельная IP-камера с PoE"
+   },
+   "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+    "g": 3,
+    "r": "антивандальный купол IP67 с PoE"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "программное обеспечение"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+    "g": 0,
+    "r": "кабель, не камера"
+   },
+   "mpn:hiwatch:DSI214": {
+    "g": 1,
+    "r": "камера для помещений"
+   },
+   "mpn:activecam:ACD8121IR2": {
+    "g": 2,
+    "r": "уличная IP-камера, PoE в тексте не подтверждено"
+   },
+   "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer": {
+    "g": 3,
+    "r": "уличная IP-камера с PoE"
+   },
+   "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+    "g": 3,
+    "r": "турель IP67 с PoE"
+   },
+   "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+    "g": 1,
+    "r": "внутренняя Wi-Fi камера, без PoE"
+   },
+   "mpn:hiwatch:DSN201": {
+    "g": 2,
+    "r": "уличная IP-камера, PoE в тексте не подтверждено"
+   },
+   "sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+    "g": 3,
+    "r": "уличная IP-камера с PoE"
+   },
+   "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer": {
+    "g": 1,
+    "r": "камера для помещений"
+   },
+   "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+    "g": 3,
+    "r": "уличная IP-камера с PoE"
+   },
+   "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+    "g": 3,
+    "r": "турель IP67 с PoE"
+   },
+   "mpn:hiwatch:DSI400": {
+    "g": 3,
+    "r": "уличная IP67 камера с PoE"
+   },
+   "mpn:activecam:ACD7121IR1": {
+    "g": 1,
+    "r": "внутренняя камера с PoE"
+   },
+   "sku:КомТек:store:komtek-network:1abb7f900ae7c3716a69:offer": {
+    "g": 3,
+    "r": "уличный купол с PoE"
+   },
+   "mpn:hikvision:DS2CD2043G2IU": {
+    "g": 3,
+    "r": "уличная IP-камера с PoE"
+   }
+  },
+  "semantic-25": {
+   "mpn:hikvision:DSS908P": {
+    "g": 2,
+    "r": "PoE-коммутатор, дальний режим 250 м не указан"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 0,
+    "r": "камера не решает задачу дальности"
+   },
+   "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "mpn:ip-com:G3310P8150W": {
+    "g": 1,
+    "r": "PoE-коммутатор без режима 250 м"
+   },
+   "mpn:activecam:ACD7121IR1": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "mpn:hikvision:DS2CD2322WDI": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "mpn:mercusys:MS105GS": {
+    "g": 1,
+    "r": "коммутатор без дальнего режима"
+   },
+   "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+    "g": 3,
+    "r": "PoE-коммутатор с режимом Extend 250 м"
+   },
+   "mpn:tp-link:TLSG2210MP": {
+    "g": 1,
+    "r": "PoE-коммутатор без режима 250 м"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "mpn:d-link:DGS151052XA2A": {
+    "g": 1,
+    "r": "коммутатор без дальнего режима"
+   },
+   "mpn:activecam:ACD8121IR2": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "mpn:hiwatch:DSN211": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "программное обеспечение"
+   },
+   "mpn:d-link:DGS121052MPMEB2A": {
+    "g": 1,
+    "r": "PoE-коммутатор без режима 250 м"
+   },
+   "mpn:activecam:MYACD7101IR1": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "mpn:mercusys:MS105G": {
+    "g": 1,
+    "r": "коммутатор без дальнего режима"
+   },
+   "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+    "g": 0,
+    "r": "кабель CCA, дальность не решает"
+   },
+   "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+    "g": 0,
+    "r": "камера, не решение"
+   }
+  },
+  "exact_spec-08": {
+   "sku:КСК / KSKSHOP:store:ksk-network:29c178a6497eea1ad217:offer": {
+    "g": 3,
+    "r": "Toshiba S300 4 ТБ для видеонаблюдения"
+   },
+   "mpn:seagate:ST4000VN006": {
+    "g": 2,
+    "r": "NAS-диск 4 ТБ, работает 24/7"
+   },
+   "mpn:western digital:WD43PURZ": {
+    "g": 3,
+    "r": "WD Purple 4 ТБ"
+   },
+   "mpn:seagate:ST4000DM004": {
+    "g": 1,
+    "r": "десктопный Barracuda"
+   },
+   "mpn:toshiba:DT02ABA400V": {
+    "g": 3,
+    "r": "4 ТБ, версия для видеонаблюдения"
+   },
+   "mpn:western digital:ST2000DM005": {
+    "g": 1,
+    "r": "десктопный WD Blue"
+   },
+   "mpn:seagate:ST4000VX016": {
+    "g": 3,
+    "r": "SkyHawk 4 ТБ"
+   },
+   "mpn:western digital:WD40EZZX": {
+    "g": 1,
+    "r": "десктопный WD Blue"
+   },
+   "mpn:seagate:ST4000VX015": {
+    "g": 3,
+    "r": "SkyHawk 4 ТБ"
+   },
+   "mpn:seagate:ST4000NT001": {
+    "g": 2,
+    "r": "NAS-диск 4 ТБ, работает 24/7"
+   },
+   "mpn:western digital:WD44PURZ": {
+    "g": 3,
+    "r": "WD Purple Pro 4 ТБ"
+   },
+   "mpn:toshiba:HDWT840UZSVA": {
+    "g": 3,
+    "r": "Toshiba S300 4 ТБ"
+   },
+   "mpn:western digital:0B36040": {
+    "g": 1,
+    "r": "серверный диск, не под видеозапись"
+   }
+  },
+  "semantic-18": {
+   "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hiwatch:DSH104GA": {
+    "g": 1,
+    "r": "гибридный регистратор без PoE"
+   },
+   "mpn:hiwatch:DSH208UAF": {
+    "g": 1,
+    "r": "гибридный регистратор без PoE"
+   },
+   "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hiwatch:DSN201": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "mpn:hiwatch:DSN211": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:dahua:DHINVR1108HSS3H": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "mpn:hiwatch:DSH216QA": {
+    "g": 1,
+    "r": "гибридный регистратор без PoE"
+   },
+   "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:activecam:ACD7121IR1": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "sku:КомТек:store:komtek-network:729211836bff63aac924:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hikvision:DS7732NXIK416P": {
+    "g": 3,
+    "r": "NVR со встроенными PoE-портами"
+   },
+   "sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:dahua:DHINVR21084KS3": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "mpn:activecam:MYACD7101IR1": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hikvision:DS2CD2322WDI": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hiwatch:DSN3324": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 3,
+    "r": "NVR со встроенными PoE-портами"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hiwatch:DSN204": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hiwatch:DSN3082": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:dahua:DHINVR41164KS3": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:activecam:ACD8121IR2": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "программное обеспечение"
+   },
+   "mpn:hiwatch:DSH116GA": {
+    "g": 1,
+    "r": "гибридный регистратор без PoE"
+   },
+   "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+    "g": 0,
+    "r": "камера, не регистратор"
+   },
+   "mpn:hiwatch:DSH216UAF": {
+    "g": 1,
+    "r": "гибридный регистратор без PoE"
+   },
+   "mpn:hiwatch:DSH208QA": {
+    "g": 1,
+    "r": "гибридный регистратор без PoE"
+   },
+   "mpn:hiwatch:DSN208P": {
+    "g": 3,
+    "r": "NVR со встроенными PoE-портами"
+   },
+   "mpn:hikvision:DS7616NXIK2": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   },
+   "mpn:dahua:DHINVR41084KS3": {
+    "g": 1,
+    "r": "NVR без PoE-портов"
+   }
+  },
+  "semantic-04": {
+   "mpn:d-link:DGS1016DJ1A": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:tenda:TEG1016D": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:hikvision:DSS908P": {
+    "g": 1,
+    "r": "PoE, но только 8 портов"
+   },
+   "mpn:tp-link:TLSG1016DE": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:seagate:ST16000VE004": {
+    "g": 0,
+    "r": "жёсткий диск"
+   },
+   "mpn:hikvision:DS7616NXIK2": {
+    "g": 0,
+    "r": "регистратор без PoE"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "программное обеспечение"
+   },
+   "mpn:tenda:TEG1016M": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:mikrotik:CRS3171G16S": {
+    "g": 0,
+    "r": "только SFP+ порты, камеры не подключить"
+   },
+   "mpn:tp-link:TLSG1016D": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:hiwatch:DSS908P": {
+    "g": 1,
+    "r": "PoE, но только 8 портов"
+   },
+   "mpn:tenda:TEG1016G": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:netis:P116GH": {
+    "g": 3,
+    "r": "16 PoE-портов плюс аплинки"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5db91b05d0d10ebba027:offer": {
+    "g": 3,
+    "r": "16 PoE-портов"
+   },
+   "mpn:hiwatch:DSH216QA": {
+    "g": 0,
+    "r": "гибридный регистратор"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 1,
+    "r": "регистратор с 16 PoE, не коммутатор"
+   },
+   "mpn:tenda:TEF1118P16150W": {
+    "g": 3,
+    "r": "16 PoE-портов"
+   },
+   "mpn:cudy:FS1016": {
+    "g": 1,
+    "r": "16 портов без PoE"
+   },
+   "mpn:tp-link:TLSL1218MP": {
+    "g": 3,
+    "r": "16 PoE-портов и 2 гигабитных"
+   },
+   "mpn:netis:ST3116P": {
+    "g": 2,
+    "r": "16 портов, вероятно PoE, не подтверждено"
+   },
+   "mpn:osnovo:SW72402L2": {
+    "g": 2,
+    "r": "24 порта, PoE не подтверждено"
+   },
+   "mpn:mikrotik:CRS31816P2S": {
+    "g": 3,
+    "r": "16 PoE-портов, SFP+"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:4e0dfbd9704ebde3867d:offer": {
+    "g": 0,
+    "r": "только SFP+ порты, камеры не подключить"
+   },
+   "mpn:hikvision:DS7732NXIK416P": {
+    "g": 1,
+    "r": "регистратор с 16 PoE, не коммутатор"
+   }
+  },
+  "exact_spec-03": {
+   "mpn:origo:OS1105A1A": {
+    "g": 3,
+    "r": "5 портов 100 Мбит/с"
+   },
+   "mpn:mercusys:MS105": {
+    "g": 3,
+    "r": "5 портов 100 Мбит/с"
+   },
+   "mpn:tp-link:TLSF1005LP": {
+    "g": 2,
+    "r": "5 портов 100 Мбит/с, плюс PoE"
+   },
+   "mpn:tp-link:LS1005G": {
+    "g": 2,
+    "r": "5 портов, гигабит — превышение"
+   },
+   "mpn:d-link:DES1005CB1A": {
+    "g": 3,
+    "r": "5 портов 100 Мбит/с"
+   },
+   "mpn:mercusys:MS105GP": {
+    "g": 2,
+    "r": "5 гигабитных портов с PoE"
+   },
+   "mpn:tenda:TEF1105P438W": {
+    "g": 2,
+    "r": "5 портов 100 Мбит/с, плюс PoE"
+   },
+   "mpn:d-link:DGS1005A": {
+    "g": 2,
+    "r": "5 портов, гигабит — превышение"
+   },
+   "sku:КомТек:store:komtek-network:8199afb70ed38307373d:offer": {
+    "g": 3,
+    "r": "5 портов 100 Мбит/с"
+   },
+   "mpn:mercusys:MS108": {
+    "g": 2,
+    "r": "8 портов — больше нужного"
+   },
+   "mpn:tenda:TEF1005D": {
+    "g": 3,
+    "r": "5 портов 100 Мбит/с"
+   },
+   "mpn:tp-link:TLSF1005D": {
+    "g": 3,
+    "r": "5 портов 100 Мбит/с"
+   },
+   "mpn:tenda:TEG1005D": {
+    "g": 2,
+    "r": "5 портов, гигабит — превышение"
+   },
+   "mpn:dahua:DHSG1005LP": {
+    "g": 2,
+    "r": "5 гигабитных портов с PoE"
+   }
+  },
+  "sku-14": {
+   "mpn:tenda:TEG1050F": {
+    "g": 1,
+    "r": "Tenda, но 48 портов"
+   },
+   "mpn:tenda:TEG1005D": {
+    "g": 3,
+    "r": "точная модель"
+   },
+   "mpn:tenda:TEF1005D": {
+    "g": 1,
+    "r": "5 портов, но 100 Мбит/с"
+   },
+   "mpn:d-link:DGS1005AG1A": {
+    "g": 2,
+    "r": "аналог: 5 гигабитных неуправляемый"
+   },
+   "mpn:tenda:TEG1024D": {
+    "g": 1,
+    "r": "гигабитный, но 24 порта"
+   },
+   "mpn:tenda:TEG1016G": {
+    "g": 1,
+    "r": "гигабитный, но 16 портов"
+   },
+   "mpn:tenda:TEG1016M": {
+    "g": 1,
+    "r": "гигабитный, но 16 портов"
+   },
+   "mpn:tenda:TEG1016D": {
+    "g": 1,
+    "r": "гигабитный, но 16 портов"
+   },
+   "mpn:tp-link:TLSF1005D": {
+    "g": 1,
+    "r": "5 портов, но 100 Мбит/с"
+   },
+   "mpn:d-link:DGS1005A": {
+    "g": 2,
+    "r": "аналог: 5 гигабитных неуправляемый"
+   },
+   "mpn:tp-link:TLSG1005D": {
+    "g": 2,
+    "r": "аналог: 5 гигабитных неуправляемый"
+   },
+   "mpn:tp-link:LS1005G": {
+    "g": 2,
+    "r": "аналог: 5 гигабитных неуправляемый"
+   }
+  },
+  "mixed-04": {
+   "mpn:mercusys:MS110P": {
+    "g": 1,
+    "r": "Mercusys, но 100 Мбит/с"
+   },
+   "mpn:tp-link:TLSG1008P": {
+    "g": 1,
+    "r": "другой бренд"
+   },
+   "mpn:mercusys:MS105GS": {
+    "g": 1,
+    "r": "Mercusys гигабит, но 5 портов"
+   },
+   "mpn:mercusys:MS105GP": {
+    "g": 1,
+    "r": "Mercusys гигабит, но 5 портов"
+   },
+   "mpn:mercusys:MS108GS": {
+    "g": 3,
+    "r": "Mercusys, 8 гигабитных портов"
+   },
+   "mpn:mercusys:MS108": {
+    "g": 1,
+    "r": "Mercusys 8 портов, но 100 Мбит/с"
+   },
+   "mpn:mercusys:MS105G": {
+    "g": 1,
+    "r": "Mercusys гигабит, но 5 портов"
+   },
+   "mpn:osnovo:SW7028": {
+    "g": 1,
+    "r": "другой бренд, оптические порты"
+   },
+   "mpn:mercusys:MS106LP": {
+    "g": 1,
+    "r": "Mercusys, 100 Мбит/с, 6 портов"
+   },
+   "mpn:tp-link:TLSG1008MP": {
+    "g": 1,
+    "r": "другой бренд"
+   },
+   "mpn:mercusys:MS108GP": {
+    "g": 2,
+    "r": "Mercusys 8 гигабитных, плюс PoE"
+   },
+   "mpn:mercusys:MS108G": {
+    "g": 3,
+    "r": "Mercusys, 8 гигабитных портов"
+   },
+   "mpn:mercusys:MS105": {
+    "g": 1,
+    "r": "Mercusys, 5 портов 100 Мбит/с"
+   }
+  },
+  "mixed-14": {
+   "mpn:tp-link:TLSG1016PE": {
+    "g": 1,
+    "r": "16 портов, заметно другой класс"
+   },
+   "mpn:tp-link:TLSG1005D": {
+    "g": 1,
+    "r": "без PoE, 5 портов"
+   },
+   "mpn:tp-link:TLSG1218MPE": {
+    "g": 1,
+    "r": "16 PoE, стоечный, другой класс"
+   },
+   "mpn:tp-link:TLSF1008P": {
+    "g": 1,
+    "r": "PoE, но 100 Мбит/с"
+   },
+   "mpn:tp-link:TLSG1048": {
+    "g": 1,
+    "r": "без PoE, 48 портов"
+   },
+   "mpn:tp-link:TLSM321A2": {
+    "g": 0,
+    "r": "SFP-модуль, другая категория"
+   },
+   "mpn:tp-link:TLSM5310T": {
+    "g": 0,
+    "r": "SFP-модуль, другая категория"
+   },
+   "mpn:tp-link:TLSG2008P": {
+    "g": 2,
+    "r": "8 гигабит, 4 PoE+, управляемый"
+   },
+   "mpn:tp-link:TLSG2008": {
+    "g": 1,
+    "r": "без PoE"
+   },
+   "mpn:tp-link:TLSG2210P": {
+    "g": 2,
+    "r": "8 гигабит PoE, плюс SFP"
+   },
+   "mpn:tp-link:TLSM5110SR": {
+    "g": 0,
+    "r": "SFP-модуль, другая категория"
+   },
+   "mpn:tp-link:TLSG2218": {
+    "g": 1,
+    "r": "без PoE"
+   },
+   "mpn:tp-link:TLSM321B2": {
+    "g": 0,
+    "r": "SFP-модуль, другая категория"
+   },
+   "mpn:tp-link:TLSG3428XMP": {
+    "g": 1,
+    "r": "24 порта L2+, другой класс"
+   },
+   "mpn:tp-link:TLSG1008MP": {
+    "g": 2,
+    "r": "8 гигабит, все порты PoE+"
+   },
+   "mpn:tp-link:TLSG1008P": {
+    "g": 1,
+    "r": "сама искомая модель, не аналог"
+   },
+   "mpn:tp-link:TLSG3428MP": {
+    "g": 1,
+    "r": "28 портов, другой класс"
+   },
+   "mpn:tp-link:TLSX1008": {
+    "g": 1,
+    "r": "10G без PoE"
+   },
+   "mpn:tp-link:TLSG1005LP": {
+    "g": 1,
+    "r": "PoE, но 5 портов"
+   },
+   "mpn:tp-link:TLSG1210MP": {
+    "g": 2,
+    "r": "8 PoE+ гигабит, плюс 2 порта"
+   },
+   "mpn:tp-link:TLSG105PE": {
+    "g": 1,
+    "r": "PoE, но 5 портов"
+   },
+   "mpn:tp-link:TLSM331T": {
+    "g": 0,
+    "r": "SFP-модуль, другая категория"
+   }
+  },
+  "typo-10": {
+   "mpn:dahua:DHINVR1108HSS3H": {
+    "g": 1,
+    "r": "регистратор другого бренда"
+   },
+   "mpn:hikvision:DS7616NXIK2": {
+    "g": 3,
+    "r": "регистратор Hikvision"
+   },
+   "mpn:hikvision:DS7732NXIK416P": {
+    "g": 3,
+    "r": "регистратор Hikvision"
+   },
+   "mpn:hiwatch:DSH216QA": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:dahua:DHINVR21084KS3": {
+    "g": 1,
+    "r": "регистратор другого бренда"
+   },
+   "mpn:hiwatch:DSN208P": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hiwatch:DSN204": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 3,
+    "r": "регистратор Hikvision"
+   },
+   "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer": {
+    "g": 1,
+    "r": "регистратор другого бренда"
+   },
+   "mpn:dahua:DHINVR41164KS3": {
+    "g": 1,
+    "r": "регистратор другого бренда"
+   },
+   "mpn:hiwatch:DSH208QA": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hiwatch:DSH216UAF": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:dahua:DHINVR41084KS3": {
+    "g": 1,
+    "r": "регистратор другого бренда"
+   },
+   "mpn:hiwatch:DSH208UAF": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hiwatch:DSH116GA": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hiwatch:DSN3324": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hiwatch:DSN3082": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   },
+   "mpn:hiwatch:DSH104GA": {
+    "g": 2,
+    "r": "HiWatch — суббренд Hikvision"
+   }
+  },
+  "exact_spec-07": {
+   "mpn:d-link:DGS110010MPPV2A3A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS121028MPF3A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+    "g": 3,
+    "r": "4 порта PoE, совместим с 802.3af"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:e8c5708653e3e91b759b:offer": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS125052XMPA1A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:osnovo:SW8050D": {
+    "g": 3,
+    "r": "4 порта PoE+, совместим с 802.3af"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS121052MPPE2A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS110026MPV2A3A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:optimus:UM1E98P": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS121028PMEB2A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:tp-link:L2L2": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS121052MPPMEB3A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS121052PMEB1A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   },
+   "mpn:d-link:DGS121028PF5A": {
+    "g": 2,
+    "r": "PoE 802.3af, портов больше 4"
+   }
+  },
+  "exact_spec-23": {
+   "mpn:tp-link:TLSM5310T": {
+    "g": 1,
+    "r": "медный SFP+ RJ45, не WDM"
+   },
+   "mpn:osnovo:SFPS1LC13G13101550": {
+    "g": 3,
+    "r": "WDM Tx 1310 нм"
+   },
+   "mpn:tp-link:TLSM5110SR": {
+    "g": 1,
+    "r": "многомод 850 нм, не WDM"
+   },
+   "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer": {
+    "g": 1,
+    "r": "WDM, но передача 1550 нм"
+   },
+   "mpn:snr:SNRSFPW5320": {
+    "g": 1,
+    "r": "WDM, но передача 1550 нм"
+   },
+   "mpn:mikrotik:S85DLC05D": {
+    "g": 1,
+    "r": "многомод 850 нм, не WDM"
+   },
+   "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+    "g": 3,
+    "r": "WDM 1310 нм"
+   },
+   "mpn:tp-link:TLSM321B2": {
+    "g": 1,
+    "r": "WDM, но передача 1550 нм"
+   },
+   "mpn:tp-link:TLSM331T": {
+    "g": 1,
+    "r": "медный модуль RJ45"
+   },
+   "sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+    "g": 1,
+    "r": "медный модуль RJ45"
+   },
+   "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+    "g": 1,
+    "r": "медный модуль RJ45"
+   },
+   "mpn:tp-link:TLSM321A2": {
+    "g": 3,
+    "r": "WDM Tx 1310 нм"
+   },
+   "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+    "g": 1,
+    "r": "1310 нм, но двухволоконный, не WDM"
+   }
+  },
+  "exact_spec-10": {
+   "mpn:seagate:ST1000VM002": {
+    "g": 1,
+    "r": "1 ТБ, но 5900 об/мин"
+   },
+   "mpn:western digital:ST2000DM005": {
+    "g": 1,
+    "r": "5400, но 4 ТБ"
+   },
+   "mpn:western digital:WD10EZEX": {
+    "g": 1,
+    "r": "1 ТБ, но 7200 об/мин"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+    "g": 1,
+    "r": "5400, но 4 ТБ"
+   },
+   "mpn:western digital:WD10PURZ": {
+    "g": 3,
+    "r": "1 ТБ, 5400 об/мин"
+   },
+   "mpn:seagate:ST1000LM035": {
+    "g": 3,
+    "r": "1 ТБ, 5400 об/мин, 2.5\""
+   },
+   "mpn:toshiba:DT02ABA400V": {
+    "g": 1,
+    "r": "4 ТБ"
+   },
+   "mpn:western digital:WD40EFPX": {
+    "g": 1,
+    "r": "5400, но 4 ТБ"
+   },
+   "mpn:western digital:WD11PURZ": {
+    "g": 3,
+    "r": "1 ТБ, 5400 об/мин"
+   },
+   "mpn:western digital:WD10EARZ": {
+    "g": 3,
+    "r": "1 ТБ, 5400 об/мин"
+   },
+   "mpn:western digital:WD4003FFBX": {
+    "g": 1,
+    "r": "4 ТБ, 7200 об/мин"
+   },
+   "mpn:seagate:ST1000VX013": {
+    "g": 3,
+    "r": "1 ТБ, 5400 об/мин"
+   },
+   "mpn:seagate:ST1000DM014": {
+    "g": 1,
+    "r": "1 ТБ, но 7200 об/мин"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:47349aca69e490bbdbaa:offer": {
+    "g": 1,
+    "r": "1 ТБ, но 7200 об/мин"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:46b6a7c0ef765789c5ea:offer": {
+    "g": 3,
+    "r": "1 ТБ, 5400 об/мин, 2.5\""
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:26977b72622532c5dcac:offer": {
+    "g": 1,
+    "r": "1 ТБ, но 7200 об/мин"
+   },
+   "mpn:western digital:WD40EZAX": {
+    "g": 1,
+    "r": "5400, но 4 ТБ"
+   }
+  },
+  "sku-04": {
+   "mpn:western digital:WD43PURZ": {
+    "g": 1,
+    "r": "WD Purple, но 4 ТБ"
+   },
+   "mpn:western digital:WD11PURZ": {
+    "g": 2,
+    "r": "WD Purple 1 ТБ, преемник модели"
+   },
+   "mpn:western digital:WD85PURZ": {
+    "g": 1,
+    "r": "WD Purple, но 8 ТБ"
+   },
+   "mpn:western digital:WD23PURZ": {
+    "g": 1,
+    "r": "WD Purple, но 2 ТБ"
+   },
+   "mpn:western digital:WD64PURZ": {
+    "g": 1,
+    "r": "WD Purple, но 6 ТБ"
+   },
+   "mpn:western digital:WD10PURZ": {
+    "g": 3,
+    "r": "точная модель"
+   },
+   "mpn:western digital:WD10EARZ": {
+    "g": 1,
+    "r": "1 ТБ, но десктопный WD Blue"
+   },
+   "mpn:western digital:WD102PURP": {
+    "g": 1,
+    "r": "Purple Pro 10 ТБ"
+   },
+   "mpn:western digital:WD44PURZ": {
+    "g": 1,
+    "r": "Purple Pro 4 ТБ"
+   },
+   "mpn:western digital:WD33PURZ": {
+    "g": 1,
+    "r": "WD Purple, но 3 ТБ"
+   }
+  },
+  "sku-09": {
+   "sku:КСК / KSKSHOP:store:ksk-network:cd6bcd49582582567698:offer": {
+    "g": 1,
+    "r": "16 PoE, уличный, другая модель"
+   },
+   "mpn:mikrotik:CRS32824P4S": {
+    "g": 2,
+    "r": "24 гигабит PoE + SFP+, заменяет"
+   },
+   "mpn:snr:SNRS2982G24TE": {
+    "g": 1,
+    "r": "24 порта, но SFP 1G"
+   },
+   "mpn:ip-com:G1124P24250W": {
+    "g": 1,
+    "r": "24 PoE, без SFP+"
+   },
+   "mpn:mikrotik:CRS3171G16S": {
+    "g": 1,
+    "r": "16 SFP+, другая конфигурация"
+   },
+   "mpn:mikrotik:CRS32624S": {
+    "g": 1,
+    "r": "24 SFP+, другая конфигурация"
+   },
+   "mpn:d-link:DGS125028XA1A": {
+    "g": 2,
+    "r": "24G + 4 SFP+, управляемый аналог"
+   },
+   "mpn:d-link:DGS1026MPA1A": {
+    "g": 1,
+    "r": "неуправляемый, без SFP+"
+   },
+   "mpn:mikrotik:CRS31816P2S": {
+    "g": 1,
+    "r": "16 портов, уличный"
+   },
+   "mpn:mikrotik:CRS32624G2S": {
+    "g": 3,
+    "r": "точная модель"
+   },
+   "mpn:mikrotik:CSS32624G2S": {
+    "g": 2,
+    "r": "то же железо, SwOS, в стойку"
+   },
+   "mpn:mikrotik:CRS3051G4S": {
+    "g": 1,
+    "r": "5 портов, другая модель"
+   },
+   "mpn:mikrotik:CRS35448P4S": {
+    "g": 1,
+    "r": "48 портов, другой класс"
+   }
+  },
+  "semantic-06": {
+   "mpn:mercusys:MS108G": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+    "g": 0,
+    "r": "медный модуль RJ45"
+   },
+   "mpn:mercusys:MS108": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+    "g": 0,
+    "r": "медный модуль RJ45"
+   },
+   "mpn:mercusys:MS105": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:d-link:DGS121010PF3A": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:tp-link:TLSG1048": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:tp-link:TLSM321A2": {
+    "g": 1,
+    "r": "одномодовый SFP-модуль, не коммутатор"
+   },
+   "mpn:tp-link:TLSG3452": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:cudy:GS108D": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:d-link:DGS1016DJ1A": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+    "g": 1,
+    "r": "одномодовый SFP-модуль, не коммутатор"
+   },
+   "mpn:osnovo:SW72402L2": {
+    "g": 2,
+    "r": "26 портов, SFP вероятны, не подтверждено"
+   },
+   "mpn:netis:ST3108C": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:tp-link:TLSM321B2": {
+    "g": 1,
+    "r": "одномодовый SFP-модуль, не коммутатор"
+   },
+   "mpn:mikrotik:CRS3284C20S4S": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:tp-link:TLSM5310T": {
+    "g": 0,
+    "r": "медный модуль RJ45"
+   },
+   "mpn:hikvision:DSS908P": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:d-link:DGS121010PMEB1A": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:tp-link:TLSG2210P": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:d-link:DGS121028MEA2B": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:cudy:GS1024": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:optimus:UM1E98P": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:osnovo:SFPS1LC13G13101550": {
+    "g": 1,
+    "r": "одномодовый SFP-модуль, не коммутатор"
+   },
+   "mpn:tp-link:TLSM5110SR": {
+    "g": 1,
+    "r": "многомодовый SFP-модуль, не коммутатор"
+   },
+   "mpn:d-link:DGS110010MEA2A": {
+    "g": 3,
+    "r": "коммутатор с SFP-портами"
+   },
+   "mpn:tp-link:TLSG1024D": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:tp-link:TLSM331T": {
+    "g": 0,
+    "r": "медный модуль RJ45"
+   },
+   "mpn:mikrotik:S85DLC05D": {
+    "g": 1,
+    "r": "многомодовый SFP-модуль, не коммутатор"
+   },
+   "mpn:netis:ST3108GS": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   },
+   "mpn:hiwatch:DSS908P": {
+    "g": 1,
+    "r": "коммутатор без оптических портов"
+   }
+  },
+  "sku-19": {
+   "mpn:rexant:010152R": {
+    "g": 3,
+    "r": "точная модель 01-0152-R"
+   },
+   "mpn:osnovo:SW72402L2": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+    "g": 1,
+    "r": "UTP вместо FTP, другой артикул"
+   },
+   "mpn:osnovo:SW7028": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:origo:OS1218P190WA1A": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:origo:OS1105A1A": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:origo:OS3228A1A": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+    "g": 1,
+    "r": "UTP вместо FTP, другой артикул"
+   },
+   "mpn:origo:OS3254A1A": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:d-link:DGS125052XMPA1A": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:osnovo:SW8050D": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:d-link:DGS1005AG1A": {
+    "g": 0,
+    "r": "другая категория"
+   }
+  },
+  "typo-09": {
+   "mpn:hiwatch:DSH208UAF": {
+    "g": 3,
+    "r": "8-канальный регистратор"
+   },
+   "mpn:dahua:DHINVR1108HSS3H": {
+    "g": 3,
+    "r": "8-канальный регистратор"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 2,
+    "r": "регистратор, каналов больше 8"
+   },
+   "mpn:hikvision:DS7732NXIK416P": {
+    "g": 2,
+    "r": "регистратор, каналов больше 8"
+   },
+   "mpn:dahua:DHINVR41084KS3": {
+    "g": 3,
+    "r": "8-канальный регистратор"
+   },
+   "mpn:hikvision:DS7616NXIK2": {
+    "g": 2,
+    "r": "регистратор, каналов больше 8"
+   },
+   "mpn:hiwatch:DSN3082": {
+    "g": 3,
+    "r": "8-канальный регистратор"
+   },
+   "mpn:hiwatch:DSN208P": {
+    "g": 3,
+    "r": "8-канальный регистратор"
+   },
+   "mpn:dahua:DHINVR21084KS3": {
+    "g": 3,
+    "r": "8-канальный регистратор"
+   },
+   "mpn:dahua:DHINVR41164KS3": {
+    "g": 2,
+    "r": "регистратор, каналов больше 8"
+   },
+   "mpn:hiwatch:DSH216QA": {
+    "g": 2,
+    "r": "регистратор, каналов больше 8"
+   }
+  },
+  "exact_spec-05": {
+   "mpn:d-link:DGS121052PMEB1A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:origo:OS1218P190WA1A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:osnovo:SW20600A": {
+    "g": 1,
+    "r": "бюджет 80 Вт, меньше 120"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:2bf9467e67a24fd56871:offer": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:d-link:DGS121028PMEB2A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:d-link:DGS110010MPPV2A3A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:4fe4c0377499e2d7c48a:offer": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:ip-com:G3310P8150W": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:d-link:DGS110026MPV2A3A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:d-link:DGS121052MPPMEB3A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:d-link:DGS121052MPPE2A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:d-link:DGS121028MPF3A": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:keenetic:KN4710": {
+    "g": 3,
+    "r": "PoE-бюджет 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+    "g": 3,
+    "r": "PoE-бюджет 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer": {
+    "g": 2,
+    "r": "PoE-бюджет больше 120 Вт"
+   },
+   "mpn:trassir:TRNS11101208POE": {
+    "g": 3,
+    "r": "PoE-бюджет 120 Вт"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:7a61e8cbbd2698dad707:offer": {
+    "g": 3,
+    "r": "PoE-бюджет 120 Вт"
+   }
+  },
+  "typo-02": {
+   "mpn:ip-com:G3310P8150W": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "mpn:cudy:FS1010PG": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:7a61e8cbbd2698dad707:offer": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "программное обеспечение"
+   },
+   "mpn:d-link:DGS121028PF5A": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "mpn:trassir:TRNS11101208POE": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "mpn:cudy:FS108": {
+    "g": 1,
+    "r": "коммутатор без PoE"
+   },
+   "mpn:cudy:FS108D": {
+    "g": 1,
+    "r": "коммутатор без PoE"
+   },
+   "mpn:snr:SNRS2200G8TPOE": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "mpn:tp-link:TLSL1218MP": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5db91b05d0d10ebba027:offer": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   },
+   "mpn:origo:OS1218P190WA1A": {
+    "g": 3,
+    "r": "PoE-коммутатор"
+   }
+  }
+ }
+}

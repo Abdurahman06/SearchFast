@@ -1,0 +1,304 @@
+{
+ "items": [
+  {
+   "qid": "exact_spec-13",
+   "key": "mpn:hiwatch:DSI214",
+   "grade": 1,
+   "reason": "только 2 Мп"
+  },
+  {
+   "qid": "exact_spec-04",
+   "key": "mpn:d-link:DGS121028MPF3A",
+   "grade": 2,
+   "reason": "Smart L2, 24 порта + 4 комбо SFP"
+  },
+  {
+   "qid": "sku-08",
+   "key": "mpn:hiwatch:DSN204",
+   "grade": 0,
+   "reason": "другая категория"
+  },
+  {
+   "qid": "sku-08",
+   "key": "mpn:hiwatch:DSI400",
+   "grade": 1,
+   "reason": "фикс. объектив, нет моторизации"
+  },
+  {
+   "qid": "exact_spec-07",
+   "key": "mpn:d-link:DGS121052MPPMEB3A",
+   "grade": 2,
+   "reason": "PoE 802.3af, портов больше 4"
+  },
+  {
+   "qid": "typo-05",
+   "key": "mpn:seagate:ST4000VN006",
+   "grade": 2,
+   "reason": "NAS-диск 24/7, не под видео"
+  },
+  {
+   "qid": "typo-15",
+   "key": "mpn:tp-link:TLSG3428XMP",
+   "grade": 3,
+   "reason": "коммутатор TP-Link"
+  },
+  {
+   "qid": "exact_spec-06",
+   "key": "mpn:d-link:DGS1008AF1A",
+   "grade": 1,
+   "reason": "только 8 портов"
+  },
+  {
+   "qid": "exact_spec-25",
+   "key": "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer",
+   "grade": 1,
+   "reason": "модуль 1G, не 10G"
+  },
+  {
+   "qid": "exact_spec-19",
+   "key": "mpn:hiwatch:DSH216QA",
+   "grade": 1,
+   "reason": "гибридный 16-канальный, не NVR"
+  },
+  {
+   "qid": "semantic-18",
+   "key": "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer",
+   "grade": 0,
+   "reason": "камера, не регистратор"
+  },
+  {
+   "qid": "semantic-22",
+   "key": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer",
+   "grade": 3,
+   "reason": "WDM по одному волокну"
+  },
+  {
+   "qid": "semantic-19",
+   "key": "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer",
+   "grade": 0,
+   "reason": "камера, не регистратор"
+  },
+  {
+   "qid": "exact_spec-16",
+   "key": "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer",
+   "grade": 3,
+   "reason": "уличная Dahua, PoE и IP67 у модели"
+  },
+  {
+   "qid": "semantic-10",
+   "key": "mpn:seagate:ST1000VM002",
+   "grade": 0,
+   "reason": "маленький диск для бытовых видеоустройств"
+  },
+  {
+   "qid": "semantic-18",
+   "key": "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer",
+   "grade": 0,
+   "reason": "программное обеспечение"
+  },
+  {
+   "qid": "semantic-03",
+   "key": "mpn:tp-link:TLSG3428X",
+   "grade": 1,
+   "reason": "управляемый 10G стоечный, не для дома"
+  },
+  {
+   "qid": "semantic-07",
+   "key": "mpn:western digital:WD43PURZ",
+   "grade": 3,
+   "reason": "WD Purple для видеонаблюдения"
+  },
+  {
+   "qid": "sku-18",
+   "key": "mpn:hikvision:DS2CD2047G2HLIU",
+   "grade": 0,
+   "reason": "камера, другая категория"
+  },
+  {
+   "qid": "mixed-01",
+   "key": "mpn:tp-link:TLSG2008P",
+   "grade": 2,
+   "reason": "TP-Link 8 портов, PoE только на 4"
+  },
+  {
+   "qid": "exact_spec-07",
+   "key": "sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer",
+   "grade": 2,
+   "reason": "PoE 802.3af, портов больше 4"
+  },
+  {
+   "qid": "semantic-01",
+   "key": "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer",
+   "grade": 0,
+   "reason": "камера, не источник питания"
+  },
+  {
+   "qid": "typo-14",
+   "key": "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer",
+   "grade": 3,
+   "reason": "трансивер MikroTik S+RJ10"
+  },
+  {
+   "qid": "exact_spec-05",
+   "key": "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer",
+   "grade": 2,
+   "reason": "PoE-бюджет больше 120 Вт"
+  },
+  {
+   "qid": "semantic-23",
+   "key": "mpn:tp-link:TLSM321B2",
+   "grade": 1,
+   "reason": "WDM, дальность 2 км"
+  },
+  {
+   "qid": "typo-07",
+   "key": "sku:КомТек:store:komtek-network:729211836bff63aac924:offer",
+   "grade": 1,
+   "reason": "IP-камера, но TP-Link, не Dahua"
+  },
+  {
+   "qid": "sku-18",
+   "key": "mpn:hiwatch:DSH208UAF",
+   "grade": 1,
+   "reason": "гибридный регистратор без PoE"
+  },
+  {
+   "qid": "mixed-10",
+   "key": "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer",
+   "grade": 0,
+   "reason": "камера, другая категория"
+  },
+  {
+   "qid": "semantic-25",
+   "key": "mpn:tp-link:TLSG2210MP",
+   "grade": 1,
+   "reason": "PoE-коммутатор без режима 250 м"
+  },
+  {
+   "qid": "semantic-06",
+   "key": "mpn:tp-link:TLSG2210P",
+   "grade": 3,
+   "reason": "коммутатор с SFP-портами"
+  },
+  {
+   "qid": "sku-19",
+   "key": "mpn:osnovo:SW72402L2",
+   "grade": 0,
+   "reason": "другая категория"
+  },
+  {
+   "qid": "semantic-14",
+   "key": "sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer",
+   "grade": 3,
+   "reason": "уличная IP-камера с PoE"
+  },
+  {
+   "qid": "typo-01",
+   "key": "mpn:osnovo:SW80804ILS",
+   "grade": 2,
+   "reason": "8 PoE-портов плюс аплинки"
+  },
+  {
+   "qid": "sku-12",
+   "key": "mpn:mercusys:MS105",
+   "grade": 3,
+   "reason": "искомая модель"
+  },
+  {
+   "qid": "sku-11",
+   "key": "mpn:d-link:DGS110005PDV2",
+   "grade": 0,
+   "reason": "другая категория"
+  },
+  {
+   "qid": "exact_spec-08",
+   "key": "mpn:seagate:ST4000VN006",
+   "grade": 2,
+   "reason": "NAS-диск 4 ТБ, работает 24/7"
+  },
+  {
+   "qid": "mixed-14",
+   "key": "mpn:tp-link:TLSG2210P",
+   "grade": 2,
+   "reason": "8 гигабит PoE, плюс SFP"
+  },
+  {
+   "qid": "exact_spec-12",
+   "key": "sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer",
+   "grade": 1,
+   "reason": "3.5\", 2 ТБ"
+  },
+  {
+   "qid": "semantic-01",
+   "key": "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer",
+   "grade": 0,
+   "reason": "кабель не даёт питания"
+  },
+  {
+   "qid": "semantic-02",
+   "key": "mpn:d-link:DES1005CB1A",
+   "grade": 2,
+   "reason": "5 портов, 100 Мбит/с"
+  },
+  {
+   "qid": "typo-04",
+   "key": "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T",
+   "grade": 2,
+   "reason": "2 ТБ, но 2.5\" ноутбучный"
+  },
+  {
+   "qid": "exact_spec-09",
+   "key": "sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer",
+   "grade": 3,
+   "reason": "2 ТБ SATA 3.5"
+  },
+  {
+   "qid": "sku-19",
+   "key": "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer",
+   "grade": 1,
+   "reason": "UTP вместо FTP, другой артикул"
+  },
+  {
+   "qid": "mixed-11",
+   "key": "mpn:hikvision:28MM",
+   "grade": 0,
+   "reason": "камера"
+  },
+  {
+   "qid": "sku-09",
+   "key": "sku:КСК / KSKSHOP:store:ksk-network:cd6bcd49582582567698:offer",
+   "grade": 1,
+   "reason": "16 PoE, уличный, другая модель"
+  },
+  {
+   "qid": "typo-10",
+   "key": "mpn:hiwatch:DSN208P",
+   "grade": 2,
+   "reason": "HiWatch — суббренд Hikvision"
+  },
+  {
+   "qid": "typo-14",
+   "key": "mpn:mikrotik:S85DLC05D",
+   "grade": 3,
+   "reason": "трансивер MikroTik S-85DLC05D"
+  },
+  {
+   "qid": "exact_spec-08",
+   "key": "mpn:seagate:ST4000VX016",
+   "grade": 3,
+   "reason": "SkyHawk 4 ТБ"
+  },
+  {
+   "qid": "semantic-01",
+   "key": "mpn:hikvision:DS7732NXIK416P",
+   "grade": 3,
+   "reason": "NVR с 16 PoE-портами"
+  },
+  {
+   "qid": "sku-19",
+   "key": "mpn:origo:OS3228A1A",
+   "grade": 0,
+   "reason": "другая категория"
+  }
+ ]
+}

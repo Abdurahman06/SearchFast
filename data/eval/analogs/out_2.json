@@ -1,0 +1,357 @@
+{
+ "annotator": "ai-analog-annotator-2",
+ "labels": {
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+   "l": "partial",
+   "r": "Объектив 3,6 мм вместо 2,8 мм, нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+   "l": "partial",
+   "r": "4 Мп, 2,8 мм, PoE; нет динамика, белая подсветка"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+   "l": "no",
+   "r": "Wi-Fi без PoE, другой объектив"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "l": "no",
+   "r": "Wi-Fi камера без PoE"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSN201": {
+   "l": "no",
+   "r": "Разрешение 1,3 Мп ниже 2 Мп"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI453L": {
+   "l": "partial",
+   "r": "Объектив 4 мм вместо 2,8 мм"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:IPCT020": {
+   "l": "partial",
+   "r": "2 Мп, 2,8 мм, PoE; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:DS2CD2T83G24I": {
+   "l": "partial",
+   "r": "8 Мп, 2,8 мм, PoE; нет двусторонней аудиосвязи"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:DS2CD2123G2IS": {
+   "l": "partial",
+   "r": "2 Мп, 2,8 мм, PoE; нет встроенного микрофона/динамика"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:28MM": {
+   "l": "partial",
+   "r": "8 Мп, 2,8 мм, PoE; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI214W": {
+   "l": "no",
+   "r": "Wi-Fi версия без PoE"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:DS2CD2047G2LU": {
+   "l": "partial",
+   "r": "Объектив 4 мм вместо 2,8 мм"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+   "l": "partial",
+   "r": "2 Мп, 2,8 мм, PoE, микрофон; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:28MM": {
+   "l": "partial",
+   "r": "8 Мп, 2,8 мм, PoE; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+   "l": "partial",
+   "r": "8 Мп, 2,8 мм, PoE, микрофон; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI400": {
+   "l": "partial",
+   "r": "4 Мп, 2,8 мм, PoE; без аудио"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+   "l": "partial",
+   "r": "2 Мп, 2,8 мм, PoE, микрофон; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+   "l": "partial",
+   "r": "2 Мп, 2,8 мм, PoE, микрофон; нет динамика"
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI214": {
+   "l": "yes",
+   "r": "2 Мп, 2,8 мм, PoE, микрофон и динамик"
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "l": "no",
+   "r": "Wi-Fi камера без PoE"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+   "l": "yes",
+   "r": "FTP Cat5e наружный, 305 м"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+   "l": "no",
+   "r": "Внутренний неэкранированный кабель"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+   "l": "no",
+   "r": "Внутренний неэкранированный кабель"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:exegate:EX301067RUS": {
+   "l": "yes",
+   "r": "FTP Cat5e медь, наружный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:rexant:010152R": {
+   "l": "no",
+   "r": "Кабель для внутренней прокладки"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+   "l": "no",
+   "r": "Внутренний неэкранированный кабель"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:exegate:EX281815RUS": {
+   "l": "no",
+   "r": "Внутренний неэкранированный кабель"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:itk:LC3C5E04129": {
+   "l": "no",
+   "r": "Внутренний LSZH неэкранированный кабель"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:neomax:NM11011": {
+   "l": "no",
+   "r": "Внутренний неэкранированный кабель"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+   "l": "no",
+   "r": "PVC оболочка, не для наружной прокладки"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+   "l": "yes",
+   "r": "Cat6 F/UTP наружный PE, категория выше"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST24000VE002": {
+   "l": "yes",
+   "r": "24 ТБ, 3.5\" SATA, для видеонаблюдения"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:512E4KN": {
+   "l": "no",
+   "r": "Ёмкость 20 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST20000VE003": {
+   "l": "no",
+   "r": "Ёмкость 20 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST14000NM001G": {
+   "l": "no",
+   "r": "Ёмкость 14 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WUH722422ALE6L4": {
+   "l": "partial",
+   "r": "24 ТБ серверный, не серия видеонаблюдения"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST32000VE000": {
+   "l": "yes",
+   "r": "32 ТБ, серия для видеонаблюдения"
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WD43PURZ": {
+   "l": "no",
+   "r": "Ёмкость 4 ТБ меньше"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST24000NM001K": {
+   "l": "partial",
+   "r": "24 ТБ серверный, не серия видеонаблюдения"
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WD240PURP": {
+   "l": "yes",
+   "r": "Предыдущая модель Purple Pro 24 ТБ"
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WD64PURZ": {
+   "l": "no",
+   "r": "Ёмкость 6 ТБ меньше"
+  },
+  "mpn:western digital:WD241PURP||mpn:toshiba:DT02ABA200V": {
+   "l": "no",
+   "r": "Ёмкость 2 ТБ меньше"
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WUH722424ALE604": {
+   "l": "partial",
+   "r": "24 ТБ серверный, не серия видеонаблюдения"
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST2000DM008": {
+   "l": "no",
+   "r": "Десктопный диск 2 ТБ"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "l": "partial",
+   "r": "3 Мп Wi-Fi с аудио, но без поворотного механизма"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2322WDI": {
+   "l": "no",
+   "r": "2 Мп, проводная уличная, без поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2047G2LU": {
+   "l": "no",
+   "r": "Проводная PoE без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+   "l": "yes",
+   "r": "4 Мп поворотная Wi-Fi с двусторонним аудио"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2043G2IU": {
+   "l": "no",
+   "r": "Проводная уличная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+   "l": "no",
+   "r": "Проводная уличная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hiwatch:IPCT020": {
+   "l": "no",
+   "r": "2 Мп, проводная, без поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+   "l": "no",
+   "r": "Программное обеспечение, не камера"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hiwatch:DSI400": {
+   "l": "no",
+   "r": "Проводная уличная, без Wi-Fi и поворота"
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:activecam:ACD7121IR1": {
+   "l": "no",
+   "r": "2 Мп проводная, без Wi-Fi и поворота"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:cudy:GS108U": {
+   "l": "no",
+   "r": "Нет PoE"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tp-link:TLSG1218MPE": {
+   "l": "partial",
+   "r": "16 PoE+ гигабит, но стоечный 19\""
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tp-link:TLSG1016PE": {
+   "l": "yes",
+   "r": "16 гигабитных портов, 8 PoE+"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tp-link:TLSG1008MP": {
+   "l": "yes",
+   "r": "8 гигабитных PoE+ портов, бюджет выше"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DGS110026MPV2A3A": {
+   "l": "partial",
+   "r": "24 PoE порта, но стоечный 19\""
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tenda:TEF1109P8102W": {
+   "l": "no",
+   "r": "Порты 10/100 Мбит/с"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DXS121012SCB1A": {
+   "l": "no",
+   "r": "SFP+ без медных PoE-портов"
+  },
+  "mpn:tp-link:TLSG1008P||sku:КСК / KSKSHOP:store:ksk-network:2bf9467e67a24fd56871:offer": {
+   "l": "partial",
+   "r": "8 гигабитных PoE, управляемый; стоечное исполнение"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DGS110010MPPV2A3A": {
+   "l": "yes",
+   "r": "8 гигабитных PoE, бюджет 242 Вт"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DGS110010MPPV2A": {
+   "l": "yes",
+   "r": "8 гигабитных PoE+ портов"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:cudy:FS1010PG": {
+   "l": "no",
+   "r": "PoE-порты 10/100 Мбит/с"
+  },
+  "mpn:tp-link:TLSG1008P||sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+   "l": "unclear",
+   "r": "Нет данных о скорости портов и бюджете"
+  },
+  "mpn:tp-link:TLSG1008P||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "l": "yes",
+   "r": "8 гигабитных PoE+, бюджет 125 Вт"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:snr:SNRS2985G8TPOE": {
+   "l": "yes",
+   "r": "8 гигабитных PoE портов, управляемый"
+  },
+  "mpn:tp-link:TLSG1008P||mpn:netis:P110GC": {
+   "l": "yes",
+   "r": "8 гигабитных PoE + 2 аплинка"
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:toshiba:MG11ACA16TE": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||sku:КСК / KSKSHOP:store:ksk-network:26977b72622532c5dcac:offer": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:seagate:ST2000VX008": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:seagate:ST4000NM000A": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:western digital:WUH722422ALE6L4": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:seagate:ST22000NM001E": {
+   "l": "no",
+   "r": "SAS 3.5\", не 2.5\" SATA"
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||sku:КСК / KSKSHOP:store:ksk-network:7e0306b9837e5c4b4369:offer": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:western digital:HC555": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:toshiba:HDWT840UZSVA": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:western digital:WD20EZBX": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:toshiba:DT02ABA200V": {
+   "l": "no",
+   "r": "Форм-фактор 3.5\", не 2.5\""
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+   "l": "no",
+   "r": "Медный RJ45-модуль, не оптический"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+   "l": "no",
+   "r": "Медный RJ45-модуль, не оптический"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:tp-link:TLSM321B2": {
+   "l": "no",
+   "r": "Зеркальная пара Tx1550/Rx1310"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+   "l": "no",
+   "r": "Медный 10G RJ45-модуль"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+   "l": "no",
+   "r": "Двухволоконный LX, не WDM"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:tp-link:TLSM331T": {
+   "l": "no",
+   "r": "Медный RJ45-модуль, не оптический"
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:snr:SNRSFPW5320": {
+   "l": "no",
+   "r": "Зеркальная пара Tx1550/Rx1310"
+  }
+ }
+}

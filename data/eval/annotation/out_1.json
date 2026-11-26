@@ -1,0 +1,1585 @@
+{
+ "annotator": "ai-annotator-1",
+ "judgments": {
+  "typo-13": {
+   "sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+    "g": 3,
+    "r": "SFP-модуль медный 1G"
+   },
+   "mpn:tp-link:TLSM5110SR": {
+    "g": 2,
+    "r": "SFP+ 10G многомод, не обычный SFP"
+   },
+   "mpn:tp-link:TLSM321B2": {
+    "g": 3,
+    "r": "SFP-модуль BiDi 1G"
+   },
+   "mpn:osnovo:SFPS1LC13G13101550": {
+    "g": 3,
+    "r": "SFP-модуль WDM 1G"
+   },
+   "mpn:tp-link:TLSM5310T": {
+    "g": 2,
+    "r": "SFP+ 10G медный, не обычный SFP"
+   },
+   "mpn:mikrotik:S85DLC05D": {
+    "g": 3,
+    "r": "SFP-модуль многомод 1G"
+   },
+   "mpn:tp-link:TLSM331T": {
+    "g": 3,
+    "r": "SFP-модуль медный 1G"
+   },
+   "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+    "g": 3,
+    "r": "SFP-модуль медный 1G"
+   },
+   "mpn:snr:SNRSFPW5320": {
+    "g": 3,
+    "r": "SFP-модуль WDM 1G"
+   },
+   "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+    "g": 3,
+    "r": "SFP-модуль одномод 1G"
+   },
+   "mpn:tp-link:TLSM321A2": {
+    "g": 3,
+    "r": "SFP-модуль BiDi 1G"
+   }
+  },
+  "semantic-03": {
+   "mpn:toshiba:DT02ABA400V": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:origo:OS1218P190WA1A": {
+    "g": 1,
+    "r": "16-портовый стоечный PoE, избыточен для дома"
+   },
+   "mpn:osnovo:SW8050D": {
+    "g": 2,
+    "r": "небольшой неуправляемый с PoE, годится"
+   },
+   "mpn:cudy:FS1024": {
+    "g": 1,
+    "r": "24 порта стоечный, избыточен"
+   },
+   "mpn:tp-link:TLSG3428X": {
+    "g": 1,
+    "r": "управляемый 10G стоечный, не для дома"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:mikrotik:CRS3171G16S": {
+    "g": 1,
+    "r": "стоечный SFP+ управляемый, не для дома"
+   },
+   "mpn:d-link:DGS121052MPMEB2A": {
+    "g": 1,
+    "r": "52 порта управляемый, не для дома"
+   },
+   "mpn:tp-link:TLSF1024": {
+    "g": 1,
+    "r": "24 порта стоечный, избыточен"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer": {
+    "g": 1,
+    "r": "управляемый PoE, избыточен для дома"
+   },
+   "mpn:seagate:ST6000VX009": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:460fe5b02012d21c5352:offer": {
+    "g": 1,
+    "r": "управляемый стоечный, избыточен для дома"
+   },
+   "mpn:tp-link:TLSG3428MP": {
+    "g": 1,
+    "r": "28 портов управляемый, не для дома"
+   },
+   "mpn:toshiba:HDWT840UZSVA": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer": {
+    "g": 1,
+    "r": "16 PoE стоечный, избыточен"
+   },
+   "mpn:tp-link:TLSX1008": {
+    "g": 1,
+    "r": "10G коммутатор, дорогой для дома"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:2bf9467e67a24fd56871:offer": {
+    "g": 1,
+    "r": "управляемый стоечный PoE, не для дома"
+   },
+   "mpn:ip-com:G3310P8150W": {
+    "g": 1,
+    "r": "облачный PoE, избыточен для дома"
+   },
+   "mpn:mercusys:MS108G": {
+    "g": 3,
+    "r": "8 гигабитных портов, настольный неуправляемый"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:cudy:FS1016": {
+    "g": 1,
+    "r": "16 портов стоечный, избыточен"
+   },
+   "mpn:d-link:DGS121052MPPE2A": {
+    "g": 1,
+    "r": "48 портов PoE, не для дома"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:29c178a6497eea1ad217:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:osnovo:SW70800": {
+    "g": 2,
+    "r": "неуправляемый недорогой коммутатор"
+   },
+   "mpn:tp-link:TLSG1016D": {
+    "g": 2,
+    "r": "16 портов неуправляемый, годится, но крупноват"
+   },
+   "mpn:cudy:GS1024": {
+    "g": 1,
+    "r": "24 порта стоечный, избыточен"
+   },
+   "mpn:mikrotik:CRS35448P4S": {
+    "g": 1,
+    "r": "48 портов управляемый, не для дома"
+   },
+   "mpn:tp-link:TLSG3428XMP": {
+    "g": 1,
+    "r": "управляемый 10G PoE, не для дома"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+    "g": 1,
+    "r": "PoE bt управляемый, избыточен"
+   },
+   "mpn:osnovo:SW72402L2": {
+    "g": 1,
+    "r": "управляемый 26 портов, не для дома"
+   },
+   "mpn:tp-link:TLSG3452": {
+    "g": 1,
+    "r": "48 портов управляемый, не для дома"
+   },
+   "mpn:tp-link:TLSF1024D": {
+    "g": 1,
+    "r": "24 порта стоечный, избыточен"
+   }
+  },
+  "mixed-06": {
+   "mpn:seagate:ST2000VX017": {
+    "g": 3,
+    "r": "SkyHawk 2 ТБ"
+   },
+   "mpn:seagate:ST4000VX016": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST12000VE003": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST2000VX016": {
+    "g": 3,
+    "r": "SkyHawk 2 ТБ"
+   },
+   "mpn:seagate:ST1000VX013": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST1000VX005": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST24000VE002": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST32000VE000": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST8000VX009": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST20000VE002": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST20000VE003": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   },
+   "mpn:seagate:ST2000VX008": {
+    "g": 3,
+    "r": "SkyHawk 2 ТБ"
+   },
+   "mpn:seagate:ST6000VX009": {
+    "g": 1,
+    "r": "SkyHawk, но другая ёмкость"
+   }
+  },
+  "exact_spec-15": {
+   "mpn:hikvision:28MM": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:hiwatch:28MM": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:hiwatch:DSI256Z": {
+    "g": 3,
+    "r": "вариофокал 2.8-12 мм"
+   },
+   "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:hiwatch:IPCB622G2ZS": {
+    "g": 3,
+    "r": "вариофокал 2.8-12 мм"
+   },
+   "sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:activecam:ACD7121IR1": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:hiwatch:DSI214W": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:hiwatch:IPCT020": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "mpn:hikvision:DS2CD2123G2IS": {
+    "g": 1,
+    "r": "фиксированный 2.8 мм, не вариофокал"
+   },
+   "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+    "g": 3,
+    "r": "моторизованный вариофокал 2.8-12 мм"
+   }
+  },
+  "typo-04": {
+   "mpn:seagate:ST2000VX016": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:toshiba:DT02ABA200V": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:seagate:512E4KN": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:26977b72622532c5dcac:offer": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:toshiba:DT02ABA400V": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:ST2000DM005": {
+    "g": 1,
+    "r": "4 ТБ, не 2 ТБ"
+   },
+   "mpn:western digital:WD20EZBX": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:western digital:WD20EARZ": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:seagate:ST2000VX017": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:seagate:ST2000DM008": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:40b8762a9b01d039fe88:offer": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:46b6a7c0ef765789c5ea:offer": {
+    "g": 1,
+    "r": "другая ёмкость, 2.5\""
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:b126e7ecdd363ae6d270:offer": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:WD20EFPX": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T": {
+    "g": 2,
+    "r": "2 ТБ, но 2.5\" ноутбучный"
+   },
+   "mpn:western digital:WD23PURZ": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "mpn:seagate:ST6000VX009": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:seagate:ST2000DM005": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:69c13a3d03a69d98e88a:offer": {
+    "g": 1,
+    "r": "другая ёмкость, SAS"
+   },
+   "mpn:toshiba:MG09SCA16TE": {
+    "g": 1,
+    "r": "другая ёмкость, SAS"
+   },
+   "mpn:seagate:ST4000VN006": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:seagate:ST4000VX015": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:seagate:ST2000VX008": {
+    "g": 3,
+    "r": "жёсткий диск 2 ТБ"
+   }
+  },
+  "sku-03": {
+   "mpn:seagate:ST1000VX005": {
+    "g": 1,
+    "r": "SkyHawk другой ёмкости"
+   },
+   "mpn:western digital:ST2000DM005": {
+    "g": 1,
+    "r": "десктопный диск, другая модель"
+   },
+   "mpn:seagate:ST2000VX016": {
+    "g": 1,
+    "r": "SkyHawk другой ёмкости"
+   },
+   "mpn:seagate:ST4000VX015": {
+    "g": 3,
+    "r": "искомая модель"
+   },
+   "mpn:seagate:ST14000NM000J": {
+    "g": 1,
+    "r": "серверный 14 ТБ"
+   },
+   "mpn:seagate:ST4000VN006": {
+    "g": 1,
+    "r": "NAS-диск 4 ТБ, не для видео"
+   },
+   "mpn:seagate:ST4000VX016": {
+    "g": 2,
+    "r": "SkyHawk 4 ТБ, прямая замена"
+   },
+   "mpn:seagate:ST24000VE002": {
+    "g": 1,
+    "r": "SkyHawk AI 24 ТБ"
+   },
+   "mpn:seagate:ST4000NT001": {
+    "g": 1,
+    "r": "NAS-диск 4 ТБ, не для видео"
+   },
+   "mpn:seagate:ST1000VX013": {
+    "g": 1,
+    "r": "SkyHawk другой ёмкости"
+   },
+   "mpn:seagate:ST14000NM001G": {
+    "g": 1,
+    "r": "серверный 14 ТБ"
+   },
+   "mpn:seagate:ST4000DM004": {
+    "g": 1,
+    "r": "десктопный 4 ТБ"
+   }
+  },
+  "sku-16": {
+   "mpn:western digital:WD40EZZX": {
+    "g": 2,
+    "r": "WD Blue 4 ТБ, равноценная замена"
+   },
+   "mpn:western digital:WD44PURZ": {
+    "g": 2,
+    "r": "4 ТБ Purple, заменит"
+   },
+   "mpn:western digital:WD141PURP": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:WD10EZEX": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:WD10EARZ": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:WD43PURZ": {
+    "g": 2,
+    "r": "4 ТБ Purple, заменит"
+   },
+   "mpn:western digital:WD20EARZ": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:WD40EZAX": {
+    "g": 3,
+    "r": "искомая модель"
+   },
+   "mpn:western digital:WD40EFPX": {
+    "g": 2,
+    "r": "4 ТБ Red Plus, заменит"
+   },
+   "mpn:western digital:WD20EZBX": {
+    "g": 1,
+    "r": "другая ёмкость"
+   },
+   "mpn:western digital:WD4003FFBX": {
+    "g": 2,
+    "r": "4 ТБ Red Pro, не хуже"
+   },
+   "mpn:western digital:WD60EZAX": {
+    "g": 1,
+    "r": "другая ёмкость"
+   }
+  },
+  "exact_spec-25": {
+   "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "mpn:tp-link:TLSM321B2": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "mpn:tp-link:TLSM5310T": {
+    "g": 3,
+    "r": "SFP+ 10G медный"
+   },
+   "mpn:tp-link:TLSM5110SR": {
+    "g": 3,
+    "r": "SFP+ 10G многомод"
+   },
+   "mpn:snr:SNRSFPW5320": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "mpn:osnovo:SFPS1LC13G13101550": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "mpn:tp-link:TLSM321A2": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "mpn:mikrotik:S85DLC05D": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:4e0dfbd9704ebde3867d:offer": {
+    "g": 0,
+    "r": "коммутатор, не модуль"
+   },
+   "mpn:tp-link:TLSM331T": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+    "g": 1,
+    "r": "модуль 1G, не 10G"
+   },
+   "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+    "g": 3,
+    "r": "SFP+ 10G медный трансивер"
+   }
+  },
+  "semantic-20": {
+   "sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "mpn:exegate:EX281815RUS": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:e8c5708653e3e91b759b:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+    "g": 3,
+    "r": "наружный экранированный кабель cat6"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:rexant:010152R": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+    "g": 3,
+    "r": "наружный FTP медь"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "mpn:exegate:EX301067RUS": {
+    "g": 3,
+    "r": "наружный FTP медь с тросом"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+    "g": 1,
+    "r": "не наружный, CCA"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+    "g": 2,
+    "r": "наружный, но CCA"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:neomax:NM11011": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer": {
+    "g": 2,
+    "r": "наружный, но CCA и UTP"
+   },
+   "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+    "g": 1,
+    "r": "внутренний кабель, не для улицы"
+   },
+   "mpn:ip-com:G1124P24250W": {
+    "g": 0,
+    "r": "другая категория"
+   }
+  },
+  "semantic-17": {
+   "mpn:activecam:ACD8121IR2": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:729211836bff63aac924:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "mpn:hikvision:DS2CD2T83G24I": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 1,
+    "r": "ПО записи, нужен отдельный ПК"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 2,
+    "r": "NVR на 16 каналов, с запасом"
+   },
+   "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "mpn:hikvision:DS2CD2322WDI": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "mpn:activecam:MYACD7101IR1": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   },
+   "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer": {
+    "g": 0,
+    "r": "камера, не устройство записи"
+   }
+  },
+  "semantic-01": {
+   "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:rexant:010152R": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:itk:LC3C5E04129": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:exegate:EX301067RUS": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:hiwatch:DSI400": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer": {
+    "g": 3,
+    "r": "PoE-коммутатор 16 портов"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+    "g": 3,
+    "r": "PoE-коммутатор 8 портов"
+   },
+   "mpn:hikvision:DS2CD2043G2IU": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "mpn:hiwatch:DSN201": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "mpn:neomax:NM11011": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:hiwatch:IPCT020": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "mpn:activecam:ACD8121IR2": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "sku:КомТек:store:komtek-network:bebefc662c88ef9633cf:offer": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:hiwatch:DSN211": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 3,
+    "r": "NVR с 16 PoE-портами"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:netis:P106C": {
+    "g": 1,
+    "r": "только 4 PoE-порта, мало для 6"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:hiwatch:DSN208P": {
+    "g": 3,
+    "r": "NVR с 8 PoE-портами"
+   },
+   "mpn:exegate:EX281815RUS": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "mpn:hikvision:DS2CD2322WDI": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   },
+   "mpn:hikvision:DS7732NXIK416P": {
+    "g": 3,
+    "r": "NVR с 16 PoE-портами"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+    "g": 0,
+    "r": "кабель не даёт питания"
+   },
+   "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+    "g": 0,
+    "r": "камера, не источник питания"
+   }
+  },
+  "semantic-22": {
+   "mpn:osnovo:SFPS1LC13G13101550": {
+    "g": 3,
+    "r": "WDM по одному волокну"
+   },
+   "mpn:tp-link:TLSM331T": {
+    "g": 0,
+    "r": "медный модуль, не для оптики"
+   },
+   "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+    "g": 0,
+    "r": "медный модуль, не для оптики"
+   },
+   "mpn:snr:SNRSFPW5320": {
+    "g": 3,
+    "r": "WDM по одному волокну"
+   },
+   "mpn:tp-link:TLSM5310T": {
+    "g": 0,
+    "r": "медный модуль, не для оптики"
+   },
+   "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+    "g": 1,
+    "r": "двухволоконный модуль"
+   },
+   "mpn:tp-link:TLSM321A2": {
+    "g": 3,
+    "r": "BiDi по одному волокну"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+    "g": 3,
+    "r": "WDM по одному волокну"
+   },
+   "mpn:mikrotik:S85DLC05D": {
+    "g": 1,
+    "r": "двухволоконный многомод"
+   },
+   "mpn:tp-link:TLSM5110SR": {
+    "g": 1,
+    "r": "двухволоконный многомод 10G"
+   },
+   "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+    "g": 0,
+    "r": "медный модуль, не для оптики"
+   },
+   "mpn:tp-link:TLSM321B2": {
+    "g": 3,
+    "r": "BiDi по одному волокну"
+   },
+   "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer": {
+    "g": 3,
+    "r": "WDM по одному волокну"
+   }
+  },
+  "exact_spec-12": {
+   "mpn:seagate:ST2000DM005": {
+    "g": 1,
+    "r": "3.5\", 2 ТБ"
+   },
+   "mpn:seagate:ST1000LM035": {
+    "g": 3,
+    "r": "2.5\" 1 ТБ"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer": {
+    "g": 1,
+    "r": "3.5\", 2 ТБ"
+   },
+   "mpn:western digital:WD11PURZ": {
+    "g": 1,
+    "r": "3.5\" Purple, не 2.5\""
+   },
+   "mpn:seagate:ST2000VX017": {
+    "g": 1,
+    "r": "3.5\", 2 ТБ"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:46b6a7c0ef765789c5ea:offer": {
+    "g": 3,
+    "r": "2.5\" 1 ТБ"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:26977b72622532c5dcac:offer": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "mpn:western digital:WD20EARZ": {
+    "g": 1,
+    "r": "3.5\", 2 ТБ"
+   },
+   "mpn:seagate:ST22000NM001E": {
+    "g": 1,
+    "r": "3.5\" серверный 22 ТБ"
+   },
+   "mpn:western digital:ST2000DM005": {
+    "g": 1,
+    "r": "не 2.5\", 4 ТБ"
+   },
+   "mpn:seagate:ST1000DM014": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "mpn:western digital:WD10EARZ": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "mpn:seagate:ST1000VX005": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:47349aca69e490bbdbaa:offer": {
+    "g": 3,
+    "r": "2.5\" 1 ТБ"
+   },
+   "mpn:western digital:WD10EZEX": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "mpn:seagate:ST1000VX013": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer": {
+    "g": 1,
+    "r": "3.5\", 2 ТБ"
+   },
+   "mpn:western digital:WD10PURZ": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T": {
+    "g": 2,
+    "r": "2.5\", ёмкость больше"
+   },
+   "mpn:seagate:ST1000VM002": {
+    "g": 1,
+    "r": "1 ТБ, но 3.5\""
+   },
+   "mpn:seagate:ST2000VX016": {
+    "g": 1,
+    "r": "3.5\", 2 ТБ"
+   }
+  },
+  "semantic-12": {
+   "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+    "g": 2,
+    "r": "купол с подсветкой, размещение не указано"
+   },
+   "mpn:activecam:ACD7121IR1": {
+    "g": 2,
+    "r": "внутренняя с ИК, годится внутри подъезда"
+   },
+   "mpn:hiwatch:DSN211": {
+    "g": 3,
+    "r": "уличная/внутренняя с ночной съёмкой"
+   },
+   "sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+    "g": 3,
+    "r": "уличная антивандальная с ИК"
+   },
+   "sku:КомТек:store:komtek-network:729211836bff63aac924:offer": {
+    "g": 1,
+    "r": "домашняя Wi-Fi камера"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 3,
+    "r": "уличная с ИК-подсветкой"
+   },
+   "mpn:hiwatch:DSI453L": {
+    "g": 3,
+    "r": "уличная ColorVu с подсветкой"
+   },
+   "mpn:hikvision:DS2CD2043G2IU": {
+    "g": 3,
+    "r": "уличная с ночной съёмкой"
+   },
+   "sku:КомТек:store:komtek-network:bebefc662c88ef9633cf:offer": {
+    "g": 3,
+    "r": "уличная Wi-Fi с ночным режимом"
+   },
+   "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+    "g": 1,
+    "r": "домашняя поворотная камера"
+   },
+   "mpn:hikvision:DS2CD2322WDI": {
+    "g": 3,
+    "r": "уличная с ИК-подсветкой"
+   },
+   "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+    "g": 1,
+    "r": "домашняя Wi-Fi камера"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:hiwatch:IPCT020": {
+    "g": 3,
+    "r": "уличная IP67 с подсветкой"
+   },
+   "mpn:hikvision:DS2CD2123G2IS": {
+    "g": 3,
+    "r": "уличная купольная с ИК"
+   },
+   "mpn:hiwatch:DSI214W": {
+    "g": 2,
+    "r": "внутренняя, годится внутри подъезда"
+   },
+   "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+    "g": 1,
+    "r": "домашняя поворотная камера"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 2,
+    "r": "купол с ИК, для помещения"
+   },
+   "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer": {
+    "g": 3,
+    "r": "уличная Full-color для ночи"
+   },
+   "mpn:activecam:MYACD7101IR1": {
+    "g": 1,
+    "r": "домашняя Wi-Fi камера"
+   },
+   "mpn:activecam:ACD8121IR2": {
+    "g": 3,
+    "r": "уличная с ИК-подсветкой"
+   },
+   "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+    "g": 1,
+    "r": "домашняя поворотная камера"
+   },
+   "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+    "g": 1,
+    "r": "домашняя поворотная камера"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 3,
+    "r": "уличная с интеллектуальной подсветкой"
+   },
+   "mpn:hiwatch:DSI214": {
+    "g": 2,
+    "r": "внутренняя с ночной съёмкой"
+   },
+   "mpn:hiwatch:DSN201": {
+    "g": 3,
+    "r": "уличная с ночной съёмкой"
+   }
+  },
+  "mixed-09": {
+   "mpn:hiwatch:DSI250L": {
+    "g": 1,
+    "r": "HiWatch, но объектив 4 мм"
+   },
+   "mpn:hiwatch:IPCT020": {
+    "g": 3,
+    "r": "HiWatch 2.8 мм"
+   },
+   "mpn:hiwatch:IPCB622G2ZS": {
+    "g": 2,
+    "r": "HiWatch вариофокал, 2.8 в диапазоне"
+   },
+   "mpn:hiwatch:28MM": {
+    "g": 3,
+    "r": "HiWatch 2.8 мм"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 1,
+    "r": "не HiWatch, другой бренд"
+   },
+   "mpn:hiwatch:DSI214W": {
+    "g": 3,
+    "r": "HiWatch 2.8 мм"
+   },
+   "mpn:hiwatch:DSI400": {
+    "g": 3,
+    "r": "HiWatch 2.8 мм"
+   },
+   "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+    "g": 1,
+    "r": "не HiWatch, другой бренд"
+   },
+   "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+    "g": 1,
+    "r": "не HiWatch, другой бренд"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 1,
+    "r": "не HiWatch, другой бренд"
+   },
+   "mpn:hikvision:28MM": {
+    "g": 1,
+    "r": "Hikvision, не HiWatch"
+   },
+   "mpn:hiwatch:2812MM": {
+    "g": 2,
+    "r": "HiWatch вариофокал, 2.8 в диапазоне"
+   },
+   "mpn:hiwatch:DSI214": {
+    "g": 3,
+    "r": "HiWatch 2.8 мм"
+   },
+   "mpn:hiwatch:DSI256Z": {
+    "g": 2,
+    "r": "HiWatch вариофокал, 2.8 в диапазоне"
+   },
+   "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+    "g": 1,
+    "r": "не HiWatch, другой бренд"
+   }
+  },
+  "sku-02": {
+   "mpn:tp-link:TLSG1005D": {
+    "g": 1,
+    "r": "без PoE, 5 портов"
+   },
+   "mpn:tp-link:TLSG1005LP": {
+    "g": 1,
+    "r": "5 портов, меньше искомого"
+   },
+   "mpn:tp-link:TLSF1008LP": {
+    "g": 1,
+    "r": "Fast Ethernet, не гигабит"
+   },
+   "mpn:tp-link:TLSX1008": {
+    "g": 1,
+    "r": "10G без PoE"
+   },
+   "mpn:tp-link:TLSG2218P": {
+    "g": 2,
+    "r": "16 PoE+ портов, не хуже"
+   },
+   "mpn:tp-link:TLSG1008MP": {
+    "g": 2,
+    "r": "8 PoE+ портов, не хуже"
+   },
+   "mpn:tp-link:LS1008G": {
+    "g": 1,
+    "r": "без PoE"
+   },
+   "mpn:tp-link:TLSG1048": {
+    "g": 1,
+    "r": "без PoE, 48 портов"
+   },
+   "mpn:tp-link:TLSG1016PE": {
+    "g": 2,
+    "r": "8 PoE+ из 16, не хуже"
+   },
+   "mpn:tp-link:LS1008": {
+    "g": 1,
+    "r": "100 Мбит без PoE"
+   },
+   "mpn:tp-link:TLSG1008P": {
+    "g": 3,
+    "r": "искомая модель"
+   },
+   "mpn:tp-link:TLSG2008P": {
+    "g": 2,
+    "r": "8 гигабит, 4 PoE+, замена"
+   },
+   "mpn:tp-link:TLSF1008P": {
+    "g": 1,
+    "r": "Fast Ethernet, не гигабит"
+   }
+  },
+  "sku-06": {
+   "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:hikvision:DS7732NXIK416P": {
+    "g": 1,
+    "r": "другой класс, 32 канала"
+   },
+   "mpn:seagate:ST4000VN006": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer": {
+    "g": 1,
+    "r": "другой бренд и класс"
+   },
+   "mpn:hiwatch:DSN204": {
+    "g": 1,
+    "r": "только 4 канала"
+   },
+   "mpn:neomax:NM11011": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:hiwatch:DSH216UAF": {
+    "g": 1,
+    "r": "гибридный, не NVR"
+   },
+   "mpn:hiwatch:DSN3324": {
+    "g": 1,
+    "r": "32 канала, другой класс"
+   },
+   "mpn:dahua:DHINVR21084KS3": {
+    "g": 2,
+    "r": "Dahua NVR 8 каналов, близкая замена"
+   },
+   "mpn:dahua:DHINVR41084KS3": {
+    "g": 3,
+    "r": "искомая модель"
+   },
+   "mpn:dahua:DHINVR41164KS3": {
+    "g": 2,
+    "r": "та же серия, 16 каналов"
+   },
+   "mpn:hiwatch:DSN3082": {
+    "g": 1,
+    "r": "8 каналов, до 8 Мп, слабее"
+   },
+   "mpn:seagate:ST4000NT001": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:keenetic:KN4710": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:dahua:DHINVR1108HSS3H": {
+    "g": 1,
+    "r": "8 каналов, до 8 Мп, слабее"
+   },
+   "mpn:hikvision:DS7716NXIK416P": {
+    "g": 1,
+    "r": "16 каналов с PoE, другой класс"
+   }
+  },
+  "mixed-12": {
+   "mpn:rexant:010152R": {
+    "g": 1,
+    "r": "не Cabeus, FTP"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+    "g": 1,
+    "r": "не Cabeus, FTP CCA"
+   },
+   "mpn:exegate:EX281815RUS": {
+    "g": 1,
+    "r": "не Cabeus"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+    "g": 3,
+    "r": "Cabeus UTP cat5e"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+    "g": 1,
+    "r": "не Cabeus"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+    "g": 1,
+    "r": "не Cabeus, FTP CCA"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+    "g": 1,
+    "r": "не Cabeus, cat6 FTP"
+   },
+   "mpn:neomax:NM11011": {
+    "g": 1,
+    "r": "не Cabeus"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer": {
+    "g": 1,
+    "r": "не Cabeus, CCA"
+   },
+   "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+    "g": 1,
+    "r": "не Cabeus"
+   },
+   "mpn:exegate:EX301067RUS": {
+    "g": 1,
+    "r": "не Cabeus, FTP"
+   },
+   "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+    "g": 1,
+    "r": "не Cabeus"
+   },
+   "mpn:itk:LC3C5E04129": {
+    "g": 1,
+    "r": "не Cabeus"
+   }
+  },
+  "semantic-16": {
+   "sku:КомТек:store:komtek-network:729211836bff63aac924:offer": {
+    "g": 3,
+    "r": "компактная домашняя Wi-Fi"
+   },
+   "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+    "g": 1,
+    "r": "проводная, без Wi-Fi"
+   },
+   "mpn:hiwatch:DSI214W": {
+    "g": 1,
+    "r": "компактная, но Wi-Fi не указан"
+   },
+   "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:activecam:MYACD7101IR1": {
+    "g": 3,
+    "r": "домашняя Wi-Fi камера"
+   },
+   "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+    "g": 3,
+    "r": "домашняя Wi-Fi поворотная"
+   },
+   "mpn:hiwatch:28MM": {
+    "g": 1,
+    "r": "проводная, без Wi-Fi"
+   },
+   "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+    "g": 3,
+    "r": "домашняя Wi-Fi поворотная"
+   },
+   "mpn:hiwatch:DSN211": {
+    "g": 1,
+    "r": "проводная, без Wi-Fi"
+   },
+   "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer": {
+    "g": 1,
+    "r": "проводная, без Wi-Fi"
+   },
+   "mpn:hikvision:DS2CD2322WDI": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+    "g": 3,
+    "r": "домашняя Wi-Fi поворотная"
+   },
+   "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+    "g": 3,
+    "r": "компактная домашняя Wi-Fi"
+   },
+   "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer": {
+    "g": 3,
+    "r": "внутренняя с Wi-Fi"
+   },
+   "sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "mpn:hikvision:28MM": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+    "g": 3,
+    "r": "домашняя Wi-Fi поворотная"
+   },
+   "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+    "g": 1,
+    "r": "проводная, без Wi-Fi"
+   },
+   "sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   },
+   "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer": {
+    "g": 1,
+    "r": "уличная проводная"
+   }
+  },
+  "semantic-21": {
+   "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+    "g": 3,
+    "r": "UTP медь, внутренний, бухта"
+   },
+   "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+    "g": 1,
+    "r": "наружный CCA, хуже для офиса"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:cudy:FS1024": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:toshiba:DT02ABA400V": {
+    "g": 0,
+    "r": "другая категория"
+   },
+   "mpn:cudy:GS1024": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSG3452": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:exegate:EX281815RUS": {
+    "g": 3,
+    "r": "UTP медь, внутренний, бухта"
+   },
+   "mpn:snr:SNRS2982G24TE": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:mikrotik:CRS3171G16S": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+    "g": 3,
+    "r": "UTP медь, внутренний, бухта"
+   },
+   "mpn:tp-link:TLSG2210P": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSG116": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSL1226P": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:ip-com:G1124P24250W": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSF1024D": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:rexant:010152R": {
+    "g": 3,
+    "r": "FTP медь, внутренний, бухта"
+   },
+   "mpn:tp-link:TLSG3428": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSG1016PE": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:ip-com:G3310P8150W": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:exegate:EX301067RUS": {
+    "g": 2,
+    "r": "наружный, но подходит и в офис"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+    "g": 2,
+    "r": "наружный, но подходит и в офис"
+   },
+   "mpn:tp-link:TLSG1024D": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSG1048": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:ip-com:G3310F": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   },
+   "mpn:tp-link:TLSG3428X": {
+    "g": 0,
+    "r": "коммутатор, не кабель"
+   }
+  }
+ }
+}

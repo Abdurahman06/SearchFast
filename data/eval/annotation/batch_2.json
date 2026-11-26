@@ -1,0 +1,2069 @@
+{
+ "queries": [
+  {
+   "id": "typo-03",
+   "query": "свич гигабитный",
+   "type": "typo",
+   "candidates": [
+    {
+     "key": "mpn:tp-link:TLSG3428XMP",
+     "title": "Коммутатор TP-Link TL-SG3428XMP",
+     "description": "Количество портов (общее): 24/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP+/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:mikrotik:CRS31816P2S",
+     "title": "Коммутатор MikroTik CRS318-16P-2S+OUT",
+     "description": "Количество портов (общее): 18/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP+/Настольный/Управляемый/Поддержка PoE: Есть/Уличный"
+    },
+    {
+     "key": "mpn:osnovo:SW72402L2",
+     "title": "Коммутатор OSNOVO SW-72402/L2 Управляемый (L2+) гигабитный на 26 портов",
+     "description": "ports: 26.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer",
+     "title": "Коммутатор Smart L2 Switch 8х1000Base-T PoE, 2х1000Base-X SFP, PoE Budget 130W, Compact CLI",
+     "description": "power_w: 130.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:cd6bcd49582582567698:offer",
+     "title": "Коммутатор MikroTik Cloud Router Switch 318-16P-2S+OUT with 800MHz CPU, 256MB RAM, 16x Gigabit LAN with PoE-out, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), outdoor enclosure, mounting kit (power supply N",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS32624G2S",
+     "title": "Коммутатор Mikrotik CRS326-24G-2S+IN with 800 MHz CPU, 512MB RAM, 24xGigabit LAN, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), desktop case, PSU",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DGS1005A",
+     "title": "Коммутатор DGS-1005A, 5x1000Mbps",
+     "description": "Коммутатор DGS-1005A Unmanaged Switch 5x1000Base-T, plastic case. speed_mbps: 1000.0"
+    },
+    {
+     "key": "mpn:mercusys:MS108GP",
+     "title": "Настольный коммутатор Mercusys MS108GP с 8 гигабитными портами (7 портов PoE+)",
+     "description": "ports: 7.0"
+    },
+    {
+     "key": "mpn:tenda:SG105",
+     "title": "Коммутатор Tenda SG105 Гигабитный с 5 портами",
+     "description": "Коммутатор Tenda SG105 Гигабитный с 5 портами. ports: 5.0"
+    },
+    {
+     "key": "mpn:ip-com:G1124P24250W",
+     "title": "24-портовый гигабитный стоечный коммутатор IP-COM G1124P-24-250W с 24-портовым PoE",
+     "description": "power_w: 250.0"
+    },
+    {
+     "key": "mpn:mikrotik:RB260GS",
+     "title": "Сетевой коммутатор MikroTik RB260GS RouterBOARD 260GS 5-port Gigabit smart switch with SFP cage, SwOS, plastic case, PSU",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DGS110018PV2A",
+     "title": "Коммутатор D-Link DGS-1100-18PV2/A 16G 2SFP 130W настраиваемый",
+     "description": "power_w: 130.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1024D",
+     "title": "Коммутатор TENDA TEG1024D 24-Port 10/100/1000 Gigabit Switch",
+     "description": ""
+    },
+    {
+     "key": "mpn:dahua:DHSG1005LP",
+     "title": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP",
+     "description": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP, 4xRJ45 1Gb PoE, 1xRJ45 1Gb uplink, суммарно 36Вт, коммутация 10 Гбит/с, MAC-таблица 2K, металл"
+    },
+    {
+     "key": "mpn:tp-link:TLSG2428P",
+     "title": "Коммутатор TP-Link TL-SG2428P JetStream гигабитный Smart коммутатор на 24 порта PoE+ и 4 SFP-слота SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSG2218P",
+     "title": "Коммутатор TP-Link TL-SG2218P JetStream Smart с 16 гигабитными портами PoE+ и 2 гигабитными портами SFP",
+     "description": ""
+    },
+    {
+     "key": "mpn:origo:OS1225A1A",
+     "title": "Неуправляемый 25-портовый коммутатор 100 Мбит/с ORIGO OS1225/A1A с гигабитным комбо-портом",
+     "description": "speed_mbps: 100.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:460fe5b02012d21c5352:offer",
+     "title": "Коммутатор Managed L2 Switch 8x1000Base-T, 2x1000Base-X SFP, RJ45 Console, 19\" w/brackets",
+     "description": ""
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:cdfa553c5d98c83dd2fc:offer",
+     "title": "Коммутатор D-Link Gigabit Smart Switch with 24 10/100/1000Base-T ports and 4 Gigabit MiniGBIC (SFP) ports",
+     "description": ""
+    },
+    {
+     "key": "mpn:mercusys:MS105GP",
+     "title": "Настольный коммутатор Mercusys MS105GP с 5 гигабитными портами (4 порта PoE+)",
+     "description": "ports: 4.0"
+    },
+    {
+     "key": "mpn:osnovo:SW7028",
+     "title": "Гигабитный коммутатор OSNOVO SW-7028, 8 *SFP 1000Base-FX, 2 x10/100/1000Base-T",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG1428PE",
+     "title": "Коммутатор TP-Link TL-SG1428PE Easy Smart 28?портовый гигабитный коммутатор с 24 портами PoE+ SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSL1218MP",
+     "title": "Коммутатор TP-LINK TL-SL1218MP Неуправляемый коммутатор PoE на 16 портов 10/100 Мбит/с и 2 гигабитных порта",
+     "description": "ports: 16.0; speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:netis:ST3108GC",
+     "title": "Коммутатор Netis ST3108GC, неуправляемый (1000/мбит)",
+     "description": "Коммутатор 8PORT 10/100/1000M ST3108GC NETIS"
+    },
+    {
+     "key": "mpn:tenda:TEG1016D",
+     "title": "Сетевое оборудование TENDA TEG1016D Коммутатор 16-Port 10/100/1000 Gigabit Switch",
+     "description": ""
+    }
+   ]
+  },
+  {
+   "id": "semantic-05",
+   "query": "сетевое оборудование в серверную стойку на 24 порта",
+   "type": "semantic",
+   "candidates": [
+    {
+     "key": "mpn:tp-link:RJ45SFP",
+     "title": "Коммутатор 24-port 10/100Mbps Unmanaged PoE+ Switch with 2 combo RJ-45/SFP uplink ports, metal case, rack mount, 24 802.3af/at compliant PoE+ ports, 2 gigabit combo RJ-45/SFP uplink ports, DIP switches for Extend mode, Isolation mode and Priority mode, up",
+     "description": "speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "mpn:mikrotik:CRS3284C20S4S",
+     "title": "Коммутатор 20PORT SFP 4SFP+ CRS328-4C-20S-4S+RM MIKROTIK",
+     "description": ""
+    },
+    {
+     "key": "mpn:tenda:TEG1024D",
+     "title": "Коммутатор TENDA TEG1024D 24-Port 10/100/1000 Gigabit Switch",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:L2L2",
+     "title": "Коммутатор TP-Link 24-port Gigabit Managed PoE switch with 4 10G SFP+ ports, support 802.3af/at PoE, 1 console port, 19-inch rack mount, support L2/L2+ features.",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CSS32624G2S",
+     "title": "Коммутатор MikroTik CSS326-24G-2S+RM 24х Gigabit RJ45, 2х SFP+",
+     "description": ""
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer",
+     "title": "Сетевой коммутатор JetStream 24-port 10/100Mbps + 4-port Gigabit L2 Smart Switch with 24-port PoE+, PoE budget up to 250W, support PoE power management, with abundant L2 features,1U rack mountable, full managed via web UI/CLI/SSH/Telnet/SNMP",
+     "description": "speed_mbps: 100.0; power_w: 250.0"
+    },
+    {
+     "key": "mpn:hikvision:DS7716NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+     "description": "Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарны…"
+    },
+    {
+     "key": "mpn:ip-com:G1124P24250W",
+     "title": "24-портовый гигабитный стоечный коммутатор IP-COM G1124P-24-250W с 24-портовым PoE",
+     "description": "power_w: 250.0"
+    },
+    {
+     "key": "mpn:snr:SNRS2982G24TE",
+     "title": "Управляемый коммутатор уровня 2, 24 порта 10/100/1000Base-T и 4 порта 100/1000BASE-X (SFP) ( repl. SNR-S2982G-24TE )",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:seagate:ST24000NM001K",
+     "title": "Жесткий диск Seagate Exos X24 [ST24000NM001K] 24TB",
+     "description": "Жесткий диск Seagate Exos X24 [ST24000NM001K] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "key": "mpn:d-link:DGS1026MPA1A",
+     "title": "Сетевое оборудование D-Link DGS-1026MP/A1A Неуправляемый коммутатор с 24 портами 10/100/1000Base-T, 2 комбо-портами 100/1000Base-T/SFP и функцией энергосбережения (24 порта с поддержкой PoE 802.3af/at (30 Вт))",
+     "description": "ports: 24.0; power_w: 30.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:588a5d4840594b65c40d:offer",
+     "title": "Коммутатор TP-Link JetStreamTM 24-port Pure-Gigabit L2+ Managed Switch, 24 10/100/1000Mbps RJ45, 4*10G SFP+ Slots",
+     "description": "speed_mbps: 1000.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1016D",
+     "title": "Сетевое оборудование TENDA TEG1016D Коммутатор 16-Port 10/100/1000 Gigabit Switch",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSF1024",
+     "title": "Сетевой коммутатор TP-Link SMB TL-SF1024 Коммутатор 24-port 10/100M Switch, 1U 19-inch rack-mountable steel case",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS32624S",
+     "title": "Коммутатор в стойку MikroTik CRS326-24S+2Q+RM , 24х SFP+, 2x QSFP+",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DGS151028X",
+     "title": "Сетевой коммутатор D-Link DGS-1510-28X, SmartPro с 24 портами 10/100/1000Base-T и 4 портами 10GBase-X SFP+",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSG2428P",
+     "title": "Коммутатор TP-Link TL-SG2428P JetStream гигабитный Smart коммутатор на 24 порта PoE+ и 4 SFP-слота SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:mikrotik:CRS32824P4S",
+     "title": "Коммутатор MikroTik CRS328-24P-4S+RM",
+     "description": "Количество портов (общее): 28/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/"
+    },
+    {
+     "key": "mpn:cudy:GS1024",
+     "title": "Коммутатор Cudy GS1024",
+     "description": "Количество портов (общее): 24/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    }
+   ]
+  },
+  {
+   "id": "exact_spec-18",
+   "query": "видеорегистратор 8 каналов с PoE",
+   "type": "exact_spec",
+   "candidates": [
+    {
+     "key": "mpn:hikvision:DS7716NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+     "description": "Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарны…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR21084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR2108-4KS3",
+     "description": "Dahua DHI-NVR2108-4KS3 - сетевой видеорегистратор NVR на 8 IP-каналов для записи и управления системой видеонаблюдения. Он поддерживает камеры с разрешением до 12 Мп, оснащён интеллектуальной функцией SMD Plus и видеовыходом HDMI с разрешением до 3840 x 2160. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. Регистратор поддерживает кодеки Smart H.265+, H.265, Smart H.264…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH208UAF",
+     "title": "Видеорегистратор HiWatch DS-H208UAF",
+     "description": "HiWatch DS-H208UAF - 8-канальный гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-устройствами. Поддержка нескольких форматов помогает использовать его при обновлении существующей коаксиальной системы или создании комбинированной конфигурации.Подключение камерРегистратор поддерживает форматы HD-TVI, AHD, HD-CVI и CVBS, а также подключение IP-камер. Это позволяет подбирать совместимые камеры с учётом используемой с…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN208P",
+     "title": "Видеорегистратор HiWatch DS-N208P(C)",
+     "description": "HiWatch DS-N208P(C) - 8-канальный сетевой видеорегистратор NVR для IP-видеонаблюдения. Он поддерживает камеры с разрешением до 4 Мп и оснащён восемью PoE-портами для подключения совместимых камер с передачей данных и питания по Ethernet.Запись и обработка видеоВходящая пропускная способность составляет до 60 Мбит/с. При подборе камер учитывайте суммарный битрейт их потоков: он должен укладываться в это ограничение. Поддержка кодеков H.265, H.265+…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH216QA",
+     "title": "Видеорегистратор HiWatch DS-H216QA(D)",
+     "description": "HiWatch DS-H216QA(D) - гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-камерами. Устройство оснащено 16 BNC-входами и поддерживает подключение IP-камер: стандартно доступны 2 IP-канала, а в режимах замещения аналоговых каналов их количество может увеличиваться до 18 или до 24 при использовании Enhanced IP. Запись и обработка видео Регистратор поддерживает форматы HDTVI, AHD, CVI, CVBS и IP. Для IP-камер предусмот…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR1108HSS3H",
+     "title": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H",
+     "description": "Dahua DHI-NVR1108HS-S3/H - сетевой видеорегистратор NVR для построения системы видеонаблюдения на базе до 8 IP-камер. Он поддерживает видеопотоки с разрешением до 8 Мп, запись с кодеками H.265+/H.265 и подключение накопителя для хранения архива. Встроенных PoE-портов у модели нет, поэтому камеры нужно подключать к сети и обеспечивать им питание отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 М…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "mpn:hikvision:DS7616NXIK2",
+     "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+     "description": "Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение кам…"
+    },
+    {
+     "key": "mpn:hikvision:DS7732NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D)",
+     "description": "Hikvision DS-7732NXI-K4/16P(D) - 32-канальный сетевой видеорегистратор серии AcuSense для записи и управления системой IP-видеонаблюдения. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а поддержка четырёх HDD позволяет организовать локальное хранение видеоархива. Запись и обработка видео Регистратор поддерживает IP-камеры с разрешением до 12 Мп и входящий видеопоток до 256 Мбит/с. Кодеки H.265+, H.265, H.264+ и H.264 помогают п…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer",
+     "title": "Видеорегистратор TRASSIR MiniNVR 4216R AnyIP",
+     "description": ""
+    },
+    {
+     "key": "mpn:dahua:DHINVR41084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4108-4KS3",
+     "description": "Dahua DHI-NVR4108-4KS3 - сетевой видеорегистратор на 8 IP-каналов для записи и управления системой видеонаблюдения. Модель поддерживает подключение камер с разрешением до 12 Мп, предлагает встроенную аналитику событий и вывод изображения на монитор через HDMI или VGA. Встроенных PoE-портов нет, поэтому питание камер организуется отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR41164KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4116-4KS3",
+     "description": ""
+    }
+   ]
+  },
+  {
+   "id": "sku-20",
+   "query": "SW-8050/D",
+   "type": "sku",
+   "candidates": [
+    {
+     "key": "mpn:osnovo:SW70800",
+     "title": "Коммутатор Osnovo SW-70800 неуправляемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DGS121052MPPE2A",
+     "title": "Настраиваемый коммутатор D-Link DGS-1210-52MPP/E2A PROJ WebSmart с 48 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (порты 1-48 с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 740 Вт)",
+     "description": "ports: 48.0; power_w: 30.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer",
+     "title": "Модуль SFP WDM, дальность до 3км (6dB), 1550нм (SNR) (560/13)",
+     "description": ""
+    },
+    {
+     "key": "mpn:osnovo:SW7028",
+     "title": "Гигабитный коммутатор OSNOVO SW-7028, 8 *SFP 1000Base-FX, 2 x10/100/1000Base-T",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DIS100E8WA1A",
+     "title": "Коммутатор D-Link DIS-100E-8W/A1A, L2 Unmanaged Industrial Switch with 8 10/100Base-TX ports.1K Mac address, 802.3x Flow Control, Stand-alone, Auto MDI/MDI-X for each port, D-link Green technology, Metal case,",
+     "description": "power_w: 8.0"
+    },
+    {
+     "key": "mpn:osnovo:SW80804ILS",
+     "title": "Коммутатор Osnovo SW-80804/ILS SW-80804/ILS(PORT 90W,300W) управляемый",
+     "description": "power_w: 90.0"
+    },
+    {
+     "key": "mpn:osnovo:SW72402L2",
+     "title": "Коммутатор OSNOVO SW-72402/L2 Управляемый (L2+) гигабитный на 26 портов",
+     "description": "ports: 26.0"
+    },
+    {
+     "key": "mpn:d-link:DGS125052XA1A",
+     "title": "Коммутатор D-link DGS-1250-52X/A1A",
+     "description": "Количество портов (общее): 52/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP+/Стоечный/Управляемый/"
+    },
+    {
+     "key": "mpn:osnovo:SW62444",
+     "title": "Коммутатор Osnovo SW-62444(400W)",
+     "description": "power_w: 400.0"
+    },
+    {
+     "key": "mpn:d-link:DGS125028XA1A",
+     "title": "Коммутатор D-Link DGS-1250-28X/A1A 24G 4SFP+ управляемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DGS125052XMPA1A",
+     "title": "Коммутатор D-Link DGS-1250-52XMP/A1A, L2 Smart Switch with 48 10/100/1000Base-T ports and 4 10GBase-X SFP+ ports (48 PoE ports 802.3af/802.3at (30 W), PoE Budget 370W).16K Mac address, 802.3x Flow Control, 4K",
+     "description": "power_w: 30.0"
+    },
+    {
+     "key": "mpn:western digital:HC550",
+     "title": "Жесткий диск WD DC HC550 0F38353 18TB",
+     "description": "Жесткий диск WD DC HC550 0F38353 18TB - жёсткий диск объёмом 18 ТБ с интерфейсом SAS. Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "key": "mpn:d-link:DGS121052PMEB1A",
+     "title": "Коммутатор D-Link DGS-1210-52P/ME/B1A, L2 Managed Switch with 48 10/100/1000Base-T ports and 4 1000Base-X SFP ports (8 PoE ports 802.3af/802.3at (30 W), 16 PoE ports 802.3af (15,4 W), PoE Budget 193 W). 16K Mac",
+     "description": "power_w: 30.0"
+    },
+    {
+     "key": "mpn:osnovo:SW8050D",
+     "title": "Коммутатор Osnovo SW-8050/D 5G 4PoE+ 90W неуправляемый",
+     "description": "power_w: 90.0"
+    },
+    {
+     "key": "mpn:osnovo:SW20600A",
+     "title": "Коммутатор Osnovo SW-20600/A(80W) 6x100Mb 4PoE+ 80W неуправляемый",
+     "description": "power_w: 80.0"
+    }
+   ]
+  },
+  {
+   "id": "exact_spec-02",
+   "query": "коммутатор 24 порта 1000 Мбит/с в стойку 19",
+   "type": "exact_spec",
+   "candidates": [
+    {
+     "key": "mpn:mikrotik:CRS32624S",
+     "title": "Коммутатор в стойку MikroTik CRS326-24S+2Q+RM , 24х SFP+, 2x QSFP+",
+     "description": ""
+    },
+    {
+     "key": "mpn:ip-com:G1124P24250W",
+     "title": "24-портовый гигабитный стоечный коммутатор IP-COM G1124P-24-250W с 24-портовым PoE",
+     "description": "power_w: 250.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1024D",
+     "title": "Коммутатор TENDA TEG1024D 24-Port 10/100/1000 Gigabit Switch",
+     "description": ""
+    },
+    {
+     "key": "mpn:cudy:GS1024",
+     "title": "Коммутатор Cudy GS1024",
+     "description": "Количество портов (общее): 24/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "key": "mpn:tp-link:TLSG1024D",
+     "title": "Коммутатор TP-Link TL-SG1024D",
+     "description": "Количество портов (общее): 24/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/Внутренняя пропускная способность: 48 Гбит/сек. Размер таблицы MAC адресов: 8192. Поддержка стандартов: Auto MDI/MDIX, Jumbo Frame."
+    },
+    {
+     "key": "mpn:mikrotik:CRS3284C20S4S",
+     "title": "Коммутатор 20PORT SFP 4SFP+ CRS328-4C-20S-4S+RM MIKROTIK",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG3428MP",
+     "title": "Коммутатор TP-Link TL-SG3428MP",
+     "description": "Количество портов (общее): 28/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:tp-link:TLSF1024",
+     "title": "Сетевой коммутатор TP-Link SMB TL-SF1024 Коммутатор 24-port 10/100M Switch, 1U 19-inch rack-mountable steel case",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:L2L2",
+     "title": "Коммутатор TP-Link 24-port Gigabit Managed PoE switch with 4 10G SFP+ ports, support 802.3af/at PoE, 1 console port, 19-inch rack mount, support L2/L2+ features.",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CSS32624G2S",
+     "title": "Коммутатор MikroTik CSS326-24G-2S+RM 24х Gigabit RJ45, 2х SFP+",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG3428XMP",
+     "title": "Коммутатор TP-Link TL-SG3428XMP",
+     "description": "Количество портов (общее): 24/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP+/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:d-link:DGS110018PV2A3A",
+     "title": "Коммутатор D-link DGS-1100-18PV2/A3A",
+     "description": "Количество портов (общее): 18/Порты: 2 х Gigabit комбо-порта, Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:tenda:TEG1016M",
+     "title": "Коммутатор Tenda TEG1016M",
+     "description": "Количество портов (общее): 16/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "key": "mpn:mikrotik:CRS31816P2S",
+     "title": "Коммутатор MikroTik CRS318-16P-2S+OUT",
+     "description": "Количество портов (общее): 18/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP+/Настольный/Управляемый/Поддержка PoE: Есть/Уличный"
+    },
+    {
+     "key": "mpn:cudy:FS1024",
+     "title": "Коммутатор Cudy FS1024",
+     "description": "Количество портов (общее): 24/Порты: Fast Ethernet (10/100 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "key": "mpn:mikrotik:CRS35448P4S",
+     "title": "Коммутатор MikroTik CRS354-48P-4S+2Q+RM",
+     "description": "Количество портов (общее): 52/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:tp-link:TLSF1024D",
+     "title": "Коммутатор TP-Link TL-SF1024D",
+     "description": "Количество портов (общее): 24/Порты: Fast Ethernet (10/100 Мбит/с)/Стоечный/Неуправляемый/Неэкранированная витая пара кат 5,5е до 100метров. 148 800 пакетов/сек порт, Размер буфера 2мб. Ширина резервного канала 4,8 гбит. Размеры 294х180х44. Энергопотребление 3,53Вт."
+    },
+    {
+     "key": "mpn:mikrotik:CRS32824P4S",
+     "title": "Коммутатор MikroTik CRS328-24P-4S+RM",
+     "description": "Количество портов (общее): 28/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/"
+    },
+    {
+     "key": "mpn:d-link:DGS121052MPMEB2A",
+     "title": "Коммутатор D-link DGS-1210-52MP/ME/B2A",
+     "description": "Количество портов (общее): 52/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    }
+   ]
+  },
+  {
+   "id": "semantic-02",
+   "query": "свитч для небольшого офиса на 5 компьютеров",
+   "type": "semantic",
+   "candidates": [
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:965738a2f7f2535b6a0e:offer",
+     "title": "Коммутатор Smart L2 Switch 8х1000Base-T PoE, 2х1000Base-X SFP, PoE Budget 130W, Compact CLI",
+     "description": "power_w: 130.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer",
+     "title": "Коммутатор Unmanaged Switch 16x1000Base-T PoE, 2x1000Base-X SFP, PoE Budget 200W, Long-range PoE up to 250m, 19\" w/brackets",
+     "description": "power_w: 200.0"
+    },
+    {
+     "key": "mpn:mercusys:MS105",
+     "title": "Коммутатор Mercusys MS105, 5 портов Ethernet 100 Мбит/с",
+     "description": "ports: 5.0; speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:dahua:DHSG1005LP",
+     "title": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP",
+     "description": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP, 4xRJ45 1Gb PoE, 1xRJ45 1Gb uplink, суммарно 36Вт, коммутация 10 Гбит/с, MAC-таблица 2K, металл"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:cd6bcd49582582567698:offer",
+     "title": "Коммутатор MikroTik Cloud Router Switch 318-16P-2S+OUT with 800MHz CPU, 256MB RAM, 16x Gigabit LAN with PoE-out, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), outdoor enclosure, mounting kit (power supply N",
+     "description": ""
+    },
+    {
+     "key": "mpn:cudy:GS105D",
+     "title": "Коммутатор Cudy GS105D",
+     "description": "Количество портов (общее): 5/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Настольный/Неуправляемый/"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:92f3c9b73662892cd780:offer",
+     "title": "Коммутатор Managed L3 Switch 12x10GBase-X SFP+, RJ45 Console",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "mpn:d-link:DGS1005A",
+     "title": "Коммутатор DGS-1005A, 5x1000Mbps",
+     "description": "Коммутатор DGS-1005A Unmanaged Switch 5x1000Base-T, plastic case. speed_mbps: 1000.0"
+    },
+    {
+     "key": "mpn:mercusys:MS105G",
+     "title": "Коммутатор Mercusys MS105G 5G неуправляемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:osnovo:SW8050D",
+     "title": "Коммутатор Osnovo SW-8050/D 5G 4PoE+ 90W неуправляемый",
+     "description": "power_w: 90.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:460fe5b02012d21c5352:offer",
+     "title": "Коммутатор Managed L2 Switch 8x1000Base-T, 2x1000Base-X SFP, RJ45 Console, 19\" w/brackets",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:RB260GS",
+     "title": "Сетевой коммутатор MikroTik RB260GS RouterBOARD 260GS 5-port Gigabit smart switch with SFP cage, SwOS, plastic case, PSU",
+     "description": ""
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:2bf9467e67a24fd56871:offer",
+     "title": "Коммутатор Managed L2 Switch 8x1000Base-T PoE, 2x1000Base-X SFP, PoE Budget 135W, RJ45 Console, 19\" w/brackets",
+     "description": "power_w: 135.0"
+    },
+    {
+     "key": "mpn:hikvision:DS7616NXIK2",
+     "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+     "description": "Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение кам…"
+    },
+    {
+     "key": "mpn:cudy:GS105P",
+     "title": "Коммутатор Cudy GS105P",
+     "description": "Количество портов (общее): 5/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Настольный/Неуправляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:tenda:SG105",
+     "title": "Коммутатор Tenda SG105 Гигабитный с 5 портами",
+     "description": "Коммутатор Tenda SG105 Гигабитный с 5 портами. ports: 5.0"
+    },
+    {
+     "key": "mpn:tenda:TEF1005D",
+     "title": "Коммутатор TENDA 5PORT 10/100M TEF1005D",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:8199afb70ed38307373d:offer",
+     "title": "Коммутатор Tenda S105 5 Port 10/100 Fast Ethernet",
+     "description": "Количество портов (общее): 5/Порты: Fast Ethernet (10/100 Мбит/с)/Настольный/Неуправляемый/"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:4fe4c0377499e2d7c48a:offer",
+     "title": "Коммутатор OSNOVO 48 портовый PoE коммутатор, 48*10/100 Base-T PoE, 2*GE Combo Uplink, PoE на порт до 30W, суммарная мощность PoE до 700W",
+     "description": "ports: 48.0; power_w: 30.0"
+    },
+    {
+     "key": "mpn:mercusys:MS105GP",
+     "title": "Настольный коммутатор Mercusys MS105GP с 5 гигабитными портами (4 порта PoE+)",
+     "description": "ports: 4.0"
+    },
+    {
+     "key": "mpn:d-link:DES1005CB1A",
+     "title": "Коммутатор D-Link DES-1005C/B1A, 5x100Mbps",
+     "description": "Коммутатор D-Link DES-1005C/B1A, 5-port UTP 10/100Mbps Auto-sensing, Stand-alone, Unmanaged Palm-top Fast Ethernet Switch. speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:origo:OS1105A1A",
+     "title": "Неуправляемый коммутатор 5-портовый 10/100 Мбит/с ORIGO OS1105/A1A",
+     "description": "speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:osnovo:SW72402L2",
+     "title": "Коммутатор OSNOVO SW-72402/L2 Управляемый (L2+) гигабитный на 26 портов",
+     "description": "ports: 26.0"
+    },
+    {
+     "key": "mpn:mikrotik:CRS32624G2S",
+     "title": "Коммутатор Mikrotik CRS326-24G-2S+IN with 800 MHz CPU, 512MB RAM, 24xGigabit LAN, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), desktop case, PSU",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSL1218MP",
+     "title": "Коммутатор TP-LINK TL-SL1218MP Неуправляемый коммутатор PoE на 16 портов 10/100 Мбит/с и 2 гигабитных порта",
+     "description": "ports: 16.0; speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:tenda:TEF1105P438W",
+     "title": "Коммутатор Tenda TEF1105P-4-38W 5PORT 10/100M",
+     "description": "power_w: 38.0"
+    }
+   ]
+  },
+  {
+   "id": "typo-12",
+   "query": "кабель фтп",
+   "type": "typo",
+   "candidates": [
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer",
+     "title": "Кабель TWT FTP, серии XS, 4 пары, Кат.5е, для внешней прокладки, 305 м",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer",
+     "title": "Кабель NewMax FTP CCA, 4 пары, Кат.5e, PVC, серый, 305 метров",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer",
+     "title": "Кабель UTP Category 5e 305 м. (REXANT, 4х0,50мм, медь, внутр) только бухтами (01-0069)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "mpn:exegate:EX301067RUS",
+     "title": "Кабель FTP Category 5e 305 м. (Exegate, 4х0,52мм, медь, внеш) только бухтами (EX301067RUS)",
+     "description": "медь/Число пар: 4/Трос: Есть/Категория: 5e/для внешней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer",
+     "title": "Кабель витая пара Cabeus UTP-4P-Cat.5e-SOLID-GY-LIGHT UTP (U/UTP), категория 5e, 4 пары 0,47мм (24 AWG), PVC нг(А)-LS, серый (305 м)",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "mpn:exegate:EX281815RUS",
+     "title": "Кабель UTP Category 5e 305 м. (Exegate, 4х0,50мм, медь, внутр) только бухтами (EX281815RUS)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "mpn:rexant:010152R",
+     "title": "Кабель FTP Category 5e 305 м. (Rexant, 4х2х0.48mm, медь) только бухтами (01-0152-R)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSM331T",
+     "title": "Модуль SFP TP-Link TL-SM331T",
+     "description": ""
+    },
+    {
+     "key": "mpn:neomax:NM11011",
+     "title": "Кабель NEOMAX [NM11011] U/UTP cat.5e 4 пары (305 м) 0.48 мм (24 AWG) Медь LSZH, серый",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer",
+     "title": "Модуль SFP Fibertrade FT-SFP-LX-1,25-13-2-D",
+     "description": ""
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer",
+     "title": "Кабель NETLAN U/UTP 4 пары, Кат.5e, CU(медь), внутренний, PVC, одножильный, 100МГц, серый, 305м",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer",
+     "title": "Кабель витая пара PROconnect FTP 4PR 24AWG, CCA, CAT5e, наружный (OUTDOOR), бухта 305 м",
+     "description": "length_m: 305.0; cable_category: Cat5e"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer",
+     "title": "Кабель информационный Lanmaster LAN-6EFTP-OUT кат.6 F/UTP общий экран 4X2X23AWG PE внешний 305м черный",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer",
+     "title": "Витая пара U/UTP CCA Cat5e PVC/LDPE 4х2х0,52 (305м) внешний",
+     "description": "length_m: 305.0; cable_category: Cat5e"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer",
+     "title": "Кабель UTP Category 5e 305 м. (PROconnect, 4х2x0,48мм, медь, внутр) только бухтами (01-0052)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "mpn:itk:LC3C5E04129",
+     "title": "Витая пара U/UTP кат.5E 4x2x24AWG LSZH черный (305м) ITK LC3-C5E04-129",
+     "description": "length_m: 305.0"
+    }
+   ]
+  },
+  {
+   "id": "exact_spec-24",
+   "query": "SFP модуль RJ45",
+   "type": "exact_spec",
+   "candidates": [
+    {
+     "key": "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer",
+     "title": "Модуль SFP WDM, дальность до 3км (6dB), 1310нм (SNR) (560/18)",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM321B2",
+     "title": "Модуль SFP TP-Link TL-SM321B-2",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM321A2",
+     "title": "Модуль SFP TP-Link TL-SM321A-2",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer",
+     "title": "Модуль SFP WDM, дальность до 3км (6dB), 1550нм (SNR) (560/13)",
+     "description": ""
+    },
+    {
+     "key": "mpn:osnovo:SFPS1LC13G13101550",
+     "title": "Модуль SFP OSNOVO SFP-S1LC13-G-1310-1550",
+     "description": ""
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:588a5d4840594b65c40d:offer",
+     "title": "Коммутатор TP-Link JetStreamTM 24-port Pure-Gigabit L2+ Managed Switch, 24 10/100/1000Mbps RJ45, 4*10G SFP+ Slots",
+     "description": "speed_mbps: 1000.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer",
+     "title": "Трансивер MikroTik S+RJ10",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM331T",
+     "title": "Модуль SFP TP-Link TL-SM331T",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM5110SR",
+     "title": "Модуль SFP TP-Link TL-SM5110-SR",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer",
+     "title": "Модуль SFP Fibertrade FT-SFP-LX-1,25-13-2-D",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:S85DLC05D",
+     "title": "Модуль SFP Mikrotik S-85DLC05D",
+     "description": ""
+    },
+    {
+     "key": "mpn:snr:SNRSFPW5320",
+     "title": "Модуль SFP SNR WDM (SNR-SFP-W53-20)",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer",
+     "title": "Модуль SFP MikroTik S-RJ01",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer",
+     "title": "Модуль SFP с интерфейсом RJ45, до 100м (SNR) (560/15)",
+     "description": "length_m: 100.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSM5310T",
+     "title": "Модуль SFP TP-Link TL-SM5310-T",
+     "description": ""
+    }
+   ]
+  },
+  {
+   "id": "sku-07",
+   "query": "DS-I400",
+   "type": "sku",
+   "candidates": [
+    {
+     "key": "mpn:hiwatch:DSS908P",
+     "title": "Коммутатор Hikvision HiWatch DS-S908P(B)",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSN201",
+     "title": "IP-камера HiWatch DS-N201 4mm",
+     "description": "HiWatch DS-N201 4mm - наружная IP-камера видеонаблюдения с разрешением 1,3 Мп и фиксированным объективом 4 мм. Она подходит для базового контроля входа, двора и прилегающей территории дома или небольшого коммерческого объекта.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 пикселей при частоте до 25 кадров в секунду. Фиксированный объектив 4 мм формирует постоянное поле зрения. ИК-подсветка с заявленной дальностью до …"
+    },
+    {
+     "key": "mpn:hiwatch:DSI250L",
+     "title": "IP-камера HiWatch DS-I250L 4mm (DS-I250L (4 MM))",
+     "description": "HiWatch DS-I250L 4 мм - уличная IP-камера видеонаблюдения с разрешением 2 Мп и фиксированным объективом. Модель подходит для контроля входа, прохода или двора. Белая подсветка помогает получать цветное изображение при недостатке освещения.Изображение и объективКамера снимает с разрешением 1920 x 1080 пикселей. Объектив с фокусным расстоянием 4 мм обеспечивает горизонтальный угол обзора 84°, что удобно для наблюдения за выбранной зоной. Функции DW…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI256Z",
+     "title": "IP-камера HiWatch DS-I256Z(B) 2.8-12mm (DS-I256Z (2.8-12 MM) (B))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSN3324",
+     "title": "Видеорегистратор HiWatch DS-N332/4",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSN211",
+     "title": "IP-камера HiWatch DS-N211 4mm",
+     "description": "HiWatch DS-N211 4 мм - купольная IP-камера видеонаблюдения с разрешением 1,3 Мп для стационарного наблюдения внутри помещений и на улице. Корпус защищён от пыли, влаги и механических воздействий, а питание можно организовать по технологии PoE.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 при частоте до 25 кадров/с. Объектив 4 мм подходит для наблюдения за входами, проходами и другими выбранными зонами. Функции DWDR,…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI214",
+     "title": "IP-камера HiWatch DS-I214(B) (2.8 mm)",
+     "description": "HiWatch DS-I214(B) с объективом 2,8 мм - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп, встроенными микрофоном и динамиком. Она подходит для наблюдения за помещениями, где важны широкий обзор, ночная съёмка и возможность передавать звук в обе стороны.Изображение и обзорКамера формирует изображение с разрешением до 1920 x 1080. Фиксированный объектив 2,8 мм обеспечивает горизонтальный угол обзора 107°, что удобно для контроля комнаты, пр…"
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2322WDI",
+     "title": "IP-камера Hikvision DS-2CD2322WD-I 4mm",
+     "description": "Hikvision DS-2CD2322WD-I 4 мм - наружная IP-камера видеонаблюдения турельной конструкции с разрешением 2 Мп. Фиксированный объектив 4 мм и функции обработки изображения подходят для наблюдения за входными группами, проходами и прилегающими территориями.Изображение и ночная съёмкаКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Технология WDR 120 дБ помогает сохранять различимость деталей в кадре при сложном контрастном освещени…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI453L",
+     "title": "IP-камера HiWatch DS-I453L(D) 4mm (DS-I453L(D)(4mm))",
+     "description": "УЛИЧНАЯ 4МП - С LED-ПОДСВЕТКОЙ ДО 30М И ТЕХНОЛОГИЕЙ COLORVU"
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2047G2HLIU",
+     "title": "IP-камера Hikvision DS-2CD2047G2H-LIU 4mm (DS-2CD2047G2H-LIU(4MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSH104GA",
+     "title": "Видеорегистратор HiWatch DS-H104GA(B)",
+     "description": "HiWatch DS-H104GA(B): гибридный видеорегистраторHiWatch DS-H104GA(B) относится к гибридным HD-TVI-видеорегистраторам с поддержкой IP-камер. Такой тип устройства предназначен для построения системы видеонаблюдения, в которой используются аналоговые камеры и IP-оборудование.Гибридный формат может подойти при модернизации существующей системы: он позволяет рассматривать сохранение коаксиальных камер и подключение IP-камер. Число доступных каналов и …"
+    },
+    {
+     "key": "mpn:hiwatch:DSH208UAF",
+     "title": "Видеорегистратор HiWatch DS-H208UAF",
+     "description": "HiWatch DS-H208UAF - 8-канальный гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-устройствами. Поддержка нескольких форматов помогает использовать его при обновлении существующей коаксиальной системы или создании комбинированной конфигурации.Подключение камерРегистратор поддерживает форматы HD-TVI, AHD, HD-CVI и CVBS, а также подключение IP-камер. Это позволяет подбирать совместимые камеры с учётом используемой с…"
+    },
+    {
+     "key": "mpn:hiwatch:2812MM",
+     "title": "IP-камера HiWatch DS-I458Z(B) 2.8-12mm (DS-I458Z(B)(2.8-12MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSI214W",
+     "title": "IP-камера HiWatch DS-I214W(С) 2.8mm (DS-I214W(С) (2.8 MM))",
+     "description": "HiWatch DS-I214W(C) 2.8 мм - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп. Широкоугольный объектив помогает контролировать комнату, офис или торговое помещение, а встроенные микрофон и динамик позволяют использовать двустороннюю аудиосвязь.Изображение и обзорКамера формирует изображение с разрешением 1920 x 1080 пикселей. Объектив с фокусным расстоянием 2,8 мм обеспечивает горизонтальный угол обзора 113,4° - такой формат подходит для н…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI400",
+     "title": "IP-камера HiWatch DS-I400(С) 2.8 mm (DS-I400(С) (2.8 mm))",
+     "description": "HiWatch DS-I400(C) 2.8 mm - уличная цилиндрическая IP-камера видеонаблюдения с разрешением 4 Мп. Фиксированный объектив 2,8 мм обеспечивает широкий обзор, а корпус со степенью защиты IP67 подходит для наружной установки.Изображение и объективКамера формирует изображение с разрешением до 2560 x 1440 при 20 кадрах в секунду. Объектив с диафрагмой F2.0 охватывает угол 98° по горизонтали. WDR 120 дБ помогает сохранять детали в кадре при сложном контр…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH208QA",
+     "title": "Видеорегистратор HiWatch DS-H208QA(D)",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2047G2LU",
+     "title": "IP-камера Hikvision DS-2CD2047G2-LU(C) 4mm (DS-2CD2047G2-LU(C)(4MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2043G2IU",
+     "title": "IP-камера Hikvision DS-2CD2043G2-IU 4mm",
+     "description": "Hikvision DS-2CD2043G2-IU 4mm - уличная IP-камера видеонаблюдения в цилиндрическом корпусе с разрешением 4 Мп и встроенным микрофоном. Фиксированный объектив 4 мм подходит для наблюдения за входными группами, дворами и подъездными путями.Изображение и объективКамера формирует изображение с разрешением до 2688 x 1520 пикселей. Горизонтальный угол обзора объектива составляет 84°. Технология WDR с диапазоном 120 дБ помогает прорабатывать сцены с кон…"
+    }
+   ]
+  },
+  {
+   "id": "exact_spec-13",
+   "query": "IP-камера 4 Мп 2.8 мм",
+   "type": "exact_spec",
+   "candidates": [
+    {
+     "key": "mpn:hikvision:DS2CD2322WDI",
+     "title": "IP-камера Hikvision DS-2CD2322WD-I 4mm",
+     "description": "Hikvision DS-2CD2322WD-I 4 мм - наружная IP-камера видеонаблюдения турельной конструкции с разрешением 2 Мп. Фиксированный объектив 4 мм и функции обработки изображения подходят для наблюдения за входными группами, проходами и прилегающими территориями.Изображение и ночная съёмкаКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Технология WDR 120 дБ помогает сохранять различимость деталей в кадре при сложном контрастном освещени…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2249SP-S-IL-0280B-S2 2.8mm",
+     "description": "Dahua DH-IPC-HFW2249SP-S-IL-0280B-S2 - цилиндрическая IP-камера видеонаблюдения разрешением 2 Мп с фиксированным объективом 2,8 мм, комбинированной подсветкой Smart Dual Light и видеоаналитикой. Модель подходит для контроля входных групп, проходов, дворов и других участков, где важен широкий обзор.Изображение и объективКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Фиксированный объектив 2,8 мм обеспечивает горизонтальный уго…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2449SP-S-IL-0280B 2.8мм",
+     "description": "Dahua DH-IPC-HFW2449SP-S-IL-0280B - цилиндрическая уличная IP-камера разрешением 4 Мп с фиксированным объективом 2,8 мм, встроенным микрофоном и интеллектуальной подсветкой. Модель подходит для наблюдения за входами, дворами, парковками и периметром.Изображение и объективКамера формирует видео с разрешением до 2688 x 1520 при 20 кадрах/с или 2560 x 1440 при 25 кадрах/с. Объектив с углом обзора 95° по горизонтали помогает контролировать достаточно…"
+    },
+    {
+     "key": "mpn:activecam:ACD7121IR1",
+     "title": "IP-камера ActiveCam AC-D7121IR1 2.8mm",
+     "description": "ActiveCam AC-D7121IR1 2.8mm - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп, фиксированным объективом 2,8 мм и встроенными микрофоном и динамиком. Модель подходит для наблюдения за помещениями, а питание PoE позволяет передавать данные и электропитание по одному Ethernet-кабелю при использовании совместимого оборудования.Изображение и ночная съёмкаКамера формирует видео с разрешением 1920 x 1080 пикселей и частотой до 25 кадров в секунд…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI453L",
+     "title": "IP-камера HiWatch DS-I453L(D) 4mm (DS-I453L(D)(4mm))",
+     "description": "УЛИЧНАЯ 4МП - С LED-ПОДСВЕТКОЙ ДО 30М И ТЕХНОЛОГИЕЙ COLORVU"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW1230T1P-A-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HDW1230T1P-A-0280B-S7 - купольная IP-камера видеонаблюдения с разрешением 2 Мп и фиксированным объективом 2,8 мм. Белый корпус подходит для установки в системах сетевого видеонаблюдения, где важны компактное исполнение и наблюдение за выбранной зоной.Изображение и объективРазрешение 2 Мп позволяет получать изображение с детализацией, подходящей для общего наблюдения за помещением или прилегающей зоной. Объектив с фокусным расстоянием…"
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2T83G24I",
+     "title": "IP-камера Hikvision DS-2CD2T83G2-4I 2.8mm",
+     "description": "Hikvision DS-2CD2T83G2-4I 2.8mm - цилиндрическая уличная IP-камера с разрешением 8 Мп и аналитикой AcuSense. Фиксированный широкоугольный объектив подходит для наблюдения за входными группами, дворами и парковками. Изображение и обзор Камера формирует изображение с разрешением до 3840 x 2160 пикселей при 20 кадрах/с. Объектив 2,8 мм обеспечивает горизонтальный угол обзора 107°. Технология WDR 120 дБ помогает работать в сценах с разницей между ярк…"
+    },
+    {
+     "key": "mpn:hiwatch:2812MM",
+     "title": "IP-камера HiWatch DS-I458Z(B) 2.8-12mm (DS-I458Z(B)(2.8-12MM))",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer",
+     "title": "IP-камера Dahua DH-IPC-C4KP-P-0280B 2.8mm",
+     "description": "IP-камера видеонаблюдения Dahua DH-IPC-C4KP-P-0280B с объективом 2,8 мм предназначена для наблюдения внутри помещений. Она снимает с разрешением 4 Мп (2560 x 1440), поддерживает Wi-Fi и проводное подключение, а встроенные микрофон и динамик позволяют использовать двустороннюю аудиосвязь.Изображение и ночная съёмкаФиксированный объектив 2,8 мм обеспечивает угол обзора 92° по горизонтали, 50° по вертикали и 107° по диагонали. Такой обзор подходит д…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI214W",
+     "title": "IP-камера HiWatch DS-I214W(С) 2.8mm (DS-I214W(С) (2.8 MM))",
+     "description": "HiWatch DS-I214W(C) 2.8 мм - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп. Широкоугольный объектив помогает контролировать комнату, офис или торговое помещение, а встроенные микрофон и динамик позволяют использовать двустороннюю аудиосвязь.Изображение и обзорКамера формирует изображение с разрешением 1920 x 1080 пикселей. Объектив с фокусным расстоянием 2,8 мм обеспечивает горизонтальный угол обзора 113,4° - такой формат подходит для н…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW1239VP-A-IL-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HDW1239VP-A-IL-0280B-S7 - IP-камера видеонаблюдения с разрешением 2 Мп и объективом 2,8 мм. Модель подходит для организации общего видеонаблюдения, когда важно контролировать обстановку в выбранной зоне. Изображение и объектив Разрешение 2 Мп позволяет получать изображение с детализацией, подходящей для повседневного наблюдения. Объектив с фокусным расстоянием 2,8 мм предназначен для обзорной съёмки пространства. Итоговое качество из…"
+    },
+    {
+     "key": "mpn:hikvision:28MM",
+     "title": "IP-камера Hikvision DS-2CD2T87G2H-LI 2.8mm (DS-2CD2T87G2H-LI(2.8MM))",
+     "description": "Объектив: 2.8 мм/"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer",
+     "title": "IP-камера Tenda CP3",
+     "description": "Tenda CP3 - поворотная IP-камера для внутреннего видеонаблюдения с разрешением 2 Мп (1920 x 1080). Она поддерживает обнаружение движения и человека, автоматическое сопровождение движущихся объектов и двустороннюю аудиосвязь.Изображение и обзорКамера оснащена объективом с фиксированным фокусным расстоянием 4 мм. Механизм позволяет поворачивать её по горизонтали на 355° и изменять наклон в пределах 155°. Эти значения описывают перемещение камеры, а…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW1839TP-A-IL-0280B-S6 2.8mm",
+     "description": "Dahua DH-IPC-HDW1839TP-A-IL-0280B-S6 - турельная IP-камера видеонаблюдения с разрешением 8 Мп, фиксированным объективом 2,8 мм и ИК-подсветкой с дополнительным тёплым светом. Широкий угол обзора подходит для контроля входных групп, помещений и прилегающей территории.Изображение и объективКамера формирует изображение с разрешением до 3840 x 2160 при частоте до 20 кадров/с. Объектив с фокусным расстоянием 2,8 мм обеспечивает горизонтальный угол обз…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer",
+     "title": "IP-камера TP-LINK Tapo C200",
+     "description": "TP-LINK Tapo C200 - поворотная внутренняя IP-камера с разрешением 2 Мп (Full HD, 1920 x 1080). Она подключается по Wi-Fi и позволяет удалённо менять направление обзора, чтобы наблюдать за разными участками комнаты. Изображение и обзор Объектив с фокусным расстоянием 4 мм передаёт изображение для контроля помещения. Поворотный механизм помогает последовательно осматривать разные зоны, но не показывает их одновременно. Встроенная ИК-подсветка предн…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI214",
+     "title": "IP-камера HiWatch DS-I214(B) (2.8 mm)",
+     "description": "HiWatch DS-I214(B) с объективом 2,8 мм - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп, встроенными микрофоном и динамиком. Она подходит для наблюдения за помещениями, где важны широкий обзор, ночная съёмка и возможность передавать звук в обе стороны.Изображение и обзорКамера формирует изображение с разрешением до 1920 x 1080. Фиксированный объектив 2,8 мм обеспечивает горизонтальный угол обзора 107°, что удобно для контроля комнаты, пр…"
+    },
+    {
+     "key": "mpn:hiwatch:28MM",
+     "title": "IP-камера HiWatch DS-I852M 2.8mm (DS-I852M(2.8MM))",
+     "description": "HiWatch DS-I852M(2.8MM) - купольная IP-камера видеонаблюдения с разрешением до 8 Мп и широкоугольным объективом 2,8 мм. Модель поддерживает обнаружение человека и транспортного средства, локальную запись на карту памяти и питание по PoE.Изображение и обзорКамера формирует изображение с разрешением до 3840 x 2160. При максимальном разрешении частота составляет до 12,5 кадра/с для систем с частотой 50 Гц или до 15 кадров/с для 60 Гц. Объектив с угл…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 - цилиндрическая IP-камера видеонаблюдения с разрешением 4 МП, фиксированным объективом 2,8 мм и встроенным микрофоном. Модель подходит для контроля входных групп, дворов и небольших торговых помещений.Изображение и обзорКамера формирует изображение с разрешением 2560 x 1440 пикселей. Объектив 2,8 мм обеспечивает горизонтальный угол обзора 95°, что удобно для наблюдения за широкими участками пространства. Те…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI400",
+     "title": "IP-камера HiWatch DS-I400(С) 2.8 mm (DS-I400(С) (2.8 mm))",
+     "description": "HiWatch DS-I400(C) 2.8 mm - уличная цилиндрическая IP-камера видеонаблюдения с разрешением 4 Мп. Фиксированный объектив 2,8 мм обеспечивает широкий обзор, а корпус со степенью защиты IP67 подходит для наружной установки.Изображение и объективКамера формирует изображение с разрешением до 2560 x 1440 при 20 кадрах в секунду. Объектив с диафрагмой F2.0 охватывает угол 98° по горизонтали. WDR 120 дБ помогает сохранять детали в кадре при сложном контр…"
+    }
+   ]
+  },
+  {
+   "id": "typo-08",
+   "query": "хайвоч камера",
+   "type": "typo",
+   "candidates": [
+    {
+     "key": "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer",
+     "title": "IP-камера Dahua DH-IPC-C4KP-P-0280B 2.8mm",
+     "description": "IP-камера видеонаблюдения Dahua DH-IPC-C4KP-P-0280B с объективом 2,8 мм предназначена для наблюдения внутри помещений. Она снимает с разрешением 4 Мп (2560 x 1440), поддерживает Wi-Fi и проводное подключение, а встроенные микрофон и динамик позволяют использовать двустороннюю аудиосвязь.Изображение и ночная съёмкаФиксированный объектив 2,8 мм обеспечивает угол обзора 92° по горизонтали, 50° по вертикали и 107° по диагонали. Такой обзор подходит д…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer",
+     "title": "IP-камера Dahua DH-IPC-HDBW3241FP-AS-0306B 3.6mm",
+     "description": "IP-камера Dahua DH-IPC-HDBW3241FP-AS-0306B предназначена для наружного видеонаблюдения. В характеристиках модели указаны разрешение 2 Мп, объектив 3,6 мм и поддержка карты памяти microSD объёмом до 256 ГБ.Изображение и хранение записейРазрешение 2 Мп подходит для наблюдения за выбранной зоной. Объектив 3,6 мм определяет поле обзора камеры, поэтому перед установкой важно проверить, насколько оно соответствует расположению и размеру контролируемого…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer",
+     "title": "IP-камера TP-LINK Tapo C220",
+     "description": "TP-LINK Tapo C220 - внутренняя поворотная IP-камера с разрешением 4 Мп для наблюдения за комнатой, детьми или домашними животными. Камера подключается к сети Wi-Fi 2,4 ГГц, поддерживает двустороннюю аудиосвязь и запись на карту microSD.Изображение и обзорКамера записывает видео с разрешением 2560 x 1440 пикселей. Поворотный механизм позволяет менять направление наблюдения и охватывать пространство вокруг камеры, не перемещая её вручную. Встроенна…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:ef2b2369c7f70fdb5652:offer",
+     "title": "IP-камера Dahua DH-IPC-HDPW1230R1P-ZS-S5 2.8-12mm",
+     "description": "Dahua DH-IPC-HDPW1230R1P-ZS-S5 - купольная 2-Мп IP-камера с моторизованным вариофокальным объективом 2,8-12 мм. Она подходит для наблюдения за входными зонами, помещениями и прилегающими территориями. Объектив позволяет дистанционно менять угол обзора, подстраивая кадр под конкретную сцену.Изображение и объективКамера формирует изображение с разрешением 1920 x 1080 пикселей. Диапазон углов обзора по горизонтали составляет 101-33,5°: широкий охват…"
+    },
+    {
+     "key": "mpn:activecam:MYACD7101IR1",
+     "title": "IP-камера ActiveCam MYAC-D7101IR1 3.6mm «PokeCam»",
+     "description": "ActiveCam MYAC-D7101IR1 «PokeCam» - внутренняя IP-камера со встроенным Wi-Fi для наблюдения за обстановкой дома или в офисе. Беспроводное подключение позволяет передавать видео по сети Wi-Fi.Модель подойдёт для контроля помещения и наблюдения за домашними животными. При выборе учитывайте возможности вашей сети и системы, с которой планируется использовать камеру."
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2249SP-S-IL-0280B-S2 2.8mm",
+     "description": "Dahua DH-IPC-HFW2249SP-S-IL-0280B-S2 - цилиндрическая IP-камера видеонаблюдения разрешением 2 Мп с фиксированным объективом 2,8 мм, комбинированной подсветкой Smart Dual Light и видеоаналитикой. Модель подходит для контроля входных групп, проходов, дворов и других участков, где важен широкий обзор.Изображение и объективКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Фиксированный объектив 2,8 мм обеспечивает горизонтальный уго…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW2449TP-S-LED-0280B-PRO 2.8mm",
+     "description": "Dahua DH-IPC-HDW2449TP-S-LED-0280B-PRO - 4-мегапиксельная IP-камера в турельном корпусе с фиксированным объективом 2,8 мм. Она передаёт видео по сети, поддерживает белую подсветку и оснащена встроенным микрофоном.Изображение и функции съёмкиCMOS-матрица размером 1/1,8 дюйма формирует изображение с разрешением до 2688 x 1520 пикселей. Объектив с диафрагмой F1.0 подходит для обзорного контроля входных групп, дворов и помещений. WDR 120 дБ помогает …"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW1239VP-A-IL-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HDW1239VP-A-IL-0280B-S7 - IP-камера видеонаблюдения с разрешением 2 Мп и объективом 2,8 мм. Модель подходит для организации общего видеонаблюдения, когда важно контролировать обстановку в выбранной зоне. Изображение и объектив Разрешение 2 Мп позволяет получать изображение с детализацией, подходящей для повседневного наблюдения. Объектив с фокусным расстоянием 2,8 мм предназначен для обзорной съёмки пространства. Итоговое качество из…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer",
+     "title": "IP-камера Dahua DH-IPC-T1E20P-A-0280B 2.8mm",
+     "description": "Dahua DH-IPC-T1E20P-A-0280B - уличная 2-мегапиксельная IP-камера в турельном корпусе с фиксированным объективом 2,8 мм. Она предназначена для видеонаблюдения за входами, проходами и другими зонами, где важен широкий обзор. Встроенный микрофон позволяет передавать звуковую информацию вместе с видео при поддержке используемой системы записи.Изображение и объективКамера формирует изображение с разрешением 1920 x 1080 пикселей. Объектив 2,8 мм обеспе…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW1230T1P-A-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HDW1230T1P-A-0280B-S7 - купольная IP-камера видеонаблюдения с разрешением 2 Мп и фиксированным объективом 2,8 мм. Белый корпус подходит для установки в системах сетевого видеонаблюдения, где важны компактное исполнение и наблюдение за выбранной зоной.Изображение и объективРазрешение 2 Мп позволяет получать изображение с детализацией, подходящей для общего наблюдения за помещением или прилегающей зоной. Объектив с фокусным расстоянием…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:320a39af3f919eea6ec7:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW3249EP-AS-LED-0360B 3.6mm",
+     "description": "Dahua DH-IPC-HFW3249EP-AS-LED-0360B - наружная цилиндрическая IP-камера видеонаблюдения с разрешением 2 Мп и фиксированным объективом 3,6 мм. Модель серии WizSense Full-color предназначена для наблюдения за входами, дворами, проходами и другими участками, где важно получать цветное изображение при слабом освещении.Изображение и объективКамера формирует видео с разрешением 1920 x 1080. Объектив с углом обзора 84° по горизонтали подходит для контро…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer",
+     "title": "IP-камера TP-LINK Tapo C200",
+     "description": "TP-LINK Tapo C200 - поворотная внутренняя IP-камера с разрешением 2 Мп (Full HD, 1920 x 1080). Она подключается по Wi-Fi и позволяет удалённо менять направление обзора, чтобы наблюдать за разными участками комнаты. Изображение и обзор Объектив с фокусным расстоянием 4 мм передаёт изображение для контроля помещения. Поворотный механизм помогает последовательно осматривать разные зоны, но не показывает их одновременно. Встроенная ИК-подсветка предн…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2249SP-S-IL-0280B 2.8mm",
+     "description": "Dahua DH-IPC-HFW2249SP-S-IL-0280B - цилиндрическая 2-Мп IP-камера видеонаблюдения с фиксированным объективом 2,8 мм, интеллектуальной подсветкой и функциями аналитики WizSense. Она подходит для обзорного контроля входов, дворов и периметра.Изображение и объективКамера передаёт видео с разрешением 1920x1080 и частотой до 25 кадров в секунду в основном потоке. Широкий угол обзора объектива - 107° по горизонтали - помогает охватывать большие участки…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer",
+     "title": "IP-камера TP-LINK Tapo C110",
+     "description": "IP-камера TP-LINK Tapo C110TP-LINK Tapo C110 - внутренняя IP-камера для наблюдения за комнатой, домашними животными и происходящим в доме. Она снимает с разрешением 3 Мп, подключается к сети Wi-Fi 2,4 ГГц и оснащена микрофоном и динамиком для двусторонней аудиосвязи.Изображение и ночная съёмкаРазрешение 2304 x 1296 пикселей помогает различать больше деталей, чем при съёмке в Full HD. Для наблюдения при недостаточном освещении предусмотрена инфрак…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer",
+     "title": "IP-камера Tenda CP3",
+     "description": "Tenda CP3 - поворотная IP-камера для внутреннего видеонаблюдения с разрешением 2 Мп (1920 x 1080). Она поддерживает обнаружение движения и человека, автоматическое сопровождение движущихся объектов и двустороннюю аудиосвязь.Изображение и обзорКамера оснащена объективом с фиксированным фокусным расстоянием 4 мм. Механизм позволяет поворачивать её по горизонтали на 355° и изменять наклон в пределах 155°. Эти значения описывают перемещение камеры, а…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer",
+     "title": "IP-камера Dahua DH-IPC-HDW1839TP-A-IL-0280B-S6 2.8mm",
+     "description": "Dahua DH-IPC-HDW1839TP-A-IL-0280B-S6 - турельная IP-камера видеонаблюдения с разрешением 8 Мп, фиксированным объективом 2,8 мм и ИК-подсветкой с дополнительным тёплым светом. Широкий угол обзора подходит для контроля входных групп, помещений и прилегающей территории.Изображение и объективКамера формирует изображение с разрешением до 3840 x 2160 при частоте до 20 кадров/с. Объектив с фокусным расстоянием 2,8 мм обеспечивает горизонтальный угол обз…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW1839TCP-A-IL-0280B-S6 2.8mm",
+     "description": "Dahua DH-IPC-HFW1839TCP-A-IL-0280B-S6 - цилиндрическая 8-Мп IP-камера видеонаблюдения с фиксированным объективом 2,8 мм, встроенным микрофоном и комбинированной ИК- и видимой подсветкой. Модель подходит для общего наблюдения за входными зонами, дворами и небольшими коммерческими или рабочими территориями.Изображение и объективШирокоугольный объектив обеспечивает горизонтальный угол обзора 110° и помогает охватывать большую зону с одной точки. Для…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer",
+     "title": "ПО TRASSIR для IP камер",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:729211836bff63aac924:offer",
+     "title": "IP-камера TP-LINK Tapo C100",
+     "description": "TP-Link Tapo C100 - внутренняя Wi-Fi IP-камера с разрешением 2 Мп для наблюдения за комнатой, входной зоной или домашними животными. Камера оснащена фиксированным объективом 3,3 мм, слотом для карты microSD и встроенными микрофоном и динамиком.Изображение и ночная съёмкаРазрешение Full HD 1920 x 1080 помогает рассматривать детали обстановки при достаточном освещении. Инфракрасная подсветка позволяет вести наблюдение в темноте; для версии V1 заявл…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 - цилиндрическая IP-камера видеонаблюдения с разрешением 4 МП, фиксированным объективом 2,8 мм и встроенным микрофоном. Модель подходит для контроля входных групп, дворов и небольших торговых помещений.Изображение и обзорКамера формирует изображение с разрешением 2560 x 1440 пикселей. Объектив 2,8 мм обеспечивает горизонтальный угол обзора 95°, что удобно для наблюдения за широкими участками пространства. Те…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2449SP-S-IL-0280B 2.8мм",
+     "description": "Dahua DH-IPC-HFW2449SP-S-IL-0280B - цилиндрическая уличная IP-камера разрешением 4 Мп с фиксированным объективом 2,8 мм, встроенным микрофоном и интеллектуальной подсветкой. Модель подходит для наблюдения за входами, дворами, парковками и периметром.Изображение и объективКамера формирует видео с разрешением до 2688 x 1520 при 20 кадрах/с или 2560 x 1440 при 25 кадрах/с. Объектив с углом обзора 95° по горизонтали помогает контролировать достаточно…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN211",
+     "title": "IP-камера HiWatch DS-N211 4mm",
+     "description": "HiWatch DS-N211 4 мм - купольная IP-камера видеонаблюдения с разрешением 1,3 Мп для стационарного наблюдения внутри помещений и на улице. Корпус защищён от пыли, влаги и механических воздействий, а питание можно организовать по технологии PoE.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 при частоте до 25 кадров/с. Объектив 4 мм подходит для наблюдения за входами, проходами и другими выбранными зонами. Функции DWDR,…"
+    }
+   ]
+  },
+  {
+   "id": "semantic-19",
+   "query": "бюджетный регистратор на 4 камеры",
+   "type": "semantic",
+   "candidates": [
+    {
+     "key": "sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 2.8mm",
+     "description": "Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 - цилиндрическая IP-камера видеонаблюдения с разрешением 4 МП, фиксированным объективом 2,8 мм и встроенным микрофоном. Модель подходит для контроля входных групп, дворов и небольших торговых помещений.Изображение и обзорКамера формирует изображение с разрешением 2560 x 1440 пикселей. Объектив 2,8 мм обеспечивает горизонтальный угол обзора 95°, что удобно для наблюдения за широкими участками пространства. Те…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:48f43b126ff9ae8cc3d0:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2249SP-S-IL-0280B 2.8mm",
+     "description": "Dahua DH-IPC-HFW2249SP-S-IL-0280B - цилиндрическая 2-Мп IP-камера видеонаблюдения с фиксированным объективом 2,8 мм, интеллектуальной подсветкой и функциями аналитики WizSense. Она подходит для обзорного контроля входов, дворов и периметра.Изображение и объективКамера передаёт видео с разрешением 1920x1080 и частотой до 25 кадров в секунду в основном потоке. Широкий угол обзора объектива - 107° по горизонтали - помогает охватывать большие участки…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer",
+     "title": "IP-камера Dahua DH-IPC-HFW2449SP-S-IL-0280B 2.8мм",
+     "description": "Dahua DH-IPC-HFW2449SP-S-IL-0280B - цилиндрическая уличная IP-камера разрешением 4 Мп с фиксированным объективом 2,8 мм, встроенным микрофоном и интеллектуальной подсветкой. Модель подходит для наблюдения за входами, дворами, парковками и периметром.Изображение и объективКамера формирует видео с разрешением до 2688 x 1520 при 20 кадрах/с или 2560 x 1440 при 25 кадрах/с. Объектив с углом обзора 95° по горизонтали помогает контролировать достаточно…"
+    },
+    {
+     "key": "mpn:hiwatch:DSI453L",
+     "title": "IP-камера HiWatch DS-I453L(D) 4mm (DS-I453L(D)(4mm))",
+     "description": "УЛИЧНАЯ 4МП - С LED-ПОДСВЕТКОЙ ДО 30М И ТЕХНОЛОГИЕЙ COLORVU"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer",
+     "title": "IP-камера TP-LINK Tapo C200",
+     "description": "TP-LINK Tapo C200 - поворотная внутренняя IP-камера с разрешением 2 Мп (Full HD, 1920 x 1080). Она подключается по Wi-Fi и позволяет удалённо менять направление обзора, чтобы наблюдать за разными участками комнаты. Изображение и обзор Объектив с фокусным расстоянием 4 мм передаёт изображение для контроля помещения. Поворотный механизм помогает последовательно осматривать разные зоны, но не показывает их одновременно. Встроенная ИК-подсветка предн…"
+    },
+    {
+     "key": "mpn:hikvision:DS7732NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D)",
+     "description": "Hikvision DS-7732NXI-K4/16P(D) - 32-канальный сетевой видеорегистратор серии AcuSense для записи и управления системой IP-видеонаблюдения. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а поддержка четырёх HDD позволяет организовать локальное хранение видеоархива. Запись и обработка видео Регистратор поддерживает IP-камеры с разрешением до 12 Мп и входящий видеопоток до 256 Мбит/с. Кодеки H.265+, H.265, H.264+ и H.264 помогают п…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer",
+     "title": "IP-камера TP-LINK Tapo C210",
+     "description": "TP-LINK Tapo C210 - внутренняя поворотно-наклонная IP-камера видеонаблюдения с разрешением 3 Мп. Она подключается к сети Wi-Fi 2,4 ГГц и позволяет наблюдать за помещением, менять направление съёмки и общаться через встроенные микрофон и динамик.Изображение и обзорКамера передаёт видео с разрешением 2304 x 1296 пикселей при 15 кадрах в секунду. Фиксированный объектив 3,83 мм формирует изображение, а поворотный механизм расширяет контролируемую зон…"
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2322WDI",
+     "title": "IP-камера Hikvision DS-2CD2322WD-I 4mm",
+     "description": "Hikvision DS-2CD2322WD-I 4 мм - наружная IP-камера видеонаблюдения турельной конструкции с разрешением 2 Мп. Фиксированный объектив 4 мм и функции обработки изображения подходят для наблюдения за входными группами, проходами и прилегающими территориями.Изображение и ночная съёмкаКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Технология WDR 120 дБ помогает сохранять различимость деталей в кадре при сложном контрастном освещени…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR41084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4108-4KS3",
+     "description": "Dahua DHI-NVR4108-4KS3 - сетевой видеорегистратор на 8 IP-каналов для записи и управления системой видеонаблюдения. Модель поддерживает подключение камер с разрешением до 12 Мп, предлагает встроенную аналитику событий и вывод изображения на монитор через HDMI или VGA. Встроенных PoE-портов нет, поэтому питание камер организуется отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN201",
+     "title": "IP-камера HiWatch DS-N201 4mm",
+     "description": "HiWatch DS-N201 4mm - наружная IP-камера видеонаблюдения с разрешением 1,3 Мп и фиксированным объективом 4 мм. Она подходит для базового контроля входа, двора и прилегающей территории дома или небольшого коммерческого объекта.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 пикселей при частоте до 25 кадров в секунду. Фиксированный объектив 4 мм формирует постоянное поле зрения. ИК-подсветка с заявленной дальностью до …"
+    },
+    {
+     "key": "mpn:hikvision:DS7716NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+     "description": "Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарны…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR1108HSS3H",
+     "title": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H",
+     "description": "Dahua DHI-NVR1108HS-S3/H - сетевой видеорегистратор NVR для построения системы видеонаблюдения на базе до 8 IP-камер. Он поддерживает видеопотоки с разрешением до 8 Мп, запись с кодеками H.265+/H.265 и подключение накопителя для хранения архива. Встроенных PoE-портов у модели нет, поэтому камеры нужно подключать к сети и обеспечивать им питание отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 М…"
+    },
+    {
+     "key": "mpn:hikvision:DS7616NXIK2",
+     "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+     "description": "Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение кам…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer",
+     "title": "ПО TRASSIR для IP камер",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2047G2HLIU",
+     "title": "IP-камера Hikvision DS-2CD2047G2H-LIU 4mm (DS-2CD2047G2H-LIU(4MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2047G2LU",
+     "title": "IP-камера Hikvision DS-2CD2047G2-LU(C) 4mm (DS-2CD2047G2-LU(C)(4MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:dahua:DHINVR21084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR2108-4KS3",
+     "description": "Dahua DHI-NVR2108-4KS3 - сетевой видеорегистратор NVR на 8 IP-каналов для записи и управления системой видеонаблюдения. Он поддерживает камеры с разрешением до 12 Мп, оснащён интеллектуальной функцией SMD Plus и видеовыходом HDMI с разрешением до 3840 x 2160. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. Регистратор поддерживает кодеки Smart H.265+, H.265, Smart H.264…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR41164KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4116-4KS3",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2043G2IU",
+     "title": "IP-камера Hikvision DS-2CD2043G2-IU 4mm",
+     "description": "Hikvision DS-2CD2043G2-IU 4mm - уличная IP-камера видеонаблюдения в цилиндрическом корпусе с разрешением 4 Мп и встроенным микрофоном. Фиксированный объектив 4 мм подходит для наблюдения за входными группами, дворами и подъездными путями.Изображение и объективКамера формирует изображение с разрешением до 2688 x 1520 пикселей. Горизонтальный угол обзора объектива составляет 84°. Технология WDR с диапазоном 120 дБ помогает прорабатывать сцены с кон…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:06ce66108c4e29977c51:offer",
+     "title": "IP-камера Dahua DH-IPC-C4KP-P-0280B 2.8mm",
+     "description": "IP-камера видеонаблюдения Dahua DH-IPC-C4KP-P-0280B с объективом 2,8 мм предназначена для наблюдения внутри помещений. Она снимает с разрешением 4 Мп (2560 x 1440), поддерживает Wi-Fi и проводное подключение, а встроенные микрофон и динамик позволяют использовать двустороннюю аудиосвязь.Изображение и ночная съёмкаФиксированный объектив 2,8 мм обеспечивает угол обзора 92° по горизонтали, 50° по вертикали и 107° по диагонали. Такой обзор подходит д…"
+    },
+    {
+     "key": "mpn:tp-link:TLSG2428P",
+     "title": "Коммутатор TP-Link TL-SG2428P JetStream гигабитный Smart коммутатор на 24 порта PoE+ и 4 SFP-слота SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer",
+     "title": "Видеорегистратор TRASSIR MiniNVR 4216R AnyIP",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSN3324",
+     "title": "Видеорегистратор HiWatch DS-N332/4",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer",
+     "title": "IP-камера TP-LINK Tapo C220",
+     "description": "TP-LINK Tapo C220 - внутренняя поворотная IP-камера с разрешением 4 Мп для наблюдения за комнатой, детьми или домашними животными. Камера подключается к сети Wi-Fi 2,4 ГГц, поддерживает двустороннюю аудиосвязь и запись на карту microSD.Изображение и обзорКамера записывает видео с разрешением 2560 x 1440 пикселей. Поворотный механизм позволяет менять направление наблюдения и охватывать пространство вокруг камеры, не перемещая её вручную. Встроенна…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN211",
+     "title": "IP-камера HiWatch DS-N211 4mm",
+     "description": "HiWatch DS-N211 4 мм - купольная IP-камера видеонаблюдения с разрешением 1,3 Мп для стационарного наблюдения внутри помещений и на улице. Корпус защищён от пыли, влаги и механических воздействий, а питание можно организовать по технологии PoE.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 при частоте до 25 кадров/с. Объектив 4 мм подходит для наблюдения за входами, проходами и другими выбранными зонами. Функции DWDR,…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer",
+     "title": "IP-камера Tenda CP3",
+     "description": "Tenda CP3 - поворотная IP-камера для внутреннего видеонаблюдения с разрешением 2 Мп (1920 x 1080). Она поддерживает обнаружение движения и человека, автоматическое сопровождение движущихся объектов и двустороннюю аудиосвязь.Изображение и обзорКамера оснащена объективом с фиксированным фокусным расстоянием 4 мм. Механизм позволяет поворачивать её по горизонтали на 355° и изменять наклон в пределах 155°. Эти значения описывают перемещение камеры, а…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH216QA",
+     "title": "Видеорегистратор HiWatch DS-H216QA(D)",
+     "description": "HiWatch DS-H216QA(D) - гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-камерами. Устройство оснащено 16 BNC-входами и поддерживает подключение IP-камер: стандартно доступны 2 IP-канала, а в режимах замещения аналоговых каналов их количество может увеличиваться до 18 или до 24 при использовании Enhanced IP. Запись и обработка видео Регистратор поддерживает форматы HDTVI, AHD, CVI, CVBS и IP. Для IP-камер предусмот…"
+    }
+   ]
+  },
+  {
+   "id": "typo-14",
+   "query": "трансивер микротик",
+   "type": "typo",
+   "candidates": [
+    {
+     "key": "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer",
+     "title": "Трансивер MikroTik S+RJ10",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS31816P2S",
+     "title": "Коммутатор MikroTik CRS318-16P-2S+OUT",
+     "description": "Количество портов (общее): 18/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP+/Настольный/Управляемый/Поддержка PoE: Есть/Уличный"
+    },
+    {
+     "key": "mpn:mikrotik:CRS51816XS2XQ",
+     "title": "Коммутатор MikroTik CRS518-16XS-2XQ",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM5310T",
+     "title": "Модуль SFP TP-Link TL-SM5310-T",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer",
+     "title": "Модуль SFP MikroTik S-RJ01",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:S85DLC05D",
+     "title": "Модуль SFP Mikrotik S-85DLC05D",
+     "description": ""
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:cd6bcd49582582567698:offer",
+     "title": "Коммутатор MikroTik Cloud Router Switch 318-16P-2S+OUT with 800MHz CPU, 256MB RAM, 16x Gigabit LAN with PoE-out, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), outdoor enclosure, mounting kit (power supply N",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS3171G16S",
+     "title": "Коммутатор MikroTik CRS317-1G-16S+RM",
+     "description": "Количество портов (общее): 16/Порты: SFP+/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:mikrotik:RB260GS",
+     "title": "Сетевой коммутатор MikroTik RB260GS RouterBOARD 260GS 5-port Gigabit smart switch with SFP cage, SwOS, plastic case, PSU",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer",
+     "title": "Модуль SFP WDM, дальность до 3км (6dB), 1310нм (SNR) (560/18)",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS3051G4S",
+     "title": "Коммутатор [CRS305-1G-4S+IN] Mikrotik CRS305-1G-4S+IN",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS32824P4S",
+     "title": "Коммутатор MikroTik CRS328-24P-4S+RM",
+     "description": "Количество портов (общее): 28/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer",
+     "title": "Модуль SFP WDM, дальность до 3км (6dB), 1550нм (SNR) (560/13)",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS35448P4S",
+     "title": "Коммутатор MikroTik CRS354-48P-4S+2Q+RM",
+     "description": "Количество портов (общее): 52/Порты: Gigabit Ethernet (10/100/1000 Мбит/с), SFP/Стоечный/Управляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:mikrotik:CRS32624G2S",
+     "title": "Коммутатор Mikrotik CRS326-24G-2S+IN with 800 MHz CPU, 512MB RAM, 24xGigabit LAN, 2xSFP+ cages, RouterOS L5 or SwitchOS (dual boot), desktop case, PSU",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM321B2",
+     "title": "Модуль SFP TP-Link TL-SM321B-2",
+     "description": ""
+    }
+   ]
+  },
+  {
+   "id": "exact_spec-22",
+   "query": "кабель cat6 наружный",
+   "type": "exact_spec",
+   "candidates": [
+    {
+     "key": "mpn:neomax:NM11011",
+     "title": "Кабель NEOMAX [NM11011] U/UTP cat.5e 4 пары (305 м) 0.48 мм (24 AWG) Медь LSZH, серый",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:bebefc662c88ef9633cf:offer",
+     "title": "IP-камера TP-LINK Tapo C310",
+     "description": "TP-Link Tapo C310 - наружная IP-камера с разрешением 3 Мп для наблюдения за входом, двором или подъездом к дому. Она подключается к сети по Wi-Fi или Ethernet, оснащена микрофоном и динамиком для двусторонней аудиосвязи.Изображение и ночная съёмкаКамера передаёт видео с разрешением 2304 x 1296 пикселей и частотой до 15 кадров в секунду. Объектив с фокусным расстоянием 3,9 мм формирует изображение для контроля выбранной зоны. Инфракрасная подсветк…"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer",
+     "title": "Кабель NETLAN U/UTP 4 пары, Кат.5e, CU(медь), внутренний, PVC, одножильный, 100МГц, серый, 305м",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer",
+     "title": "Кабель NewMax FTP CCA, 4 пары, Кат.5e, PVC, серый, 305 метров",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer",
+     "title": "Кабель информационный Lanmaster LAN-6EFTP-OUT кат.6 F/UTP общий экран 4X2X23AWG PE внешний 305м черный",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer",
+     "title": "Витая пара U/UTP CCA Cat5e PVC/LDPE 4х2х0,52 (305м) внешний",
+     "description": "length_m: 305.0; cable_category: Cat5e"
+    },
+    {
+     "key": "mpn:rexant:010152R",
+     "title": "Кабель FTP Category 5e 305 м. (Rexant, 4х2х0.48mm, медь) только бухтами (01-0152-R)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer",
+     "title": "Кабель UTP Category 5e 305 м. (PROconnect, 4х2x0,48мм, медь, внутр) только бухтами (01-0052)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "mpn:exegate:EX281815RUS",
+     "title": "Кабель UTP Category 5e 305 м. (Exegate, 4х0,50мм, медь, внутр) только бухтами (EX281815RUS)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer",
+     "title": "Кабель витая пара Cabeus UTP-4P-Cat.5e-SOLID-GY-LIGHT UTP (U/UTP), категория 5e, 4 пары 0,47мм (24 AWG), PVC нг(А)-LS, серый (305 м)",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "mpn:activecam:ACD8121IR2",
+     "title": "IP-камера ActiveCam AC-D8121IR2 3.6mm",
+     "description": "ActiveCam AC-D8121IR2 3.6 мм - наружная IP-камера видеонаблюдения с разрешением Full HD. Фиксированный объектив, инфракрасная подсветка и защищённый от пыли и влаги корпус подходят для контроля входов, проходов и прилегающих территорий.Изображение и ночная съёмкаКамера формирует видео с разрешением 1920 x 1080 при частоте до 25 кадров/с. Объектив 3,6 мм предназначен для общего наблюдения за выбранной зоной. Механический ИК-фильтр переключает режи…"
+    },
+    {
+     "key": "mpn:itk:LC3C5E04129",
+     "title": "Витая пара U/UTP кат.5E 4x2x24AWG LSZH черный (305м) ITK LC3-C5E04-129",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "mpn:exegate:EX301067RUS",
+     "title": "Кабель FTP Category 5e 305 м. (Exegate, 4х0,52мм, медь, внеш) только бухтами (EX301067RUS)",
+     "description": "медь/Число пар: 4/Трос: Есть/Категория: 5e/для внешней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer",
+     "title": "Кабель витая пара PROconnect FTP 4PR 24AWG, CCA, CAT5e, наружный (OUTDOOR), бухта 305 м",
+     "description": "length_m: 305.0; cable_category: Cat5e"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer",
+     "title": "Кабель TWT FTP, серии XS, 4 пары, Кат.5е, для внешней прокладки, 305 м",
+     "description": "length_m: 305.0"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer",
+     "title": "Кабель UTP Category 5e 305 м. (REXANT, 4х0,50мм, медь, внутр) только бухтами (01-0069)",
+     "description": "медь/Число пар: 4/Категория: 5e/для внутренней прокладки/. length_m: 305.0"
+    },
+    {
+     "key": "mpn:hiwatch:DSN201",
+     "title": "IP-камера HiWatch DS-N201 4mm",
+     "description": "HiWatch DS-N201 4mm - наружная IP-камера видеонаблюдения с разрешением 1,3 Мп и фиксированным объективом 4 мм. Она подходит для базового контроля входа, двора и прилегающей территории дома или небольшого коммерческого объекта.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 пикселей при частоте до 25 кадров в секунду. Фиксированный объектив 4 мм формирует постоянное поле зрения. ИК-подсветка с заявленной дальностью до …"
+    },
+    {
+     "key": "mpn:hiwatch:DSN211",
+     "title": "IP-камера HiWatch DS-N211 4mm",
+     "description": "HiWatch DS-N211 4 мм - купольная IP-камера видеонаблюдения с разрешением 1,3 Мп для стационарного наблюдения внутри помещений и на улице. Корпус защищён от пыли, влаги и механических воздействий, а питание можно организовать по технологии PoE.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 при частоте до 25 кадров/с. Объектив 4 мм подходит для наблюдения за входами, проходами и другими выбранными зонами. Функции DWDR,…"
+    }
+   ]
+  },
+  {
+   "id": "sku-05",
+   "query": "DHI-NVR4116-4KS3",
+   "type": "sku",
+   "candidates": [
+    {
+     "key": "mpn:hikvision:DS7616NXIK2",
+     "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+     "description": "Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение кам…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN201",
+     "title": "IP-камера HiWatch DS-N201 4mm",
+     "description": "HiWatch DS-N201 4mm - наружная IP-камера видеонаблюдения с разрешением 1,3 Мп и фиксированным объективом 4 мм. Она подходит для базового контроля входа, двора и прилегающей территории дома или небольшого коммерческого объекта.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 пикселей при частоте до 25 кадров в секунду. Фиксированный объектив 4 мм формирует постоянное поле зрения. ИК-подсветка с заявленной дальностью до …"
+    },
+    {
+     "key": "mpn:dahua:DHINVR41084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4108-4KS3",
+     "description": "Dahua DHI-NVR4108-4KS3 - сетевой видеорегистратор на 8 IP-каналов для записи и управления системой видеонаблюдения. Модель поддерживает подключение камер с разрешением до 12 Мп, предлагает встроенную аналитику событий и вывод изображения на монитор через HDMI или VGA. Встроенных PoE-портов нет, поэтому питание камер организуется отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая…"
+    },
+    {
+     "key": "mpn:hikvision:DS7732NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D)",
+     "description": "Hikvision DS-7732NXI-K4/16P(D) - 32-канальный сетевой видеорегистратор серии AcuSense для записи и управления системой IP-видеонаблюдения. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а поддержка четырёх HDD позволяет организовать локальное хранение видеоархива. Запись и обработка видео Регистратор поддерживает IP-камеры с разрешением до 12 Мп и входящий видеопоток до 256 Мбит/с. Кодеки H.265+, H.265, H.264+ и H.264 помогают п…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH216UAF",
+     "title": "Видеорегистратор HiWatch DS-H216UAF",
+     "description": "HiWatch DS-H216UAF - гибридный видеорегистратор для построения и модернизации систем видеонаблюдения на базе аналоговых и IP-камер. Модель оснащена 16 BNC-входами и поддерживает форматы HDTVI, AHD, HDCVI и CVBS.Запись и обработка видеоРегистратор поддерживает кодеки H.265 Pro+, H.265 Pro, H.265, H.264+ и H.264. Для IP-камер заявлена поддержка H.265+. Выбор кодека помогает подобрать режим записи с учётом качества изображения и объёма видеоданных.В…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR1108HSS3H",
+     "title": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H",
+     "description": "Dahua DHI-NVR1108HS-S3/H - сетевой видеорегистратор NVR для построения системы видеонаблюдения на базе до 8 IP-камер. Он поддерживает видеопотоки с разрешением до 8 Мп, запись с кодеками H.265+/H.265 и подключение накопителя для хранения архива. Встроенных PoE-портов у модели нет, поэтому камеры нужно подключать к сети и обеспечивать им питание отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 М…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3324",
+     "title": "Видеорегистратор HiWatch DS-N332/4",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS7716NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+     "description": "Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарны…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN204",
+     "title": "Видеорегистратор HiWatch DS-N204(D)",
+     "description": "HiWatch DS-N204(D) - сетевой видеорегистратор NVR для записи видео с четырёх IP-камер. Модель поддерживает камеры с разрешением до 4 Мп и подойдёт для небольшой системы видеонаблюдения в доме, офисе или торговом помещении.Запись и подключение камерВходящая пропускная способность составляет до 40 Мбит/с. При выборе камер учитывайте их суммарный битрейт: он должен укладываться в этот предел. Поддержка H.265, H.265+, H.264 и H.264+ позволяет использ…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR41164KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4116-4KS3",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSH116GA",
+     "title": "Видеорегистратор HiWatch DS-H116GA(B)",
+     "description": "HiWatch DS-H116GA(B) - гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-устройствами. Он поддерживает 16 аналоговых входов и подключение 2 IP-камер; при переходе на IP-камеры количество IP-каналов можно увеличить до 18, отключив аналоговые каналы. Запись и обработка видео Поддерживаются аналоговые форматы HDTVI, AHD, HDCVI и CVBS. Для аналоговых камер доступны режимы записи 1080p Lite и 720p с частотой до 15 кадро…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH104GA",
+     "title": "Видеорегистратор HiWatch DS-H104GA(B)",
+     "description": "HiWatch DS-H104GA(B): гибридный видеорегистраторHiWatch DS-H104GA(B) относится к гибридным HD-TVI-видеорегистраторам с поддержкой IP-камер. Такой тип устройства предназначен для построения системы видеонаблюдения, в которой используются аналоговые камеры и IP-оборудование.Гибридный формат может подойти при модернизации существующей системы: он позволяет рассматривать сохранение коаксиальных камер и подключение IP-камер. Число доступных каналов и …"
+    },
+    {
+     "key": "mpn:dahua:DHINVR21084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR2108-4KS3",
+     "description": "Dahua DHI-NVR2108-4KS3 - сетевой видеорегистратор NVR на 8 IP-каналов для записи и управления системой видеонаблюдения. Он поддерживает камеры с разрешением до 12 Мп, оснащён интеллектуальной функцией SMD Plus и видеовыходом HDMI с разрешением до 3840 x 2160. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. Регистратор поддерживает кодеки Smart H.265+, H.265, Smart H.264…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN211",
+     "title": "IP-камера HiWatch DS-N211 4mm",
+     "description": "HiWatch DS-N211 4 мм - купольная IP-камера видеонаблюдения с разрешением 1,3 Мп для стационарного наблюдения внутри помещений и на улице. Корпус защищён от пыли, влаги и механических воздействий, а питание можно организовать по технологии PoE.Изображение и ночная съёмкаКамера передаёт видео с разрешением до 1280 x 960 при частоте до 25 кадров/с. Объектив 4 мм подходит для наблюдения за входами, проходами и другими выбранными зонами. Функции DWDR,…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer",
+     "title": "Видеорегистратор TRASSIR MiniNVR 4216R AnyIP",
+     "description": ""
+    }
+   ]
+  },
+  {
+   "id": "exact_spec-01",
+   "query": "коммутатор 8 портов PoE гигабитный",
+   "type": "exact_spec",
+   "candidates": [
+    {
+     "key": "mpn:origo:OS1225A1A",
+     "title": "Неуправляемый 25-портовый коммутатор 100 Мбит/с ORIGO OS1225/A1A с гигабитным комбо-портом",
+     "description": "speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:dahua:DHSG1005LP",
+     "title": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP",
+     "description": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP, 4xRJ45 1Gb PoE, 1xRJ45 1Gb uplink, суммарно 36Вт, коммутация 10 Гбит/с, MAC-таблица 2K, металл"
+    },
+    {
+     "key": "mpn:tp-link:TLSG1008MP",
+     "title": "Коммутатор TP-LINK TL-SG1008MP 8-портовый настольный/монтируемый в стойку гигабитный коммутатор с 8 портами PoE+",
+     "description": "ports: 8.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSG1210MP",
+     "title": "Настольный коммутатор TP-Link TL-SG1210MP 10-портовый гигабитный на 8 портов PoE+",
+     "description": "ports: 8.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSG1008P",
+     "title": "Коммутатор TP-Link SMB TL-SG1008P Коммутатор 8-port Gigabit Switch с 4 портами PoE",
+     "description": "ports: 4.0"
+    },
+    {
+     "key": "mpn:netis:P110GC",
+     "title": "Коммутатор 10PORT NETIS P110GC 10/100/1000M 8POE+2XGE",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG1016PE",
+     "title": "Коммутатор TP-LINK SMB TL-SG1016PE Easy Smart гигабитный 16-портовый коммутатор с 8 портами PoE+",
+     "description": "ports: 8.0"
+    },
+    {
+     "key": "mpn:mercusys:MS108GP",
+     "title": "Настольный коммутатор Mercusys MS108GP с 8 гигабитными портами (7 портов PoE+)",
+     "description": "ports: 7.0"
+    },
+    {
+     "key": "mpn:d-link:DGS110010MPPV2A",
+     "title": "Коммутатор D-Link DGS-1100-10MPPV2/A 8G 2SFP 8PoE+ настраиваемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG1428PE",
+     "title": "Коммутатор TP-Link TL-SG1428PE Easy Smart 28?портовый гигабитный коммутатор с 24 портами PoE+ SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:342d2d2e59d411b564ee:offer",
+     "title": "Коммутатор 16-port Gigabit PoE Easy Smart switch, 802.3af on ports 1-16, PoE budget 192 watts, desktop and rack-mountable",
+     "description": ""
+    },
+    {
+     "key": "mpn:mercusys:MS105GP",
+     "title": "Настольный коммутатор Mercusys MS105GP с 5 гигабитными портами (4 порта PoE+)",
+     "description": "ports: 4.0"
+    },
+    {
+     "key": "mpn:netis:ST3108GS",
+     "title": "Коммутатор 8PORT 10/100/1000M ST3108GS NETIS",
+     "description": ""
+    },
+    {
+     "key": "mpn:tenda:SG105",
+     "title": "Коммутатор Tenda SG105 Гигабитный с 5 портами",
+     "description": "Коммутатор Tenda SG105 Гигабитный с 5 портами. ports: 5.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer",
+     "title": "Коммутатор Reyee 8-Port Gigabit L2 Managed PoE Switch, 8 Gigabit RJ45 PoE/PoE+ Ports,2 SFP Slots,125W PoE Power budget, Desktop Steel Case",
+     "description": "power_w: 125.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSG2218P",
+     "title": "Коммутатор TP-Link TL-SG2218P JetStream Smart с 16 гигабитными портами PoE+ и 2 гигабитными портами SFP",
+     "description": ""
+    },
+    {
+     "key": "mpn:osnovo:SW72402L2",
+     "title": "Коммутатор OSNOVO SW-72402/L2 Управляемый (L2+) гигабитный на 26 портов",
+     "description": "ports: 26.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSL1218MP",
+     "title": "Коммутатор TP-LINK TL-SL1218MP Неуправляемый коммутатор PoE на 16 портов 10/100 Мбит/с и 2 гигабитных порта",
+     "description": "ports: 16.0; speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:osnovo:SW7028",
+     "title": "Гигабитный коммутатор OSNOVO SW-7028, 8 *SFP 1000Base-FX, 2 x10/100/1000Base-T",
+     "description": ""
+    }
+   ]
+  },
+  {
+   "id": "semantic-24",
+   "query": "переходник с оптики на медный порт для SFP слота",
+   "type": "semantic",
+   "candidates": [
+    {
+     "key": "sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer",
+     "title": "Модуль SFP с интерфейсом RJ45, до 100м (SNR) (560/15)",
+     "description": "length_m: 100.0"
+    },
+    {
+     "key": "mpn:hikvision:DS7732NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D)",
+     "description": "Hikvision DS-7732NXI-K4/16P(D) - 32-канальный сетевой видеорегистратор серии AcuSense для записи и управления системой IP-видеонаблюдения. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а поддержка четырёх HDD позволяет организовать локальное хранение видеоархива. Запись и обработка видео Регистратор поддерживает IP-камеры с разрешением до 12 Мп и входящий видеопоток до 256 Мбит/с. Кодеки H.265+, H.265, H.264+ и H.264 помогают п…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer",
+     "title": "Модуль SFP WDM, дальность до 3км (6dB), 1550нм (SNR) (560/13)",
+     "description": ""
+    },
+    {
+     "key": "mpn:mikrotik:CRS32624S",
+     "title": "Коммутатор в стойку MikroTik CRS326-24S+2Q+RM , 24х SFP+, 2x QSFP+",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer",
+     "title": "Модуль SFP Fibertrade FT-SFP-LX-1,25-13-2-D",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG3452X",
+     "title": "Коммутатор 48-портовый гигабитный управляемый уровня 2+ TP-Link TL-SG3452X JetStream с четырьмя слотами SFP+ 10 Гбит/с",
+     "description": "speed_mbps: 10000.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSM321B2",
+     "title": "Модуль SFP TP-Link TL-SM321B-2",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM5310T",
+     "title": "Модуль SFP TP-Link TL-SM5310-T",
+     "description": ""
+    },
+    {
+     "key": "mpn:dahua:DHINVR21084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR2108-4KS3",
+     "description": "Dahua DHI-NVR2108-4KS3 - сетевой видеорегистратор NVR на 8 IP-каналов для записи и управления системой видеонаблюдения. Он поддерживает камеры с разрешением до 12 Мп, оснащён интеллектуальной функцией SMD Plus и видеовыходом HDMI с разрешением до 3840 x 2160. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. Регистратор поддерживает кодеки Smart H.265+, H.265, Smart H.264…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer",
+     "title": "Модуль SFP MikroTik S-RJ01",
+     "description": ""
+    },
+    {
+     "key": "mpn:snr:SNRSFPW5320",
+     "title": "Модуль SFP SNR WDM (SNR-SFP-W53-20)",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS7616NXIK2",
+     "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+     "description": "Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение кам…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR1108HSS3H",
+     "title": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H",
+     "description": "Dahua DHI-NVR1108HS-S3/H - сетевой видеорегистратор NVR для построения системы видеонаблюдения на базе до 8 IP-камер. Он поддерживает видеопотоки с разрешением до 8 Мп, запись с кодеками H.265+/H.265 и подключение накопителя для хранения архива. Встроенных PoE-портов у модели нет, поэтому камеры нужно подключать к сети и обеспечивать им питание отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 М…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR41084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4108-4KS3",
+     "description": "Dahua DHI-NVR4108-4KS3 - сетевой видеорегистратор на 8 IP-каналов для записи и управления системой видеонаблюдения. Модель поддерживает подключение камер с разрешением до 12 Мп, предлагает встроенную аналитику событий и вывод изображения на монитор через HDMI или VGA. Встроенных PoE-портов нет, поэтому питание камер организуется отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая…"
+    },
+    {
+     "key": "mpn:mikrotik:S85DLC05D",
+     "title": "Модуль SFP Mikrotik S-85DLC05D",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer",
+     "title": "Трансивер MikroTik S+RJ10",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "mpn:osnovo:SFPS1LC13G13101550",
+     "title": "Модуль SFP OSNOVO SFP-S1LC13-G-1310-1550",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM5110SR",
+     "title": "Модуль SFP TP-Link TL-SM5110-SR",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM321A2",
+     "title": "Модуль SFP TP-Link TL-SM321A-2",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSM331T",
+     "title": "Модуль SFP TP-Link TL-SM331T",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG2428P",
+     "title": "Коммутатор TP-Link TL-SG2428P JetStream гигабитный Smart коммутатор на 24 порта PoE+ и 4 SFP-слота SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:hikvision:DS7716NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+     "description": "Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарны…"
+    }
+   ]
+  },
+  {
+   "id": "sku-13",
+   "query": "ST3108GS",
+   "type": "sku",
+   "candidates": [
+    {
+     "key": "mpn:trassir:TRNS11101208POE",
+     "title": "Коммутатор Trassir TR-NS1110-120-8POE неуправляемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:seagate:ST1000LM035",
+     "title": "Жесткий диск Seagate [ST1000LM035] 1TB",
+     "description": "Жесткий диск Seagate [ST1000LM035] 1TB - жёсткий диск объёмом 1 ТБ форм-фактора 2.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 5400 об/мин: низкие шум и энергопотребление; объём кэш-памяти 128 МБ. Назначение - ноутбука или компактного компьютера."
+    },
+    {
+     "key": "mpn:seagate:ST12000VN0008",
+     "title": "Жесткий диск Seagate Ironwolf [ST12000VN0008] 12TB",
+     "description": "Жесткий диск Seagate Ironwolf [ST12000VN0008] 12TB - жёсткий диск объёмом 12 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным. Назначение - сетевых хранилищ (NAS): диск рассчитан на работу 24/7 в многодисковых массивах."
+    },
+    {
+     "key": "mpn:seagate:ST32000VE000",
+     "title": "Жесткий диск Seagate Surveillance SkyHawkAI [ST32000VE000] 32TB",
+     "description": "Жесткий диск Seagate Surveillance SkyHawkAI [ST32000VE000] 32TB - жёсткий диск объёмом 32 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - систем видеонаблюдения: диск рассчитан на круглосуточную запись нескольких видеопотоков."
+    },
+    {
+     "key": "mpn:mercusys:MS108GS",
+     "title": "Коммутатор Mercusys MS108GS",
+     "description": "Количество портов (общее): 8/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Настольный/Неуправляемый/"
+    },
+    {
+     "key": "mpn:western digital:0B36040",
+     "title": "Жесткий диск Western Digital 4Tb (HGST) Ultrastar DC HC310 (0B36040) (HUS726T4TALE6L4)",
+     "description": "Western Digital Ultrastar DC HC310 HUS726T4TALE6L4 - внутренний корпоративный жёсткий диск ёмкостью 4 ТБ. Модель формата 3,5 дюйма с интерфейсом SATA подходит для совместимых серверных систем хранения, DAS и NAS. Характеристики и назначение Ёмкость - 4 ТБ. Скорость вращения шпинделя - 7200 об/мин. Буферная память - 256 МБ. Интерфейс - SATA 6 Гбит/с. Технология записи - CMR; формат секторов - 512e. CMR и заявленная рабочая нагрузка до 550 ТБ в год…"
+    },
+    {
+     "key": "mpn:netis:ST3108GS",
+     "title": "Коммутатор 8PORT 10/100/1000M ST3108GS NETIS",
+     "description": ""
+    },
+    {
+     "key": "mpn:mercusys:MS105GS",
+     "title": "Коммутатор Mercusys MS105GS",
+     "description": "Количество портов (общее): 5/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Настольный/Неуправляемый/Металлический корпус. Возможность крепления на стену."
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:7a61e8cbbd2698dad707:offer",
+     "title": "Коммутатор Trassir TR-NS1109-120-8PoE неуправляемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:netis:ST3108C",
+     "title": "Коммутатор Netis ST3108C",
+     "description": "Коммутатор Netis ST3108C"
+    },
+    {
+     "key": "mpn:netis:ST3108GC",
+     "title": "Коммутатор Netis ST3108GC, неуправляемый (1000/мбит)",
+     "description": "Коммутатор 8PORT 10/100/1000M ST3108GC NETIS"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer",
+     "title": "Коммутатор Trassir TR-NS13111S-120-8PoE",
+     "description": ""
+    },
+    {
+     "key": "mpn:mercusys:MS108GP",
+     "title": "Настольный коммутатор Mercusys MS108GP с 8 гигабитными портами (7 портов PoE+)",
+     "description": "ports: 7.0"
+    }
+   ]
+  },
+  {
+   "id": "mixed-11",
+   "query": "Hikvision регистратор 16 каналов",
+   "type": "mixed",
+   "candidates": [
+    {
+     "key": "mpn:hiwatch:DSH116GA",
+     "title": "Видеорегистратор HiWatch DS-H116GA(B)",
+     "description": "HiWatch DS-H116GA(B) - гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-устройствами. Он поддерживает 16 аналоговых входов и подключение 2 IP-камер; при переходе на IP-камеры количество IP-каналов можно увеличить до 18, отключив аналоговые каналы. Запись и обработка видео Поддерживаются аналоговые форматы HDTVI, AHD, HDCVI и CVBS. Для аналоговых камер доступны режимы записи 1080p Lite и 720p с частотой до 15 кадро…"
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:91fb52f3cdcc36bc6fd4:offer",
+     "title": "Видеорегистратор TRASSIR MiniNVR 4216R AnyIP",
+     "description": ""
+    },
+    {
+     "key": "mpn:dahua:DHINVR41164KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4116-4KS3",
+     "description": ""
+    },
+    {
+     "key": "mpn:hiwatch:DSH208QA",
+     "title": "Видеорегистратор HiWatch DS-H208QA(D)",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2047G2HLIU",
+     "title": "IP-камера Hikvision DS-2CD2047G2H-LIU 4mm (DS-2CD2047G2H-LIU(4MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2322WDI",
+     "title": "IP-камера Hikvision DS-2CD2322WD-I 4mm",
+     "description": "Hikvision DS-2CD2322WD-I 4 мм - наружная IP-камера видеонаблюдения турельной конструкции с разрешением 2 Мп. Фиксированный объектив 4 мм и функции обработки изображения подходят для наблюдения за входными группами, проходами и прилегающими территориями.Изображение и ночная съёмкаКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Технология WDR 120 дБ помогает сохранять различимость деталей в кадре при сложном контрастном освещени…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3324",
+     "title": "Видеорегистратор HiWatch DS-N332/4",
+     "description": ""
+    },
+    {
+     "key": "mpn:dahua:DHINVR41084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR4108-4KS3",
+     "description": "Dahua DHI-NVR4108-4KS3 - сетевой видеорегистратор на 8 IP-каналов для записи и управления системой видеонаблюдения. Модель поддерживает подключение камер с разрешением до 12 Мп, предлагает встроенную аналитику событий и вывод изображения на монитор через HDMI или VGA. Встроенных PoE-портов нет, поэтому питание камер организуется отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR21084KS3",
+     "title": "Видеорегистратор Dahua DHI-NVR2108-4KS3",
+     "description": "Dahua DHI-NVR2108-4KS3 - сетевой видеорегистратор NVR на 8 IP-каналов для записи и управления системой видеонаблюдения. Он поддерживает камеры с разрешением до 12 Мп, оснащён интеллектуальной функцией SMD Plus и видеовыходом HDMI с разрешением до 3840 x 2160. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. Регистратор поддерживает кодеки Smart H.265+, H.265, Smart H.264…"
+    },
+    {
+     "key": "mpn:hikvision:DS7732NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D)",
+     "description": "Hikvision DS-7732NXI-K4/16P(D) - 32-канальный сетевой видеорегистратор серии AcuSense для записи и управления системой IP-видеонаблюдения. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а поддержка четырёх HDD позволяет организовать локальное хранение видеоархива. Запись и обработка видео Регистратор поддерживает IP-камеры с разрешением до 12 Мп и входящий видеопоток до 256 Мбит/с. Кодеки H.265+, H.265, H.264+ и H.264 помогают п…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN204",
+     "title": "Видеорегистратор HiWatch DS-N204(D)",
+     "description": "HiWatch DS-N204(D) - сетевой видеорегистратор NVR для записи видео с четырёх IP-камер. Модель поддерживает камеры с разрешением до 4 Мп и подойдёт для небольшой системы видеонаблюдения в доме, офисе или торговом помещении.Запись и подключение камерВходящая пропускная способность составляет до 40 Мбит/с. При выборе камер учитывайте их суммарный битрейт: он должен укладываться в этот предел. Поддержка H.265, H.265+, H.264 и H.264+ позволяет использ…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH208UAF",
+     "title": "Видеорегистратор HiWatch DS-H208UAF",
+     "description": "HiWatch DS-H208UAF - 8-канальный гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-устройствами. Поддержка нескольких форматов помогает использовать его при обновлении существующей коаксиальной системы или создании комбинированной конфигурации.Подключение камерРегистратор поддерживает форматы HD-TVI, AHD, HD-CVI и CVBS, а также подключение IP-камер. Это позволяет подбирать совместимые камеры с учётом используемой с…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH216QA",
+     "title": "Видеорегистратор HiWatch DS-H216QA(D)",
+     "description": "HiWatch DS-H216QA(D) - гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-камерами. Устройство оснащено 16 BNC-входами и поддерживает подключение IP-камер: стандартно доступны 2 IP-канала, а в режимах замещения аналоговых каналов их количество может увеличиваться до 18 или до 24 при использовании Enhanced IP. Запись и обработка видео Регистратор поддерживает форматы HDTVI, AHD, CVI, CVBS и IP. Для IP-камер предусмот…"
+    },
+    {
+     "key": "mpn:hiwatch:DSH216UAF",
+     "title": "Видеорегистратор HiWatch DS-H216UAF",
+     "description": "HiWatch DS-H216UAF - гибридный видеорегистратор для построения и модернизации систем видеонаблюдения на базе аналоговых и IP-камер. Модель оснащена 16 BNC-входами и поддерживает форматы HDTVI, AHD, HDCVI и CVBS.Запись и обработка видеоРегистратор поддерживает кодеки H.265 Pro+, H.265 Pro, H.265, H.264+ и H.264. Для IP-камер заявлена поддержка H.265+. Выбор кодека помогает подобрать режим записи с учётом качества изображения и объёма видеоданных.В…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN208P",
+     "title": "Видеорегистратор HiWatch DS-N208P(C)",
+     "description": "HiWatch DS-N208P(C) - 8-канальный сетевой видеорегистратор NVR для IP-видеонаблюдения. Он поддерживает камеры с разрешением до 4 Мп и оснащён восемью PoE-портами для подключения совместимых камер с передачей данных и питания по Ethernet.Запись и обработка видеоВходящая пропускная способность составляет до 60 Мбит/с. При подборе камер учитывайте суммарный битрейт их потоков: он должен укладываться в это ограничение. Поддержка кодеков H.265, H.265+…"
+    },
+    {
+     "key": "mpn:hiwatch:DSN3082",
+     "title": "Видеорегистратор HiWatch DS-N308/2(D)",
+     "description": "HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропус…"
+    },
+    {
+     "key": "mpn:hikvision:DS2CD2047G2LU",
+     "title": "IP-камера Hikvision DS-2CD2047G2-LU(C) 4mm (DS-2CD2047G2-LU(C)(4MM))",
+     "description": ""
+    },
+    {
+     "key": "mpn:hikvision:DSS908P",
+     "title": "Коммутатор Hikvision DS-S908P(B)",
+     "description": "Количество портов (общее): 8/Порты: Fast Ethernet (10/100 Мбит/с)/Настольный/Неуправляемый/Поддержка PoE: Есть/"
+    },
+    {
+     "key": "mpn:hikvision:DS7616NXIK2",
+     "title": "Видеорегистратор Hikvision DS-7616NXI-K2(D)",
+     "description": "Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение кам…"
+    },
+    {
+     "key": "mpn:dahua:DHINVR1108HSS3H",
+     "title": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H",
+     "description": "Dahua DHI-NVR1108HS-S3/H - сетевой видеорегистратор NVR для построения системы видеонаблюдения на базе до 8 IP-камер. Он поддерживает видеопотоки с разрешением до 8 Мп, запись с кодеками H.265+/H.265 и подключение накопителя для хранения архива. Встроенных PoE-портов у модели нет, поэтому камеры нужно подключать к сети и обеспечивать им питание отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 М…"
+    },
+    {
+     "key": "mpn:hikvision:28MM",
+     "title": "IP-камера Hikvision DS-2CD2T87G2H-LI 2.8mm (DS-2CD2T87G2H-LI(2.8MM))",
+     "description": "Объектив: 2.8 мм/"
+    },
+    {
+     "key": "mpn:hikvision:DS7716NXIK416P",
+     "title": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D)",
+     "description": "Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарны…"
+    }
+   ]
+  },
+  {
+   "id": "mixed-15",
+   "query": "Tenda коммутатор PoE 24 порта",
+   "type": "mixed",
+   "candidates": [
+    {
+     "key": "mpn:tenda:SG105",
+     "title": "Коммутатор Tenda SG105 Гигабитный с 5 портами",
+     "description": "Коммутатор Tenda SG105 Гигабитный с 5 портами. ports: 5.0"
+    },
+    {
+     "key": "mpn:tp-link:TLSG2428P",
+     "title": "Коммутатор TP-Link TL-SG2428P JetStream гигабитный Smart коммутатор на 24 порта PoE+ и 4 SFP-слота SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1016G",
+     "title": "Коммутатор Tenda TEG1016G",
+     "description": "Количество портов (общее): 16/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "key": "mpn:ip-com:G1124P24250W",
+     "title": "24-портовый гигабитный стоечный коммутатор IP-COM G1124P-24-250W с 24-портовым PoE",
+     "description": "power_w: 250.0"
+    },
+    {
+     "key": "mpn:tp-link:L2L2",
+     "title": "Коммутатор TP-Link 24-port Gigabit Managed PoE switch with 4 10G SFP+ ports, support 802.3af/at PoE, 1 console port, 19-inch rack mount, support L2/L2+ features.",
+     "description": ""
+    },
+    {
+     "key": "sku:КомТек:store:komtek-network:3b1d9f6a165ec64564d1:offer",
+     "title": "Коммутатор Tenda S108 8Port 10/100 Fast Ethernet",
+     "description": "Количество портов (общее): 8/Порты: Fast Ethernet (10/100 Мбит/с)/Настольный/Неуправляемый/9V 0.6A"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer",
+     "title": "Сетевой коммутатор JetStream 24-port 10/100Mbps + 4-port Gigabit L2 Smart Switch with 24-port PoE+, PoE budget up to 250W, support PoE power management, with abundant L2 features,1U rack mountable, full managed via web UI/CLI/SSH/Telnet/SNMP",
+     "description": "speed_mbps: 100.0; power_w: 250.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1050F",
+     "title": "Коммутатор 48PORT 1000M 2SFP TENDA TEG1050F",
+     "description": ""
+    },
+    {
+     "key": "mpn:tenda:TEF1118P16150W",
+     "title": "Коммутатор 16PORT TEF1118P-16-150W TENDA",
+     "description": "power_w: 150.0"
+    },
+    {
+     "key": "sku:КСК / KSKSHOP:store:ksk-network:d32d6d8bc684e2bb0664:offer",
+     "title": "Коммутатор Tenda S105 5x100Mb неуправляемый",
+     "description": ""
+    },
+    {
+     "key": "mpn:tenda:TEF1109P8102W",
+     "title": "Коммутатор 9PORT 10/100M PoE TEF1109P-8-102W TENDA",
+     "description": "power_w: 102.0"
+    },
+    {
+     "key": "mpn:d-link:DGS121028PMEB2A",
+     "title": "Управляемый коммутатор D-Link DGS-1210-28P/ME/B2A 2 уровня с 24 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (24 порта с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 193 Вт)",
+     "description": "ports: 24.0; power_w: 30.0"
+    },
+    {
+     "key": "mpn:tenda:TEF1126P24250W",
+     "title": "Коммутатор Tenda TEF1126P-24-250W 26-Портовый без управления FE c 24 портами PoE",
+     "description": "ports: 24.0; power_w: 250.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1005D",
+     "title": "Коммутатор Tenda TEG1005D",
+     "description": "Коммутатор Tenda TEG1005D 5-портовый гигабитный настольный"
+    },
+    {
+     "key": "mpn:tp-link:RJ45SFP",
+     "title": "Коммутатор 24-port 10/100Mbps Unmanaged PoE+ Switch with 2 combo RJ-45/SFP uplink ports, metal case, rack mount, 24 802.3af/at compliant PoE+ ports, 2 gigabit combo RJ-45/SFP uplink ports, DIP switches for Extend mode, Isolation mode and Priority mode, up",
+     "description": "speed_mbps: 100.0"
+    },
+    {
+     "key": "mpn:d-link:DGS121028MPF3A",
+     "title": "Настраиваемый L2 коммутатор D-Link DGS-1210-28MP/F3A с 24 портами 10/100/1000Base-T и 4 комбо-портами 100/1000Base-T/SFP (24 порта PoE 802.3af/at, PoE-бюджет 193 Вт)",
+     "description": "ports: 24.0; power_w: 193.0"
+    },
+    {
+     "key": "mpn:tenda:TEF1005D",
+     "title": "Коммутатор TENDA 5PORT 10/100M TEF1005D",
+     "description": ""
+    },
+    {
+     "key": "mpn:tp-link:TLSG1428PE",
+     "title": "Коммутатор TP-Link TL-SG1428PE Easy Smart 28?портовый гигабитный коммутатор с 24 портами PoE+ SMB",
+     "description": "ports: 24.0"
+    },
+    {
+     "key": "mpn:tenda:TEG1016M",
+     "title": "Коммутатор Tenda TEG1016M",
+     "description": "Количество портов (общее): 16/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "key": "mpn:tenda:TEG1024D",
+     "title": "Коммутатор TENDA TEG1024D 24-Port 10/100/1000 Gigabit Switch",
+     "description": ""
+    },
+    {
+     "key": "mpn:d-link:DGS110026MPV2A3A",
+     "title": "Настраиваемый L2 коммутатор D-Link DGS-1100-26MPV2/A3A с 24 портами 10/100/1000Base-T и 2 комбо-портами 1000Base-T/SFP (24 порта PoE 802.3af/at, PoE-бюджет 370 Вт)",
+     "description": "ports: 24.0; power_w: 370.0"
+    },
+    {
+     "key": "mpn:tenda:TEF1105P438W",
+     "title": "Коммутатор Tenda TEF1105P-4-38W 5PORT 10/100M",
+     "description": "power_w: 38.0"
+    }
+   ]
+  }
+ ]
+}

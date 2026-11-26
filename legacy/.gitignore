@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/*.sqlite3
+.pytest_cache/
+data/source-probes/
+data/crawl-state/
+data/refresh-locks/
+data/refresh*.log

@@ -1,0 +1,31 @@
+# Ядро searchfast/ (словарь, извлечение ТТХ, аналоги, TOPSIS) работает без зависимостей.
+# Python 3.11 или 3.12 (pgserver не собран под 3.13+).
+
+# База данных
+pgserver==0.1.4          # встроенный PostgreSQL 16 + pgvector (Linux/Windows/macOS), без установщика и Docker
+psycopg[binary]==3.2.13
+
+# Поиск: BM25 со стеммингом, нейросети на CPU.
+# torch ставить версией для CPU:  pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+snowballstemmer==2.2.0
+sentence-transformers==3.3.1
+
+# Краулер прототипа (legacy/)
+aiohttp>=3.9,<3.15
+beautifulsoup4>=4.12,<5
+python-dotenv>=1.0,<2
+
+# Веб-интерфейс
+fastapi==0.115.6
+uvicorn==0.32.1
+
+# Клиентская часть: Telegram-бот (aiogram 3 тянет pydantic 2.9 — совместим с fastapi 0.115)
+aiogram==3.15.0
+# Тесты API (fastapi.testclient)
+httpx==0.28.1
+
+# Голосовой поиск и поиск по фото — локально на CPU
+faster-whisper==1.1.0     # Whisper small int8 (~480 МБ, скачивается при первом голосовом запросе)
+av==13.1.0                # декодер аудио для faster-whisper 1.1 (av 14+ несовместим)
+rapidocr-onnxruntime==1.4.4
+python-multipart==0.0.20  # загрузка файлов в FastAPI

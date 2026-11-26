@@ -1,0 +1,453 @@
+{
+ "tasks": [
+  {
+   "original_id": "mpn:hikvision:DS2CD2322WDI",
+   "category": "cctv.ip_camera",
+   "original_text": "IP-камера Hikvision DS-2CD2322WD-I 4mm. Hikvision DS-2CD2322WD-I 4 мм - наружная IP-камера видеонаблюдения турельной конструкции с разрешением 2 Мп. Фиксированный объектив 4 мм и функции обработки изображения подходят для наблюдения за входными группами, проходами и прилегающими территориями.Изображение и ночная съёмкаКамера формирует изображение с разрешением до 1920 x 1080 пикселей. Технология WDR 120 дБ помогает сохранять различимость деталей в кадре при сложном контрастном освещении, а 3D DNR снижает цифровой шум. ИК-подсветка EXIR обеспечивает съёмку при недостаточном освещении на расстоя",
+   "candidates": [
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer",
+     "text": "ПО TRASSIR для IP камер."
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI250L",
+     "text": "IP-камера HiWatch DS-I250L 4mm (DS-I250L (4 MM)). HiWatch DS-I250L 4 мм - уличная IP-камера видеонаблюдения с разрешением 2 Мп и фиксированным объективом. Модель подходит для контроля входа, прохода или двора. Белая подсветка помогает получать цветное изображение при недостатке освещения.Изображение и объективКамера снимает с разрешением 1920 x 1080 пикселей. Объектив с фокусным расстоянием 4 мм обеспечивает горизонтальный угол обзора 84°, что удобно для наблюдения за выбранной зоной. Функции DWDR, BLC, HLC и 3D DNR помогают настраивать изображение при сложном освещении и снижать влияние шумов"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI400",
+     "text": "IP-камера HiWatch DS-I400(С) 2.8 mm (DS-I400(С) (2.8 mm)). HiWatch DS-I400(C) 2.8 mm - уличная цилиндрическая IP-камера видеонаблюдения с разрешением 4 Мп. Фиксированный объектив 2,8 мм обеспечивает широкий обзор, а корпус со степенью защиты IP67 подходит для наружной установки.Изображение и объективКамера формирует изображение с разрешением до 2560 x 1440 при 20 кадрах в секунду. Объектив с диафрагмой F2.0 охватывает угол 98° по горизонтали. WDR 120 дБ помогает сохранять детали в кадре при сложном контрастном освещении, а 3D DNR снижает цифровой шум. Объектив фиксированный, оптического зума н"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer",
+     "text": "IP-камера Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 2.8mm. Dahua DH-IPC-HFW1439TL1P-A-IL-0280B-S7 - цилиндрическая IP-камера видеонаблюдения с разрешением 4 МП, фиксированным объективом 2,8 мм и встроенным микрофоном. Модель подходит для контроля входных групп, дворов и небольших торговых помещений.Изображение и обзорКамера формирует изображение с разрешением 2560 x 1440 пикселей. Объектив 2,8 мм обеспечивает горизонтальный угол обзора 95°, что удобно для наблюдения за широкими участками пространства. Технология WDR 120 дБ помогает передавать детали в кадре при контрастном освещении, а функции BL"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer",
+     "text": "IP-камера Dahua DH-IPC-HDW1230T1P-A-0280B-S7 2.8mm. Dahua DH-IPC-HDW1230T1P-A-0280B-S7 - купольная IP-камера видеонаблюдения с разрешением 2 Мп и фиксированным объективом 2,8 мм. Белый корпус подходит для установки в системах сетевого видеонаблюдения, где важны компактное исполнение и наблюдение за выбранной зоной.Изображение и объективРазрешение 2 Мп позволяет получать изображение с детализацией, подходящей для общего наблюдения за помещением или прилегающей зоной. Объектив с фокусным расстоянием 2,8 мм имеет фиксированное поле зрения: изменить его оптическим зумом нельзя. Точный угол обзора "
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI214W",
+     "text": "IP-камера HiWatch DS-I214W(С) 2.8mm (DS-I214W(С) (2.8 MM)). HiWatch DS-I214W(C) 2.8 мм - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп. Широкоугольный объектив помогает контролировать комнату, офис или торговое помещение, а встроенные микрофон и динамик позволяют использовать двустороннюю аудиосвязь.Изображение и обзорКамера формирует изображение с разрешением 1920 x 1080 пикселей. Объектив с фокусным расстоянием 2,8 мм обеспечивает горизонтальный угол обзора 113,4° - такой формат подходит для наблюдения за широкой зоной с одной точки. Функции BLC и 3D DNR помогают корректировать изо"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI453L",
+     "text": "IP-камера HiWatch DS-I453L(D) 4mm (DS-I453L(D)(4mm)). УЛИЧНАЯ 4МП - С LED-ПОДСВЕТКОЙ ДО 30М И ТЕХНОЛОГИЕЙ COLORVU"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer",
+     "text": "IP-камера Dahua DH-IPC-T1E20P-A-0280B 2.8mm. Dahua DH-IPC-T1E20P-A-0280B - уличная 2-мегапиксельная IP-камера в турельном корпусе с фиксированным объективом 2,8 мм. Она предназначена для видеонаблюдения за входами, проходами и другими зонами, где важен широкий обзор. Встроенный микрофон позволяет передавать звуковую информацию вместе с видео при поддержке используемой системы записи.Изображение и объективКамера формирует изображение с разрешением 1920 x 1080 пикселей. Объектив 2,8 мм обеспечивает горизонтальный угол обзора 99°, что удобно для контроля широкого участка пространства. Функции DWD"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI256Z",
+     "text": "IP-камера HiWatch DS-I256Z(B) 2.8-12mm (DS-I256Z (2.8-12 MM) (B))."
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI214",
+     "text": "IP-камера HiWatch DS-I214(B) (2.8 mm). HiWatch DS-I214(B) с объективом 2,8 мм - внутренняя IP-камера видеонаблюдения с разрешением 2 Мп, встроенными микрофоном и динамиком. Она подходит для наблюдения за помещениями, где важны широкий обзор, ночная съёмка и возможность передавать звук в обе стороны.Изображение и обзорКамера формирует изображение с разрешением до 1920 x 1080. Фиксированный объектив 2,8 мм обеспечивает горизонтальный угол обзора 107°, что удобно для контроля комнаты, приёмной или небольшого офиса. Технологии DWDR, BLC и HLC помогают скорректировать изображение при сложном освеще"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer",
+     "text": "IP-камера TP-LINK Tapo C110. IP-камера TP-LINK Tapo C110TP-LINK Tapo C110 - внутренняя IP-камера для наблюдения за комнатой, домашними животными и происходящим в доме. Она снимает с разрешением 3 Мп, подключается к сети Wi-Fi 2,4 ГГц и оснащена микрофоном и динамиком для двусторонней аудиосвязи.Изображение и ночная съёмкаРазрешение 2304 x 1296 пикселей помогает различать больше деталей, чем при съёмке в Full HD. Для наблюдения при недостаточном освещении предусмотрена инфракрасная подсветка. Камера предназначена для установки внутри помещения.Подключение и функцииКамера подключается по Wi-Fi 2"
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||mpn:hikvision:DS2CD2047G2LU",
+     "text": "IP-камера Hikvision DS-2CD2047G2-LU(C) 4mm (DS-2CD2047G2-LU(C)(4MM))."
+    },
+    {
+     "pair": "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer",
+     "text": "IP-камера TP-LINK Tapo C210. TP-LINK Tapo C210 - внутренняя поворотно-наклонная IP-камера видеонаблюдения с разрешением 3 Мп. Она подключается к сети Wi-Fi 2,4 ГГц и позволяет наблюдать за помещением, менять направление съёмки и общаться через встроенные микрофон и динамик.Изображение и обзорКамера передаёт видео с разрешением 2304 x 1296 пикселей при 15 кадрах в секунду. Фиксированный объектив 3,83 мм формирует изображение, а поворотный механизм расширяет контролируемую зону: камера поворачивается на 360° по горизонтали и наклоняется на 114° по вертикали. Эти значения описывают диапазон движе"
+    }
+   ]
+  },
+  {
+   "original_id": "mpn:tp-link:TLSF1008LP",
+   "category": "net.switch",
+   "original_text": "Коммутатор TP-Link TL-SF1008LP. Количество портов (общее): 8/Порты: Fast Ethernet (10/100 Мбит/с)/Настольный/Неуправляемый/Поддержка PoE: Есть/4 порта PoE",
+   "candidates": [
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer",
+     "text": "Коммутатор Reyee 8-Port Gigabit L2 Managed PoE Switch, 8 Gigabit RJ45 PoE/PoE+ Ports,2 SFP Slots,125W PoE Power budget, Desktop Steel Case. power_w: 125.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:mikrotik:CRS32624S",
+     "text": "Коммутатор в стойку MikroTik CRS326-24S+2Q+RM , 24х SFP+, 2x QSFP+."
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:osnovo:SW8050D",
+     "text": "Коммутатор Osnovo SW-8050/D 5G 4PoE+ 90W неуправляемый. power_w: 90.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:optimus:UM1E98P",
+     "text": "Коммутатор Optimus UM1-E9/8P mini. Количество портов (общее): 8/Порты: Fast Ethernet (10/100 Мбит/с)/Стоечный/Неуправляемый/Поддержка PoE: Есть/Устройство поддерживает PoE Стандарты IEEE 802.3af Power over Ethernet. Позволяет использовать до 8 портов PoE 10/100Мбит/с, коммутационная способность которых составляет 1,8 Гбит/с. Скорость фильтрации/передачи пакетов Ethernet: 14880 пакетов в сек. на порт, Fast Ethernet: 148800 пакетов в сек. на порт. PoE бюджет коммутатора составляет 90 Вт. Это позволит обеспечить стабильную работу всех подключенных IP-камер даже при повышенной потребляемой мощност"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer",
+     "text": "Сетевой коммутатор JetStream 24-port 10/100Mbps + 4-port Gigabit L2 Smart Switch with 24-port PoE+, PoE budget up to 250W, support PoE power management, with abundant L2 features,1U rack mountable, full managed via web UI/CLI/SSH/Telnet/SNMP. speed_mbps: 100.0; power_w: 250.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer",
+     "text": "Коммутатор TP-Link 16-port 10/100Mbps + 2-port Gigabit unmanaged switch with 16 PoE+ ports, compliant with 802.3af/at PoE, 150W PoE budget, support 250m Extend Mode, priority mode and Isolation mode, rackmount, plug and play.. speed_mbps: 100.0; power_w: 150.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:mercusys:MS110P",
+     "text": "Настольный коммутатор Mercusys MS110P с 10 портами 10/100 Мбит/с (8 портов PoE+). ports: 10.0; speed_mbps: 100.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:snr:SNRS2982G24TPOE",
+     "text": "Управляемый PoE коммутатор SNR уровня 2 SNR-S2982G-24T-PoE."
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:d-link:DGS110010MEA1AA2A",
+     "text": "Коммутатор настраиваемый D-Link DGS-1100-10/ME/A1A/A2A 2 уровня с 8 портами 10/100/1000Base-T и 2 комбо-портами 100/1000Base-T/SFP. ports: 8.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSF1016",
+     "text": "Коммутатор TP-Link TL-SF1016 16port 10/100. Количество портов (общее): 16/Порты: Fast Ethernet (10/100 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:snr:SNRS2989G24TX",
+     "text": "Управляемый коммутатор SNR уровня 2 SNR-S2989G-24TX."
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1008MP",
+     "text": "Коммутатор TP-LINK TL-SG1008MP 8-портовый настольный/монтируемый в стойку гигабитный коммутатор с 8 портами PoE+. ports: 8.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSL1218MP",
+     "text": "Коммутатор TP-LINK TL-SL1218MP Неуправляемый коммутатор PoE на 16 портов 10/100 Мбит/с и 2 гигабитных порта. ports: 16.0; speed_mbps: 100.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:origo:OS1105A1A",
+     "text": "Неуправляемый коммутатор 5-портовый 10/100 Мбит/с ORIGO OS1105/A1A. speed_mbps: 100.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1016PE",
+     "text": "Коммутатор TP-LINK SMB TL-SG1016PE Easy Smart гигабитный 16-портовый коммутатор с 8 портами PoE+. ports: 8.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1016DE",
+     "text": "Коммутатор TP-Link TL-SG1016DE. Количество портов (общее): 16/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tenda:TEF1126P24250W",
+     "text": "Коммутатор Tenda TEF1126P-24-250W 26-Портовый без управления FE c 24 портами PoE. ports: 24.0; power_w: 250.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1008P",
+     "text": "Коммутатор TP-Link SMB TL-SG1008P Коммутатор 8-port Gigabit Switch с 4 портами PoE. ports: 4.0"
+    },
+    {
+     "pair": "mpn:tp-link:TLSF1008LP||mpn:mercusys:MS108GP",
+     "text": "Настольный коммутатор Mercusys MS108GP с 8 гигабитными портами (7 портов PoE+). ports: 7.0"
+    }
+   ]
+  },
+  {
+   "original_id": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer",
+   "category": "net.sfp",
+   "original_text": "Модуль SFP WDM, дальность до 3км (6dB), 1550нм (SNR) (560/13).",
+   "candidates": [
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer",
+     "text": "Трансивер MikroTik S+RJ10."
+    },
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:osnovo:SFPS1LC13G13101550",
+     "text": "Модуль SFP OSNOVO SFP-S1LC13-G-1310-1550."
+    },
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:tp-link:TLSM331T",
+     "text": "Модуль SFP TP-Link TL-SM331T."
+    },
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:snr:SNRSFPW5320",
+     "text": "Модуль SFP SNR WDM (SNR-SFP-W53-20)."
+    },
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:47e9e34a298803553242:offer",
+     "text": "Модуль SFP WDM, дальность до 3км (6dB), 1310нм (SNR) (560/18)."
+    },
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer",
+     "text": "Модуль SFP MikroTik S-RJ01."
+    },
+    {
+     "pair": "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:tp-link:TLSM5310T",
+     "text": "Модуль SFP TP-Link TL-SM5310-T."
+    }
+   ]
+  },
+  {
+   "original_id": "mpn:dahua:DHINVR21084KS3",
+   "category": "cctv.nvr",
+   "original_text": "Видеорегистратор Dahua DHI-NVR2108-4KS3. Dahua DHI-NVR2108-4KS3 - сетевой видеорегистратор NVR на 8 IP-каналов для записи и управления системой видеонаблюдения. Он поддерживает камеры с разрешением до 12 Мп, оснащён интеллектуальной функцией SMD Plus и видеовыходом HDMI с разрешением до 3840 x 2160. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. Регистратор поддерживает кодеки Smart H.265+, H.265, Smart H.264+, H.264 и MJPEG. Более эффективное сжатие помогает экономнее использовать место на диске, однако фактический",
+   "candidates": [
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH216UAF",
+     "text": "Видеорегистратор HiWatch DS-H216UAF. HiWatch DS-H216UAF - гибридный видеорегистратор для построения и модернизации систем видеонаблюдения на базе аналоговых и IP-камер. Модель оснащена 16 BNC-входами и поддерживает форматы HDTVI, AHD, HDCVI и CVBS.Запись и обработка видеоРегистратор поддерживает кодеки H.265 Pro+, H.265 Pro, H.265, H.264+ и H.264. Для IP-камер заявлена поддержка H.265+. Выбор кодека помогает подобрать режим записи с учётом качества изображения и объёма видеоданных.Выход HDMI поддерживает разрешение до 4K, VGA - до 1080p. Разрешение HDMI относится к выводу изображения на монито"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH208QA",
+     "text": "Видеорегистратор HiWatch DS-H208QA(D)."
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR1108HSS3H",
+     "text": "Видеорегистратор Dahua DHI-NVR1108HS-S3/H. Dahua DHI-NVR1108HS-S3/H - сетевой видеорегистратор NVR для построения системы видеонаблюдения на базе до 8 IP-камер. Он поддерживает видеопотоки с разрешением до 8 Мп, запись с кодеками H.265+/H.265 и подключение накопителя для хранения архива. Встроенных PoE-портов у модели нет, поэтому камеры нужно подключать к сети и обеспечивать им питание отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящий поток - до 60 Мбит/с. Эти значения следует учитывать при выборе камер и настройке их поток"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH216QA",
+     "text": "Видеорегистратор HiWatch DS-H216QA(D). HiWatch DS-H216QA(D) - гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-камерами. Устройство оснащено 16 BNC-входами и поддерживает подключение IP-камер: стандартно доступны 2 IP-канала, а в режимах замещения аналоговых каналов их количество может увеличиваться до 18 или до 24 при использовании Enhanced IP. Запись и обработка видео Регистратор поддерживает форматы HDTVI, AHD, CVI, CVBS и IP. Для IP-камер предусмотрено разрешение до 6 Мп, а в режиме Enhanced IP - до 8 IP-каналов с потоком до 4 Мбит/с на канал. Входящая проп"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN3082",
+     "text": "Видеорегистратор HiWatch DS-N308/2(D). HiWatch DS-N308/2(D) - сетевой видеорегистратор NVR на 8 IP-каналов для записи и просмотра видео с совместимых сетевых камер. Он поддерживает камеры с разрешением до 8 Мп, два накопителя SATA и современные форматы сжатия. Встроенных PoE-портов у модели нет, поэтому питание камер организуется отдельно.Запись и обработка видеоМаксимальное разрешение подключаемых камер - 8 Мп при ширине изображения не более 4096 пикселей. Входящая и исходящая пропускная способность составляют по 80 Мбит/с. При выборе камер и настроек потока важно учитывать эти ограничения: в"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN3324",
+     "text": "Видеорегистратор HiWatch DS-N332/4."
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR41164KS3",
+     "text": "Видеорегистратор Dahua DHI-NVR4116-4KS3."
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7716NXIK416P",
+     "text": "Видеорегистратор Hikvision DS-7716NXI-K4/16P(D). Hikvision DS-7716NXI-K4/16P(D) - 16-канальный сетевой видеорегистратор NVR для IP-камер. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а функции AcuSense помогают анализировать события видеонаблюдения. Запись и обработка видео Регистратор поддерживает запись с IP-камер с разрешением до 12 Мп. Входящая и исходящая пропускная способность составляют до 160 Мбит/с каждая. При подборе камер и настроек потока важно учитывать суммарный битрейт: число каналов само по себе не означает, что все камеры можно одновременно записывать в мак"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH208UAF",
+     "text": "Видеорегистратор HiWatch DS-H208UAF. HiWatch DS-H208UAF - 8-канальный гибридный видеорегистратор для систем видеонаблюдения с аналоговыми камерами и IP-устройствами. Поддержка нескольких форматов помогает использовать его при обновлении существующей коаксиальной системы или создании комбинированной конфигурации.Подключение камерРегистратор поддерживает форматы HD-TVI, AHD, HD-CVI и CVBS, а также подключение IP-камер. Это позволяет подбирать совместимые камеры с учётом используемой системы и постепенно менять оборудование. Возможности совместной работы аналоговых и IP-каналов зависят от конфигу"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR41084KS3",
+     "text": "Видеорегистратор Dahua DHI-NVR4108-4KS3. Dahua DHI-NVR4108-4KS3 - сетевой видеорегистратор на 8 IP-каналов для записи и управления системой видеонаблюдения. Модель поддерживает подключение камер с разрешением до 12 Мп, предлагает встроенную аналитику событий и вывод изображения на монитор через HDMI или VGA. Встроенных PoE-портов нет, поэтому питание камер организуется отдельно. Запись и обработка видео Входящая пропускная способность и скорость записи составляют до 80 Мбит/с, исходящая - до 60 Мбит/с. При выборе камер важно учитывать суммарный битрейт всех потоков: поддержка разрешения до 12 "
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7732NXIK416P",
+     "text": "Видеорегистратор Hikvision DS-7732NXI-K4/16P(D). Hikvision DS-7732NXI-K4/16P(D) - 32-канальный сетевой видеорегистратор серии AcuSense для записи и управления системой IP-видеонаблюдения. Встроенные 16 PoE-портов упрощают подключение совместимых камер, а поддержка четырёх HDD позволяет организовать локальное хранение видеоархива. Запись и обработка видео Регистратор поддерживает IP-камеры с разрешением до 12 Мп и входящий видеопоток до 256 Мбит/с. Кодеки H.265+, H.265, H.264+ и H.264 помогают подобрать режим сжатия видеозаписей с учётом требований к качеству и объёму архива. Количество каналов"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN204",
+     "text": "Видеорегистратор HiWatch DS-N204(D). HiWatch DS-N204(D) - сетевой видеорегистратор NVR для записи видео с четырёх IP-камер. Модель поддерживает камеры с разрешением до 4 Мп и подойдёт для небольшой системы видеонаблюдения в доме, офисе или торговом помещении.Запись и подключение камерВходящая пропускная способность составляет до 40 Мбит/с. При выборе камер учитывайте их суммарный битрейт: он должен укладываться в этот предел. Поддержка H.265, H.265+, H.264 и H.264+ позволяет использовать совместимые форматы сжатия видеопотока.Для локального просмотра предусмотрены выходы HDMI и VGA с разрешени"
+    },
+    {
+     "pair": "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7616NXIK2",
+     "text": "Видеорегистратор Hikvision DS-7616NXI-K2(D). Hikvision DS-7616NXI-K2(D) - 16-канальный сетевой видеорегистратор NVR с технологией AcuSense для записи и управления системой IP-видеонаблюдения. Модель поддерживает камеры с разрешением до 12 Мп, интеллектуальную обработку событий и подключение двух накопителей SATA.Запись и обработка видеоВходящая пропускная способность составляет 160 Мбит/с. При подборе камер и настроек записи важно учитывать общий битрейт потоков: максимальное разрешение камер не означает, что все 16 каналов можно одновременно записывать на предельных параметрах без ограничений"
+    }
+   ]
+  },
+  {
+   "original_id": "mpn:ip-com:G3310P8150W",
+   "category": "net.switch",
+   "original_text": "Коммутатор IP-COM G3310P-8-150W PoE с облачным управлением 8GE+2SFP. power_w: 150.0",
+   "candidates": [
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:tenda:TEF1109P8102W",
+     "text": "Коммутатор 9PORT 10/100M PoE TEF1109P-8-102W TENDA. power_w: 102.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:tp-link:TLSG3452XP",
+     "text": "Коммутатор TP-Link TL-SG3452XP 48G 4SFP+ 48PoE+ 500W управляемый. power_w: 500.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110010MPPV2A3A",
+     "text": "Коммутатор D-Link DGS-1100-10MPPV2/A3A, L2 Smart Switch with 8 10/100/1000Base-T ports and 2 1000Base-X SFP ports (6 PoE ports 802.3af/802.3at (30 W), 2 ports 802.3af/802.3at/802.3bt (90W), PoE Budget 242 W).8K. power_w: 30.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:dahua:DHSG1005LP",
+     "text": "Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP. Гигабитный 5-портовый неуправляемый коммутатор c PoE DAHUA DH-SG1005LP, 4xRJ45 1Gb PoE, 1xRJ45 1Gb uplink, суммарно 36Вт, коммутация 10 Гбит/с, MAC-таблица 2K, металл"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPMEB3A",
+     "text": "Управляемый коммутатор 2 уровня D-Link DGS-1210-52MPP/ME/B3A PROJ с 48 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (48 портов с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 740 Вт). ports: 48.0; power_w: 30.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer",
+     "text": "Сетевой коммутатор Smart L2 Surveillance Switch 8х1000Base-T PoE 802.3bt 90W, 2x1000Base-X SFP, PoE Budget 242W, Long-range PoE up to 250m. power_w: 90.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:netis:P116GH",
+     "text": "Коммутатор NETIS 16PORT 10/100M 16POE+2XGE+SFP P116GH."
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer",
+     "text": "Сетевой коммутатор JetStream 24-port 10/100Mbps + 4-port Gigabit L2 Smart Switch with 24-port PoE+, PoE budget up to 250W, support PoE power management, with abundant L2 features,1U rack mountable, full managed via web UI/CLI/SSH/Telnet/SNMP. speed_mbps: 100.0; power_w: 250.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:netis:P106C",
+     "text": "Коммутатор 6PORT NETIS P106C 10/100M 4POE."
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS1026MPA1A",
+     "text": "Сетевое оборудование D-Link DGS-1026MP/A1A Неуправляемый коммутатор с 24 портами 10/100/1000Base-T, 2 комбо-портами 100/1000Base-T/SFP и функцией энергосбережения (24 порта с поддержкой PoE 802.3af/at (30 Вт)). ports: 24.0; power_w: 30.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer",
+     "text": "Коммутатор Unmanaged Switch 16x1000Base-T PoE, 2x1000Base-X SFP, PoE Budget 200W, Long-range PoE up to 250m, 19\" w/brackets. power_w: 200.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110018PV2A",
+     "text": "Коммутатор D-Link DGS-1100-18PV2/A 16G 2SFP 130W настраиваемый. power_w: 130.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer",
+     "text": "Коммутатор TP-Link 5-Port Gigabit Easy Smart Switch with 4-Port PoE+, metal case, desktop mount, PoE budget 65W, support 802.1q VLAN, QoS, Port Isolation, Loop Prevention, IGMP, PoE Extend mode, easy management via Web UI and Easy Smart Utility.. power_w: 65.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:tp-link:RJ45SFP",
+     "text": "Коммутатор 24-port 10/100Mbps Unmanaged PoE+ Switch with 2 combo RJ-45/SFP uplink ports, metal case, rack mount, 24 802.3af/at compliant PoE+ ports, 2 gigabit combo RJ-45/SFP uplink ports, DIP switches for Extend mode, Isolation mode and Priority mode, up. speed_mbps: 100.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:netis:ST3116P",
+     "text": "Коммутатор Netis ST3116P неуправляемый настольный 16x10/100."
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:keenetic:KN4710",
+     "text": "Коммутатор Keenetic KN-4710. Количество портов (общее): 9/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Настольный/Неуправляемый/Поддержка PoE: Есть/PoE бюджет: 120 Вт"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPE2A",
+     "text": "Настраиваемый коммутатор D-Link DGS-1210-52MPP/E2A PROJ WebSmart с 48 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (порты 1-48 с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 740 Вт). ports: 48.0; power_w: 30.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PMEB2A",
+     "text": "Управляемый коммутатор D-Link DGS-1210-28P/ME/B2A 2 уровня с 24 портами 10/100/1000Base-T и 4 портами 1000Base-X SFP (24 порта с поддержкой PoE 802.3af/802.3at (30 Вт), PoE-бюджет 193 Вт). ports: 24.0; power_w: 30.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052PMEB1A",
+     "text": "Коммутатор D-Link DGS-1210-52P/ME/B1A, L2 Managed Switch with 48 10/100/1000Base-T ports and 4 1000Base-X SFP ports (8 PoE ports 802.3af/802.3at (30 W), 16 PoE ports 802.3af (15,4 W), PoE Budget 193 W). 16K Mac. power_w: 30.0"
+    },
+    {
+     "pair": "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PF5A",
+     "text": "Коммутатор DGS-1210-28P/F5A Настраиваемый L2 PoE-коммутатор, 24x1000Base-T, 4хCombo 1000Base-T/SFP."
+    }
+   ]
+  },
+  {
+   "original_id": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer",
+   "category": "net.switch",
+   "original_text": "Коммутатор TP-Link 5-Port Gigabit Easy Smart Switch with 4-Port PoE+, metal case, desktop mount, PoE budget 65W, support 802.1q VLAN, QoS, Port Isolation, Loop Prevention, IGMP, PoE Extend mode, easy management via Web UI and Easy Smart Utility.. power_w: 65.0",
+   "candidates": [
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:TLSF1024M",
+     "text": "Коммутатор TP-Link TL-SF1024M. Количество портов (общее): 24/Порты: Fast Ethernet (10/100 Мбит/с)/Настольный/Неуправляемый/"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer",
+     "text": "Коммутатор Trassir TR-NS13111S-120-8PoE."
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS110018PV2A",
+     "text": "Коммутатор D-Link DGS-1100-18PV2/A 16G 2SFP 130W настраиваемый. power_w: 130.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tenda:TEF1109P8102W",
+     "text": "Коммутатор 9PORT 10/100M PoE TEF1109P-8-102W TENDA. power_w: 102.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DIS100E8WA1A",
+     "text": "Коммутатор D-Link DIS-100E-8W/A1A, L2 Unmanaged Industrial Switch with 8 10/100Base-TX ports.1K Mac address, 802.3x Flow Control, Stand-alone, Auto MDI/MDI-X for each port, D-link Green technology, Metal case,. power_w: 8.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DES1005CB1A",
+     "text": "Коммутатор D-Link DES-1005C/B1A, 5x100Mbps. Коммутатор D-Link DES-1005C/B1A, 5-port UTP 10/100Mbps Auto-sensing, Stand-alone, Unmanaged Palm-top Fast Ethernet Switch. speed_mbps: 100.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS110010MPPV2A3A",
+     "text": "Коммутатор D-Link DGS-1100-10MPPV2/A3A, L2 Smart Switch with 8 10/100/1000Base-T ports and 2 1000Base-X SFP ports (6 PoE ports 802.3af/802.3at (30 W), 2 ports 802.3af/802.3at/802.3bt (90W), PoE Budget 242 W).8K. power_w: 30.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:osnovo:SW80804ILS",
+     "text": "Коммутатор Osnovo SW-80804/ILS SW-80804/ILS(PORT 90W,300W) управляемый. power_w: 90.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:ee8d9e8fb43da8fc01fa:offer",
+     "text": "Коммутатор JetStream 28-port Gigabit L2+ Managed Switch with 24-port PoE+, PoE budget up to 384W, support SDN. power_w: 384.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS125052XMPA1A",
+     "text": "Коммутатор D-Link DGS-1250-52XMP/A1A, L2 Smart Switch with 48 10/100/1000Base-T ports and 4 10GBase-X SFP+ ports (48 PoE ports 802.3af/802.3at (30 W), PoE Budget 370W).16K Mac address, 802.3x Flow Control, 4K. power_w: 30.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer",
+     "text": "Сетевой коммутатор Smart L2 Surveillance Switch 8х1000Base-T PoE 802.3bt 90W, 2x1000Base-X SFP, PoE Budget 242W, Long-range PoE up to 250m. power_w: 90.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:TLSG116",
+     "text": "Коммутатор TP-Link TL-SG116. Количество портов (общее): 16/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Стоечный/Неуправляемый/"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:LS105G",
+     "text": "Коммутатор TP-Link LS105G. Количество портов (общее): 5/Порты: Gigabit Ethernet (10/100/1000 Мбит/с)/Настольный/Неуправляемый/"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:e8c5708653e3e91b759b:offer",
+     "text": "Коммутатор 48-port Gigabit PoE+ L2+ switch, 48 802.3af/at PoE+ ports, 4 Gb SFP slots, 1 RJ-45 + 1Micro-USB console ports, 348W PoE budget. power_w: 348.0"
+    },
+    {
+     "pair": "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer",
+     "text": "Коммутатор Reyee 8-Port Gigabit L2 Managed PoE Switch, 8 Gigabit RJ45 PoE/PoE+ Ports,2 SFP Slots,125W PoE Power budget, Desktop Steel Case. power_w: 125.0"
+    }
+   ]
+  },
+  {
+   "original_id": "mpn:western digital:WD240PURP",
+   "category": "storage.hdd",
+   "original_text": "Жесткий диск WD Surveillance Purple Pro [WD240PURP] 24TB. Жесткий диск WD Surveillance Purple Pro [WD240PURP] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - систем видеонаблюдения: диск рассчитан на круглосуточную запись нескольких видеопотоков.",
+   "candidates": [
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:western digital:WD8005FFBX",
+     "text": "Жесткий диск WD Red Pro [WD8005FFBX] 8TB. Жесткий диск WD Red Pro [WD8005FFBX] 8TB - жёсткий диск объёмом 8 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 256 МБ. Назначение - сетевых хранилищ (NAS): диск рассчитан на работу 24/7 в многодисковых массивах."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:seagate:ST32000VE000",
+     "text": "Жесткий диск Seagate Surveillance SkyHawkAI [ST32000VE000] 32TB. Жесткий диск Seagate Surveillance SkyHawkAI [ST32000VE000] 32TB - жёсткий диск объёмом 32 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - систем видеонаблюдения: диск рассчитан на круглосуточную запись нескольких видеопотоков."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:seagate:ST20000VE002",
+     "text": "Жесткий диск Seagate SkyHawk AI систем видеонаблюдения [ST20000VE002] 20TB. Жесткий диск Seagate SkyHawk AI систем видеонаблюдения [ST20000VE002] 20TB - жёсткий диск объёмом 20 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 256 МБ. Назначение - систем видеонаблюдения: диск рассчитан на круглосуточную запись нескольких видеопотоков."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:western digital:WUH722422ALE6L4",
+     "text": "Жесткий диск WD Ultrastar DC HC580 512e/4Kn [WUH722422ALE6L4] 24TB. Жесткий диск WD Ultrastar DC HC580 512e/4Kn [WUH722422ALE6L4] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:seagate:ST16000NM000J",
+     "text": "Жесткий диск Seagate [ST16000NM000J] 16TB. Жесткий диск Seagate [ST16000NM000J] 16TB - жёсткий диск объёмом 16 ТБ с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 256 МБ. Назначение - настольного компьютера: хранение системы, программ, фото, видео и игр."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer",
+     "text": "Жесткий диск WD Red Plus 4TB. Жесткий диск WD Red Plus 4TB - жёсткий диск объёмом 4 ТБ с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 5400 об/мин: низкие шум и энергопотребление; объём кэш-памяти 128 МБ. Назначение - сетевых хранилищ (NAS): диск рассчитан на работу 24/7 в многодисковых массивах."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:western digital:WD241PURP",
+     "text": "Жесткий диск WD Purple Pro [WD241PURP] 24TB. Жесткий диск WD Purple Pro [WD241PURP] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - систем видеонаблюдения: диск рассчитан на круглосуточную запись нескольких видеопотоков."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:seagate:ST24000NM001K",
+     "text": "Жесткий диск Seagate Exos X24 [ST24000NM001K] 24TB. Жесткий диск Seagate Exos X24 [ST24000NM001K] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:western digital:WUH722424ALE604",
+     "text": "Жесткий диск WD Ultrastar DC HC580 [WUH722424ALE604] 24TB. Жесткий диск WD Ultrastar DC HC580 [WUH722424ALE604] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:western digital:WUS721212BLE6L4",
+     "text": "Жесткий диск WD Ultrastar DC HA340 [WUS721212BLE6L4] 12TB. Жесткий диск WD Ultrastar DC HA340 [WUS721212BLE6L4] 12TB - жёсткий диск объёмом 12 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||sku:КСК / KSKSHOP:store:ksk-network:69c13a3d03a69d98e88a:offer",
+     "text": "Жесткий диск WD Ultrastar 7K8 0B36400 8TB. Жесткий диск WD Ultrastar 7K8 0B36400 8TB - жёсткий диск объёмом 8 ТБ форм-фактора 3.5\" с интерфейсом SAS. Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 256 МБ. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:seagate:ST24000VE002",
+     "text": "Жесткий диск Seagate SkyHawkAI [ST24000VE002] 24TB. Жесткий диск Seagate SkyHawkAI [ST24000VE002] 24TB - жёсткий диск объёмом 24 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным; объём кэш-памяти 512 МБ. Назначение - систем видеонаблюдения: диск рассчитан на круглосуточную запись нескольких видеопотоков."
+    },
+    {
+     "pair": "mpn:western digital:WD240PURP||mpn:seagate:512E4KN",
+     "text": "Жесткий диск Seagate Exos X20 [512E/4KN] 20TB. Жесткий диск Seagate Exos X20 [512E/4KN] 20TB - жёсткий диск объёмом 20 ТБ форм-фактора 3.5\" с интерфейсом SATA III (6 Гбит/с). Скорость вращения шпинделя - 7200 об/мин: высокая скорость доступа к данным. Назначение - серверов и систем хранения данных с круглосуточной нагрузкой."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2392 @@
+{
+ "verdicts": {
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSL1218MP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1008MP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1016PE": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:optimus:UM1E98P": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1008P": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:mercusys:MS110P": {
+   "status": "needs_check",
+   "problems": [
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tenda:TEF1126P24250W": {
+   "status": "needs_check",
+   "problems": [
+    "Макс. скорость порта: у аналога не указано (нужно 100 Мбит/с) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:osnovo:SW8050D": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:mercusys:MS108GP": {
+   "status": "needs_check",
+   "problems": [
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:snr:SNRS2982G24TPOE": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 100 Мбит/с) — уточнить у поставщика",
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:origo:OS1105A1A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 5 — хуже оригинала (8)",
+    "Порты с PoE: 0 — хуже оригинала (4)"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:d-link:DGS110010MEA1AA2A": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: у аналога не указано (нужно 100 Мбит/с) — уточнить у поставщика",
+    "Порты с PoE: 0 — хуже оригинала (4)",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1016DE": {
+   "status": "incompatible",
+   "problems": [
+    "Порты с PoE: 0 — хуже оригинала (4)"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:mikrotik:CRS32624S": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 100 Мбит/с) — уточнить у поставщика",
+    "Порты с PoE: 0 — хуже оригинала (4)",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSF1016": {
+   "status": "incompatible",
+   "problems": [
+    "Порты с PoE: 0 — хуже оригинала (4)"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:snr:SNRS2989G24TX": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 100 Мбит/с) — уточнить у поставщика",
+    "Порты с PoE: 0 — хуже оригинала (4)"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPMEB3A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPE2A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110010MPPV2A3A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tp-link:TLSG3452XP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052PMEB1A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PMEB2A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tp-link:RJ45SFP": {
+   "status": "needs_check",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 150 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110018PV2A": {
+   "status": "needs_check",
+   "problems": [
+    "Бюджет PoE: у аналога не указано (нужно 150 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:P106C": {
+   "status": "needs_check",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 150 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PF5A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 150 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:ST3116P": {
+   "status": "needs_check",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 150 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tenda:TEF1109P8102W": {
+   "status": "incompatible",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: 102 Вт — хуже оригинала (150 Вт)"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:P116GH": {
+   "status": "incompatible",
+   "problems": [
+    "Порты SFP/SFP+: 1 — хуже оригинала (2)",
+    "Бюджет PoE: у аналога не указано (нужно 150 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS1026MPA1A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: 30 Вт — хуже оригинала (150 Вт)"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:dahua:DHSG1005LP": {
+   "status": "incompatible",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: 36 Вт — хуже оригинала (150 Вт)"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: 65 Вт — хуже оригинала (150 Вт)"
+   ],
+   "warnings": []
+  },
+  "mpn:ip-com:G3310P8150W||mpn:keenetic:KN4710": {
+   "status": "incompatible",
+   "problems": [
+    "Порты SFP/SFP+: у аналога не указано (нужно 2) — уточнить у поставщика",
+    "Бюджет PoE: 120 Вт — хуже оригинала (150 Вт)"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:tenda:TEG1016M": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG3452X": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:mercusys:MS108": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||sku:КомТек:store:komtek-network:3b1d9f6a165ec64564d1:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG1016": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:cudy:GS1024": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:cudy:GS108D": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS313030TSA1A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:cudy:FS1010PG": {
+   "status": "needs_check",
+   "problems": [
+    "Порты с PoE: у аналога не указано (нужно 0) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:osnovo:SW8050D": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS121052MPMEB2A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Порты с PoE: у аналога не указано (нужно 0) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:ip-com:G1124P24250W": {
+   "status": "needs_check",
+   "problems": [
+    "Порты с PoE: у аналога не указано (нужно 0) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG2210P": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS110010MPPV2A3A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 2 — хуже оригинала (8)"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 5 — хуже оригинала (8)",
+    "Порты с PoE: у аналога не указано (нужно 0) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:mercusys:MS106LP": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 6 — хуже оригинала (8)",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS110018PV2A3A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 2 — хуже оригинала (8)",
+    "Порты с PoE: у аналога не указано (нужно 0) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:mercusys:MS105GP": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 5 — хуже оригинала (8)",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG1218MPE": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 2 — хуже оригинала (8)",
+    "Порты с PoE: у аналога не указано (нужно 0) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSG1016PE": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS121028MPF3A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS110026MPV2A3A": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSL1218MP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:netis:P110GH||sku:КСК / KSKSHOP:store:ksk-network:ee8d9e8fb43da8fc01fa:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты с PoE: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:tp-link:RJ45SFP": {
+   "status": "needs_check",
+   "problems": [
+    "Порты с PoE: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:netis:P110GH||sku:КСК / KSKSHOP:store:ksk-network:7a61e8cbbd2698dad707:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 10) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSG3452XP": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 10) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:netis:P110GH||mpn:tenda:TEF1126P24250W": {
+   "status": "needs_check",
+   "problems": [
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:netis:P110GC": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 10) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:tenda:TEG1016M": {
+   "status": "incompatible",
+   "problems": [
+    "Порты с PoE: 0 — хуже оригинала (8)"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS110005PDV2": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 10) — уточнить у поставщика",
+    "Порты с PoE: 2 — хуже оригинала (8)",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:osnovo:SW72402L2": {
+   "status": "incompatible",
+   "problems": [
+    "Порты с PoE: 0 — хуже оригинала (8)"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSG1048": {
+   "status": "incompatible",
+   "problems": [
+    "Порты с PoE: 0 — хуже оригинала (8)"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:netis:P110GH||mpn:cudy:GS105P": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 5 — хуже оригинала (10)",
+    "Порты с PoE: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS313030TSA1A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 10) — уточнить у поставщика",
+    "Порты с PoE: 0 — хуже оригинала (8)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:ee8d9e8fb43da8fc01fa:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:e8c5708653e3e91b759b:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DIS100E8WA1A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 5) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS110018PV2A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 5) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Smart / Web-управляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS125052XMPA1A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 5) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:osnovo:SW80804ILS": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 5) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 5) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Smart / Web-управляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DES1005CB1A": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: 100 Мбит/с — хуже оригинала (1000 Мбит/с)",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика",
+    "Управление: Неуправляемый — хуже оригинала (Smart / Web-управляемый)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS110010MPPV2A3A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 2 — хуже оригинала (5)",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:TLSG116": {
+   "status": "incompatible",
+   "problems": [
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика",
+    "Управление: Неуправляемый — хуже оригинала (Smart / Web-управляемый)"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:LS105G": {
+   "status": "incompatible",
+   "problems": [
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика",
+    "Управление: Неуправляемый — хуже оригинала (Smart / Web-управляемый)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tenda:TEF1109P8102W": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: 100 Мбит/с — хуже оригинала (1000 Мбит/с)",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Smart / Web-управляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:TLSF1024M": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: 100 Мбит/с — хуже оригинала (1000 Мбит/с)",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3at (PoE+)) — уточнить у поставщика",
+    "Бюджет PoE: у аналога не указано (нужно 65 Вт) — уточнить у поставщика",
+    "Управление: Неуправляемый — хуже оригинала (Smart / Web-управляемый)"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tp-link:TLSG1008MP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tp-link:TLSG1016PE": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DGS110010MPPV2A": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||sku:КСК / KSKSHOP:store:ksk-network:2bf9467e67a24fd56871:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSG1008P||mpn:netis:P110GC": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DGS110026MPV2A3A": {
+   "status": "needs_check",
+   "problems": [
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:snr:SNRS2985G8TPOE": {
+   "status": "needs_check",
+   "problems": [
+    "Порты RJ-45: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика",
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DXS121012SCB1A": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика",
+    "Порты с PoE: 0 — хуже оригинала (4)"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tp-link:TLSG1218MPE": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 2 — хуже оригинала (8)",
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Исполнение: Для стойки 19\" ≠ Настольный у оригинала"
+   ]
+  },
+  "mpn:tp-link:TLSG1008P||mpn:cudy:FS1010PG": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: 100 Мбит/с — хуже оригинала (1000 Мбит/с)",
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:cudy:GS108U": {
+   "status": "incompatible",
+   "problems": [
+    "Порты с PoE: 0 — хуже оригинала (4)"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:tenda:TEF1109P8102W": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. скорость порта: 100 Мбит/с — хуже оригинала (1000 Мбит/с)",
+    "Порты с PoE: у аналога не указано (нужно 4) — уточнить у поставщика",
+    "Управление: у аналога не указано (нужно Неуправляемый) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:tp-link:TLSG1008P||mpn:d-link:DGS110010MPPV2A3A": {
+   "status": "incompatible",
+   "problems": [
+    "Порты RJ-45: 2 — хуже оригинала (8)",
+    "Макс. скорость порта: у аналога не указано (нужно 1000 Мбит/с) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST24000VE002": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST32000VE000": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WD241PURP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:512E4KN": {
+   "status": "needs_check",
+   "problems": [
+    "Ёмкость: у аналога не указано (нужно 24 ТБ) — уточнить у поставщика",
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WUH722422ALE6L4": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST24000NM001K": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WUH722424ALE604": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WD8005FFBX": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 8 ТБ — хуже оригинала (24 ТБ)",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST16000NM000J": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 16 ТБ — хуже оригинала (24 ТБ)",
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST20000VE002": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 20 ТБ — хуже оригинала (24 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||sku:КСК / KSKSHOP:store:ksk-network:69c13a3d03a69d98e88a:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 8 ТБ — хуже оригинала (24 ТБ)",
+    "Интерфейс: SAS ≠ SATA III (6 Гбит/с) у оригинала",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD240PURP||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 4 ТБ — хуже оригинала (24 ТБ)",
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Скорость вращения: 5400 об/мин — хуже оригинала (7200 об/мин)"
+   ]
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WUS721212BLE6L4": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 12 ТБ — хуже оригинала (24 ТБ)",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST24000VE002": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WD240PURP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST32000VE000": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WUH722422ALE6L4": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST24000NM001K": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WUH722424ALE604": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:512E4KN": {
+   "status": "needs_check",
+   "problems": [
+    "Ёмкость: у аналога не указано (нужно 24 ТБ) — уточнить у поставщика",
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WD43PURZ": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 4 ТБ — хуже оригинала (24 ТБ)"
+   ],
+   "warnings": [
+    "Скорость вращения: 5400 об/мин — хуже оригинала (7200 об/мин)"
+   ]
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST20000VE003": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 20 ТБ — хуже оригинала (24 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:toshiba:DT02ABA200V": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (24 ТБ)"
+   ],
+   "warnings": [
+    "Скорость вращения: 5400 об/мин — хуже оригинала (7200 об/мин)"
+   ]
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST2000DM008": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (24 ТБ)",
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика",
+    "Для видеонаблюдения: нет — хуже оригинала (да)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD241PURP||mpn:western digital:WD64PURZ": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 6 ТБ — хуже оригинала (24 ТБ)"
+   ],
+   "warnings": [
+    "Скорость вращения: 5400 об/мин — хуже оригинала (7200 об/мин)"
+   ]
+  },
+  "mpn:western digital:WD241PURP||mpn:seagate:ST14000NM001G": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 14 ТБ — хуже оригинала (24 ТБ)",
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||sku:КСК / KSKSHOP:store:ksk-network:7e0306b9837e5c4b4369:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:western digital:WD20EZBX": {
+   "status": "needs_check",
+   "problems": [
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика",
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:toshiba:MG11ACA16TE": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:toshiba:HDWT840UZSVA": {
+   "status": "needs_check",
+   "problems": [
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика",
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:western digital:HC555": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:seagate:ST2000VX008": {
+   "status": "incompatible",
+   "problems": [
+    "Форм-фактор диска: 3.5\" ≠ 2.5\" у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:seagate:ST4000NM000A": {
+   "status": "incompatible",
+   "problems": [
+    "Форм-фактор диска: 3.5\" ≠ 2.5\" у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||sku:КСК / KSKSHOP:store:ksk-network:26977b72622532c5dcac:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (2 ТБ)",
+    "Форм-фактор диска: 3.5\" ≠ 2.5\" у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:seagate:ST22000NM001E": {
+   "status": "incompatible",
+   "problems": [
+    "Интерфейс: SAS ≠ SATA III (6 Гбит/с) у оригинала",
+    "Форм-фактор диска: у аналога не указано (нужно 2.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:western digital:WUH722422ALE6L4": {
+   "status": "incompatible",
+   "problems": [
+    "Форм-фактор диска: 3.5\" ≠ 2.5\" у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T||mpn:toshiba:DT02ABA200V": {
+   "status": "incompatible",
+   "problems": [
+    "Форм-фактор диска: 3.5\" ≠ 2.5\" у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST6000VX009": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST20000VE003": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST16000VE004": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST4000VX015": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST10000VE001": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD181PURP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD221PURP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||sku:КСК / KSKSHOP:store:ksk-network:91b4235d74845cb52b47:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD60EFPX": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST4000NM000A": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:HC550": {
+   "status": "needs_check",
+   "problems": [
+    "Ёмкость: у аналога не указано (нужно 4 ТБ) — уточнить у поставщика",
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD161KFGX": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST16000NM000J": {
+   "status": "needs_check",
+   "problems": [
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST1000DM014": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST1000VX013": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD20EARZ": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD10EZEX": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST2000VX017": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST8000DM004": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD141PURP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST4000NT001": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST10000VN000": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST8000VX009": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD122PURP": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST20000VE002": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST8000VE001": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD80EFPX": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD40EZZX": {
+   "status": "needs_check",
+   "problems": [
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD6004FRYZ": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WUH722424ALE604": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST12000NM000J": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WUS721212BLE6L4": {
+   "status": "needs_check",
+   "problems": [
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST12000NM0027": {
+   "status": "incompatible",
+   "problems": [
+    "Интерфейс: SAS ≠ SATA III (6 Гбит/с) у оригинала",
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика",
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST1000VM002": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (4 ТБ)",
+    "Интерфейс: у аналога не указано (нужно SATA III (6 Гбит/с)) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD10EZEX": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (4 ТБ)",
+    "Форм-фактор диска: 2.5\" ≠ 3.5\" у оригинала",
+    "Для видеонаблюдения: у аналога не указано (нужно нет) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD11PURZ": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 1 ТБ — хуже оригинала (4 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:western digital:ST2000DM005||sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Ёмкость: 2 ТБ — хуже оригинала (4 ТБ)",
+    "Форм-фактор диска: у аналога не указано (нужно 3.5\") — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI250L": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hikvision:DS2CD2047G2LU": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 4 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Фокусное расстояние: у аналога не указано (нужно 4 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI214": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 4 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI453L": {
+   "status": "needs_check",
+   "problems": [
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI400": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 4 мм) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 2.8 мм ≠ 4 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Фокусное расстояние: 2.8 мм ≠ 4 мм у оригинала",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI214W": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 2.8 мм ≠ 4 мм у оригинала",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 3.83 мм ≠ 4 мм у оригинала",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI256Z": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Фокусное расстояние: 2.8 мм ≠ 4 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 2.8 мм ≠ 4 мм у оригинала",
+    "Стандарт PoE: у аналога не указано (нужно IEEE 802.3af) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:0a76c9a8a9dc393311b1:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI214W": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:DS2CD2T83G24I": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:DS2CD2123G2IS": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:IPCT020": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI400": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 2.8 мм) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:28MM": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI214": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 2.8 мм) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 2.8 мм) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:9bf90fb940e2abeab1e6:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:28MM": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSI453L": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 3.6 мм ≠ 2.8 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hiwatch:DSN201": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: 1.3 Мп — хуже оригинала (2 Мп)",
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 3.83 мм ≠ 2.8 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||sku:КомТек:store:komtek-network:a4e137a37f9f7a3406f3:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "mpn:activecam:ACD7121IR1||mpn:hikvision:DS2CD2047G2LU": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 3.83 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:16fac7f8f10e8429446a:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 3.83 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hiwatch:DSI400": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 3.83 мм) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 3 Мп) — уточнить у поставщика",
+    "Фокусное расстояние: у аналога не указано (нужно 3.83 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2322WDI": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: 2 Мп — хуже оригинала (3 Мп)",
+    "Фокусное расстояние: 4 мм ≠ 3.83 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||sku:КомТек:store:komtek-network:3656a1c44c714a8d055e:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 2.8 мм ≠ 3.83 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2043G2IU": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 4 мм ≠ 3.83 мм у оригинала",
+    "Видеокодеки: H.265, H.265+ — нет H.264",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hiwatch:IPCT020": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: 2 Мп — хуже оригинала (3 Мп)",
+    "Фокусное расстояние: 2.8 мм ≠ 3.83 мм у оригинала"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:activecam:ACD7121IR1": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: 2 Мп — хуже оригинала (3 Мп)",
+    "Фокусное расстояние: 2.8 мм ≠ 3.83 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer||mpn:hikvision:DS2CD2047G2LU": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 3 Мп) — уточнить у поставщика",
+    "Фокусное расстояние: 4 мм ≠ 3.83 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Тип корпуса камеры: Цилиндрическая ≠ Купольная у оригинала"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:IPCT020": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": [
+    "Тип корпуса камеры: Турельная ≠ Купольная у оригинала"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSI214": {
+   "status": "needs_check",
+   "problems": [
+    "Фокусное расстояние: у аналога не указано (нужно 2.8 мм) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Степень защиты IP: у аналога не указано (нужно IP67) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Дальность ИК-подсветки: 10 м — хуже оригинала (30 м)"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:2812MM": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Степень защиты IP: у аналога не указано (нужно IP67) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:28MM": {
+   "status": "needs_check",
+   "problems": [
+    "Разрешение: у аналога не указано (нужно 2 Мп) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Степень защиты IP: у аналога не указано (нужно IP67) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hikvision:DS2CD2T83G24I": {
+   "status": "needs_check",
+   "problems": [
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Тип корпуса камеры: Цилиндрическая ≠ Купольная у оригинала"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала",
+    "Видеокодеки: H.264 — нет H.265, H.265+",
+    "Степень защиты IP: у аналога не указано (нужно IP67) — уточнить у поставщика"
+   ],
+   "warnings": [
+    "Тип корпуса камеры: Поворотная PTZ ≠ Купольная у оригинала",
+    "Напряжение питания: 9 В ≠ 12 В у оригинала"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 3.6 мм ≠ 2.8 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Степень защиты IP: у аналога не указано (нужно IP67) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSN211": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: 1.3 Мп — хуже оригинала (2 Мп)",
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Степень защиты IP: IP66 — хуже оригинала (IP67)"
+   ],
+   "warnings": [
+    "Дальность ИК-подсветки: 15 м — хуже оригинала (30 м)"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hikvision:DS2CD2043G2IU": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала",
+    "Видеокодеки: H.265, H.265+ — нет H.264"
+   ],
+   "warnings": []
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSN201": {
+   "status": "incompatible",
+   "problems": [
+    "Разрешение: 1.3 Мп — хуже оригинала (2 Мп)",
+    "Фокусное расстояние: 4 мм ≠ 2.8 мм у оригинала",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Степень защиты IP: IP66 — хуже оригинала (IP67)"
+   ],
+   "warnings": [
+    "Дальность ИК-подсветки: 15 м — хуже оригинала (30 м)"
+   ]
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Фокусное расстояние: 3.83 мм ≠ 2.8 мм у оригинала",
+    "Видеокодеки: H.264 — нет H.265, H.265+",
+    "Степень защиты IP: у аналога не указано (нужно IP67) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR41084KS3": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN3324": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN204": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR41164KS3": {
+   "status": "needs_check",
+   "problems": [
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH208QA": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH208UAF": {
+   "status": "needs_check",
+   "problems": [
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика",
+    "Видеокодеки: у аналога не указано (нужно H.264, H.265, H.265+) — уточнить у поставщика",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH216UAF": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH216QA": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 4 — хуже оригинала (8)",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: у аналога не указано (нужно 20 ТБ) — уточнить у поставщика",
+    "Видеокодеки: H.264, H.265 — нет H.265+"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7732NXIK416P": {
+   "status": "incompatible",
+   "problems": [
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: 16 ТБ — хуже оригинала (20 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN3082": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 8) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: 8 ТБ — хуже оригинала (20 ТБ)",
+    "Поддержка ONVIF: у аналога не указано (нужно да) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR1108HSS3H": {
+   "status": "incompatible",
+   "problems": [
+    "Макс. ёмкость на слот: 8 ТБ — хуже оригинала (20 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7616NXIK2": {
+   "status": "incompatible",
+   "problems": [
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: 16 ТБ — хуже оригинала (20 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7716NXIK416P": {
+   "status": "incompatible",
+   "problems": [
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика",
+    "Макс. ёмкость на слот: 16 ТБ — хуже оригинала (20 ТБ)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH104GA": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 16) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH216UAF": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 16) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH208QA": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 16) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hikvision:DS7716NXIK416P": {
+   "status": "needs_check",
+   "problems": [
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSN204": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 16) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH116GA": {
+   "status": "needs_check",
+   "problems": [
+    "Число каналов: у аналога не указано (нужно 16) — уточнить у поставщика",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:dahua:DHINVR1108HSS3H": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 8 — хуже оригинала (16)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:dahua:DHINVR21084KS3": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 8 — хуже оригинала (16)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:dahua:DHINVR41084KS3": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 8 — хуже оригинала (16)"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSN208P": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 8 — хуже оригинала (16)",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH208UAF": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 8 — хуже оригинала (16)",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH216QA": {
+   "status": "incompatible",
+   "problems": [
+    "Число каналов: 4 — хуже оригинала (16)",
+    "Слоты HDD: у аналога не указано (нужно 1) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:snr:SNRSFPW5320": {
+   "status": "needs_check",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:6188e1959ce50de61b46:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:tp-link:TLSM321B2": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Форм-фактор модуля: у аналога не указано (нужно SFP) — уточнить у поставщика",
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||sku:КомТек:store:komtek-network:29b45a4f64c3fb4847f6:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: 0.1 км — хуже оригинала (3 км)"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer||mpn:tp-link:TLSM331T": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1310 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:snr:SNRSFPW5320": {
+   "status": "needs_check",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1550 нм) — уточнить у поставщика",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Форм-фактор модуля: у аналога не указано (нужно SFP) — уточнить у поставщика",
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1550 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:osnovo:SFPS1LC13G13101550": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1550 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Длина волны передатчика: 1310 нм ≠ 1550 нм у оригинала"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:tp-link:TLSM5310T": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1550 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1550 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:tp-link:TLSM331T": {
+   "status": "incompatible",
+   "problems": [
+    "Тип волокна: у аналога не указано (нужно Одномодовое (SM)) — уточнить у поставщика",
+    "Длина волны передатчика: у аналога не указано (нужно 1550 нм) — уточнить у поставщика",
+    "BiDi (WDM, одно волокно): нет ≠ да у оригинала",
+    "Дальность: у аналога не указано (нужно 3 км) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:rexant:010152R": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:exegate:EX301067RUS": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Категория кабеля: у аналога не указано (нужно Cat 5e) — уточнить у поставщика",
+    "Материал жилы: у аналога не указано (нужно CCA (омеднённый алюминий)) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Категория кабеля: у аналога не указано (нужно Cat 5e) — уточнить у поставщика",
+    "Материал жилы: у аналога не указано (нужно CCA (омеднённый алюминий)) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Экранирование: UTP — хуже оригинала (FTP)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:neomax:NM11011": {
+   "status": "incompatible",
+   "problems": [
+    "Экранирование: UTP — хуже оригинала (FTP)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Экранирование: UTP — хуже оригинала (FTP)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Материал жилы: у аналога не указано (нужно CCA (омеднённый алюминий)) — уточнить у поставщика",
+    "Экранирование: UTP — хуже оригинала (FTP)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:itk:LC3C5E04129": {
+   "status": "incompatible",
+   "problems": [
+    "Материал жилы: у аналога не указано (нужно CCA (омеднённый алюминий)) — уточнить у поставщика",
+    "Экранирование: UTP — хуже оригинала (FTP)"
+   ],
+   "warnings": []
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer||mpn:exegate:EX281815RUS": {
+   "status": "incompatible",
+   "problems": [
+    "Экранирование: UTP — хуже оригинала (FTP)"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:neomax:NM11011": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:exegate:EX301067RUS": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:exegate:EX281815RUS": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:rexant:010152R": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+   "status": "compatible",
+   "problems": [],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Категория кабеля: у аналога не указано (нужно Cat 5e) — уточнить у поставщика",
+    "Материал жилы: у аналога не указано (нужно Медь) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Категория кабеля: у аналога не указано (нужно Cat 5e) — уточнить у поставщика",
+    "Материал жилы: у аналога не указано (нужно Медь) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+   "status": "needs_check",
+   "problems": [
+    "Материал жилы: у аналога не указано (нужно Медь) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:itk:LC3C5E04129": {
+   "status": "needs_check",
+   "problems": [
+    "Материал жилы: у аналога не указано (нужно Медь) — уточнить у поставщика"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Материал жилы: CCA (омеднённый алюминий) — хуже оригинала (Медь)"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Материал жилы: CCA (омеднённый алюминий) — хуже оригинала (Медь)"
+   ],
+   "warnings": []
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+   "status": "incompatible",
+   "problems": [
+    "Материал жилы: CCA (омеднённый алюминий) — хуже оригинала (Медь)"
+   ],
+   "warnings": []
+  }
+ },
+ "group_sizes": {
+  "mpn:tp-link:TLSF1008LP": {
+   "compatible": 7,
+   "needs_check": 56,
+   "incompatible": 132
+  },
+  "mpn:ip-com:G3310P8150W": {
+   "compatible": 8,
+   "needs_check": 178,
+   "incompatible": 9
+  },
+  "mpn:origo:OS1108A1A": {
+   "compatible": 62,
+   "needs_check": 95,
+   "incompatible": 38
+  },
+  "mpn:netis:P110GH": {
+   "compatible": 5,
+   "needs_check": 42,
+   "incompatible": 148
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+   "compatible": 3,
+   "needs_check": 92,
+   "incompatible": 100
+  },
+  "mpn:tp-link:TLSG1008P": {
+   "compatible": 3,
+   "needs_check": 47,
+   "incompatible": 145
+  },
+  "mpn:western digital:WD240PURP": {
+   "compatible": 3,
+   "needs_check": 4,
+   "incompatible": 108
+  },
+  "mpn:western digital:WD241PURP": {
+   "compatible": 3,
+   "needs_check": 4,
+   "incompatible": 108
+  },
+  "mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T": {
+   "compatible": 0,
+   "needs_check": 21,
+   "incompatible": 94
+  },
+  "mpn:western digital:WD40EZZX": {
+   "compatible": 39,
+   "needs_check": 47,
+   "incompatible": 29
+  },
+  "mpn:western digital:ST2000DM005": {
+   "compatible": 34,
+   "needs_check": 44,
+   "incompatible": 37
+  },
+  "mpn:hikvision:DS2CD2322WDI": {
+   "compatible": 1,
+   "needs_check": 10,
+   "incompatible": 33
+  },
+  "mpn:activecam:ACD7121IR1": {
+   "compatible": 11,
+   "needs_check": 15,
+   "incompatible": 18
+  },
+  "sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "compatible": 0,
+   "needs_check": 4,
+   "incompatible": 40
+  },
+  "mpn:hikvision:DS2CD2123G2IS": {
+   "compatible": 3,
+   "needs_check": 20,
+   "incompatible": 21
+  },
+  "mpn:dahua:DHINVR21084KS3": {
+   "compatible": 1,
+   "needs_check": 9,
+   "incompatible": 7
+  },
+  "mpn:dahua:DHINVR41164KS3": {
+   "compatible": 0,
+   "needs_check": 11,
+   "incompatible": 6
+  },
+  "sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+   "compatible": 0,
+   "needs_check": 1,
+   "incompatible": 12
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer": {
+   "compatible": 0,
+   "needs_check": 1,
+   "incompatible": 12
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+   "compatible": 3,
+   "needs_check": 2,
+   "incompatible": 8
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer": {
+   "compatible": 6,
+   "needs_check": 4,
+   "incompatible": 3
+  }
+ }
+}

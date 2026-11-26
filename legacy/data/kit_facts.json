@@ -1,0 +1,60 @@
+{
+  "reviewed_on": "2026-10-29",
+  "note": "Ручная база фактов пилота. Цен здесь нет: они берутся из обновляемого каталога. Отсутствующий факт означает неизвестно. Проверка по точному артикулу, не по похожему названию.",
+  "profiles": [
+    {
+      "model": "DH-IPC-B1E20P-A-0280B", "kind": "camera",
+      "facts": {"resolution_mp": 2, "lens_mm": 2.8, "profiles": ["S", "T"], "poe": true},
+      "source": "https://komtek.net.ru/ip-kamera-dahua-dh-ipc-b1e20p-a-0280b-2.8mm/",
+      "source_name": "Описание продавца КомТек", "evidence": "Карточка указывает 2 Мп, 2.8 мм, PoE и ONVIF S/T. Стандарт IEEE и максимальная мощность не подтверждены."
+    },
+    {
+      "model": "DH-SG1005LP", "kind": "switch",
+      "facts": {"poe_ports": 4, "uplink_ports": 1, "poe_standards": ["802.3af", "802.3at"], "poe_budget_w": 36, "port_power_w": 30, "uplink_mbps": 1000},
+      "source": "https://www.dahuasecurity.com/be/products/Transmission/IT-Channel-Products/PoE-Switch/SG1005LP",
+      "source_name": "Dahua · таблица характеристик", "evidence": "4 порта PoE и 1 uplink; IEEE 802.3af/at; до 30 Вт на порт, общий бюджет 36 Вт. Рекламный заголовок противоречит таблице: используем меньшие значения из таблицы."
+    },
+    {
+      "model": "DHI-NVR1108HS-S3/H", "kind": "recorder",
+      "facts": {"channels": 8, "input_mbps": 80, "max_disk_tb": 8, "disk_slots": 1, "disk_interface": "SATA", "profiles": ["S", "T", "G"]},
+      "source": "https://www.dahuasecurity.com/in/products/network-products/network-recorders/Lite-Series/DHI-NVR1108HS-S3/H",
+      "source_name": "Dahua · характеристики NVR", "evidence": "8 каналов, входящий поток до 80 Мбит/с, один SATA-диск до 8 ТБ (с оговоркой производителя об условиях эксплуатации), ONVIF S/T/G."
+    },
+    {
+      "model": "ST1000VX013", "kind": "disk",
+      "facts": {"capacity_tb": 1, "interface": "SATA", "surveillance": true},
+      "source": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/datasheets/pdfs/skyhawk-3-5-hdd-DS2118-1-2208-AMER-en_US.pdf",
+      "source_name": "Seagate · SkyHawk datasheet", "evidence": "Модель ST1000VX013: 1 ТБ, SATA, серия для видеонаблюдения."
+    },
+    {
+      "model": "ST2000VX017", "kind": "disk",
+      "facts": {"capacity_tb": 2, "interface": "SATA", "surveillance": true},
+      "source": "https://www.seagate.com/content/dam/seagate/migrated-assets/www-content/datasheets/pdfs/skyhawk-3-5-hdd-DS2118-1-2208-AMER-en_US.pdf",
+      "source_name": "Seagate · SkyHawk datasheet", "evidence": "Модель ST2000VX017: 2 ТБ, SATA, серия для видеонаблюдения."
+    },
+    {
+      "model": "01-0052", "kind": "cable", "brand": "proconnect",
+      "facts": {"pack_size": 305, "unit": "м", "copper": true, "pairs": 4, "indoor": true, "category": "Cat5e"},
+      "source": "https://komtek.net.ru/kabel-utp-category-5e-305-m.-proconnect-4h2x0-48mm-med-vnutr-tolko-buhtami-01-0052/",
+      "source_name": "Описание продавца КомТек", "evidence": "Цена за бухту 305 м; четыре пары, медь, Cat5e, для внутренней прокладки. Параметры жил и разъёмов нужно сверить перед обжимом."
+    },
+    {
+      "model": "PLUG3UP6/10", "kind": "connector",
+      "facts": {"pack_size": 10, "unit": "шт", "category": "Cat5e"},
+      "source": "https://komtek.net.ru/konnektor-rj-45-8p8c-utp-kat.5e-cablexpert-upakovka-10-sht-cena-za-10-sht-plug3up6-10/",
+      "source_name": "Описание продавца КомТек", "evidence": "RJ-45 Cat5e UTP; цена за упаковку 10 шт. Совместимость контактов с типом жил не указана."
+    },
+    {
+      "model": "EX158091RUS", "kind": "connector",
+      "facts": {"pack_size": 100, "unit": "шт", "category": "Cat5e"},
+      "source": "https://komtek.net.ru/conector-rj-45-8p8c-utp-kat.5e-exegate-upakovka-100sht.-cena-za-100sht-ex158091rus/",
+      "source_name": "Описание продавца КомТек", "evidence": "RJ-45 Cat5e UTP; цена за упаковку 100 шт. Совместимость контактов с типом жил не указана."
+    },
+    {
+      "model": "WR-8P8C-C5E", "kind": "connector",
+      "facts": {"pack_size": 100, "unit": "шт", "category": "Cat5e"},
+      "source": "https://kskshop.ru/catalog/setevoe_oborudovanie/konnektora/184040/",
+      "source_name": "Описание продавца КСК", "evidence": "RJ-45 Cat5e UTP; упаковка 100 шт. Совместимость контактов с типом жил не указана."
+    }
+  ]
+}

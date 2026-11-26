@@ -1,0 +1,405 @@
+{
+ "annotator": "ai-analog-annotator-1",
+ "labels": {
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:d4dd4abab2a09f6402d7:offer": {
+   "l": "no",
+   "r": "Программное обеспечение, не камера"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI250L": {
+   "l": "partial",
+   "r": "2 Мп, 4 мм, уличная; белая подсветка вместо ИК"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI400": {
+   "l": "partial",
+   "r": "4 Мп уличная, но объектив 2.8 мм вместо 4 мм"
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+   "l": "partial",
+   "r": "4 Мп уличная PoE, объектив 2.8 мм вместо 4 мм"
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:2ac2d91ef51b1587f5e8:offer": {
+   "l": "partial",
+   "r": "2 Мп купол IP67 PoE, объектив 2.8 мм вместо 4"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI214W": {
+   "l": "no",
+   "r": "Внутренняя камера, оригинал уличный"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI453L": {
+   "l": "partial",
+   "r": "4 Мп, 4 мм, уличная; LED-подсветка вместо ИК"
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:2e5d6f6f3e313e36af76:offer": {
+   "l": "partial",
+   "r": "2 Мп уличная турель, объектив 2.8 мм вместо 4"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI256Z": {
+   "l": "yes",
+   "r": "2 Мп уличная вариофокальная 2.8-12 мм покрывает 4 мм"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hiwatch:DSI214": {
+   "l": "no",
+   "r": "Внутренняя камера, оригинал уличный"
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:b856ae74070fc44be85f:offer": {
+   "l": "no",
+   "r": "Внутренняя Wi-Fi камера без PoE"
+  },
+  "mpn:hikvision:DS2CD2322WDI||mpn:hikvision:DS2CD2047G2LU": {
+   "l": "partial",
+   "r": "4 Мп, 4 мм, уличная ColorVu; белая подсветка вместо ИК"
+  },
+  "mpn:hikvision:DS2CD2322WDI||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "l": "no",
+   "r": "Внутренняя поворотная Wi-Fi камера без PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "l": "yes",
+   "r": "8 гигабитных PoE+ портов, 125 Вт, настольный"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:mikrotik:CRS32624S": {
+   "l": "no",
+   "r": "Только SFP+/QSFP+, нет RJ45 и PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:osnovo:SW8050D": {
+   "l": "no",
+   "r": "Всего 5 портов вместо 8"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:optimus:UM1E98P": {
+   "l": "partial",
+   "r": "8 PoE портов, стоечное исполнение, бюджет не указан"
+  },
+  "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer": {
+   "l": "partial",
+   "r": "24 PoE+ порта 250 Вт, но стоечный"
+  },
+  "mpn:tp-link:TLSF1008LP||sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+   "l": "partial",
+   "r": "16 PoE+ портов 150 Вт, но стоечный"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:mercusys:MS110P": {
+   "l": "yes",
+   "r": "10 портов, 8 PoE+, настольный"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:snr:SNRS2982G24TPOE": {
+   "l": "partial",
+   "r": "24 гигабитных PoE порта, управляемый, но стоечный"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:d-link:DGS110010MEA1AA2A": {
+   "l": "no",
+   "r": "Нет PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSF1016": {
+   "l": "no",
+   "r": "Нет PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:snr:SNRS2989G24TX": {
+   "l": "no",
+   "r": "Нет PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1008MP": {
+   "l": "yes",
+   "r": "8 гигабитных PoE+ портов, бюджет выше"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSL1218MP": {
+   "l": "partial",
+   "r": "16 PoE портов, достаточно бюджета, но стоечный"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:origo:OS1105A1A": {
+   "l": "no",
+   "r": "5 портов, нет PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1016PE": {
+   "l": "yes",
+   "r": "16 гигабитных портов, 8 PoE+, бюджет выше"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1016DE": {
+   "l": "no",
+   "r": "Нет PoE"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tenda:TEF1126P24250W": {
+   "l": "partial",
+   "r": "24 PoE порта 250 Вт, но стоечный"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:tp-link:TLSG1008P": {
+   "l": "yes",
+   "r": "8 гигабитных портов, 4 PoE, бюджет не меньше"
+  },
+  "mpn:tp-link:TLSF1008LP||mpn:mercusys:MS108GP": {
+   "l": "yes",
+   "r": "8 гигабитных портов, 7 PoE+, 65 Вт"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:f1aaaa5712d007f4cbf1:offer": {
+   "l": "no",
+   "r": "Медный SFP+ RJ45, не оптический WDM"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:osnovo:SFPS1LC13G13101550": {
+   "l": "no",
+   "r": "Tx 1310/Rx 1550 — зеркальная пара"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:tp-link:TLSM331T": {
+   "l": "no",
+   "r": "Медный 1000BASE-T модуль"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:snr:SNRSFPW5320": {
+   "l": "yes",
+   "r": "WDM Tx 1550/Rx 1310, дальность 20 км не меньше"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:47e9e34a298803553242:offer": {
+   "l": "no",
+   "r": "Tx 1310 — зеркальный модуль пары"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||sku:КомТек:store:komtek-network:8f55fa33819b0c2c0bc1:offer": {
+   "l": "no",
+   "r": "Медный RJ45 модуль"
+  },
+  "sku:КомТек:store:komtek-network:b4a893fa289aab1db69d:offer||mpn:tp-link:TLSM5310T": {
+   "l": "no",
+   "r": "Медный 10GBASE-T SFP+ модуль"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH216UAF": {
+   "l": "no",
+   "r": "Гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH208QA": {
+   "l": "no",
+   "r": "Гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR1108HSS3H": {
+   "l": "partial",
+   "r": "8 IP-каналов, но камеры только до 8 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH216QA": {
+   "l": "no",
+   "r": "Гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN3082": {
+   "l": "partial",
+   "r": "8 IP-каналов, 2 HDD, но камеры до 8 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN3324": {
+   "l": "partial",
+   "r": "32 канала, 4 HDD; вероятно, камеры до 8 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR41164KS3": {
+   "l": "yes",
+   "r": "NVR 16 каналов, до 12 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7716NXIK416P": {
+   "l": "yes",
+   "r": "NVR 16 каналов, 16 PoE, 4 HDD, 12 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSH208UAF": {
+   "l": "no",
+   "r": "Гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:dahua:DHINVR41084KS3": {
+   "l": "yes",
+   "r": "NVR 8 каналов, 12 Мп, аналог серии"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7732NXIK416P": {
+   "l": "yes",
+   "r": "NVR 32 канала, 16 PoE, 4 HDD, 12 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hiwatch:DSN204": {
+   "l": "no",
+   "r": "Только 4 канала, до 4 Мп"
+  },
+  "mpn:dahua:DHINVR21084KS3||mpn:hikvision:DS7616NXIK2": {
+   "l": "yes",
+   "r": "NVR 16 каналов, 12 Мп, 2 HDD"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tenda:TEF1109P8102W": {
+   "l": "no",
+   "r": "Порты 100 Мбит/с, нет SFP"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tp-link:TLSG3452XP": {
+   "l": "partial",
+   "r": "48G PoE+ 500 Вт, управляемый, но стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110010MPPV2A3A": {
+   "l": "yes",
+   "r": "8G PoE 242 Вт, 2 SFP, smart-управление"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:dahua:DHSG1005LP": {
+   "l": "no",
+   "r": "5 портов, бюджет 36 Вт, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPMEB3A": {
+   "l": "partial",
+   "r": "48G PoE 740 Вт управляемый, но стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+   "l": "yes",
+   "r": "8G PoE bt 242 Вт, 2 SFP, smart L2"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:P116GH": {
+   "l": "no",
+   "r": "PoE-порты 100 Мбит/с"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:ec785404c96f4f4ac331:offer": {
+   "l": "no",
+   "r": "PoE-порты 100 Мбит/с"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:P106C": {
+   "l": "no",
+   "r": "6 портов 100 Мбит/с, 4 PoE"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS1026MPA1A": {
+   "l": "no",
+   "r": "Неуправляемый, оригинал с облачным управлением"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:9c2a195a21c247803b68:offer": {
+   "l": "no",
+   "r": "Неуправляемый, оригинал с управлением"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS110018PV2A": {
+   "l": "no",
+   "r": "PoE-бюджет 130 Вт меньше 150 Вт"
+  },
+  "mpn:ip-com:G3310P8150W||sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+   "l": "no",
+   "r": "5 портов, 4 PoE, бюджет 65 Вт"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:tp-link:RJ45SFP": {
+   "l": "no",
+   "r": "Порты 100 Мбит/с, неуправляемый"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:netis:ST3116P": {
+   "l": "no",
+   "r": "100 Мбит/с, неуправляемый, без PoE"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:keenetic:KN4710": {
+   "l": "no",
+   "r": "Неуправляемый, бюджет 120 Вт меньше"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052MPPE2A": {
+   "l": "partial",
+   "r": "48G PoE 740 Вт, smart, но стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PMEB2A": {
+   "l": "partial",
+   "r": "24G PoE 193 Вт, управляемый, но стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121052PMEB1A": {
+   "l": "partial",
+   "r": "24 PoE 193 Вт, управляемый, но стоечный"
+  },
+  "mpn:ip-com:G3310P8150W||mpn:d-link:DGS121028PF5A": {
+   "l": "partial",
+   "r": "24G PoE, smart, но стоечный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:TLSF1024M": {
+   "l": "no",
+   "r": "100 Мбит/с, нет PoE, неуправляемый"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:bfd152c9ecc3fb1eab5b:offer": {
+   "l": "unclear",
+   "r": "Скорость портов и управление не указаны"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS110018PV2A": {
+   "l": "partial",
+   "r": "16G PoE 130 Вт smart, но стоечный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tenda:TEF1109P8102W": {
+   "l": "no",
+   "r": "Порты 100 Мбит/с"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DIS100E8WA1A": {
+   "l": "no",
+   "r": "100 Мбит/с, нет PoE"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DES1005CB1A": {
+   "l": "no",
+   "r": "100 Мбит/с, нет PoE"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS110010MPPV2A3A": {
+   "l": "yes",
+   "r": "8G PoE 242 Вт, smart, настольный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:osnovo:SW80804ILS": {
+   "l": "partial",
+   "r": "8G PoE 300 Вт управляемый, промышленный, внешнее питание"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:ee8d9e8fb43da8fc01fa:offer": {
+   "l": "partial",
+   "r": "24 PoE+ 384 Вт управляемый, но стоечный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:d-link:DGS125052XMPA1A": {
+   "l": "partial",
+   "r": "48 PoE+ 370 Вт smart, но стоечный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:5396cd7f091dfe7144fd:offer": {
+   "l": "yes",
+   "r": "8G PoE bt 242 Вт, smart L2"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:TLSG116": {
+   "l": "no",
+   "r": "Нет PoE, неуправляемый"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||mpn:tp-link:LS105G": {
+   "l": "no",
+   "r": "Нет PoE, неуправляемый"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:e8c5708653e3e91b759b:offer": {
+   "l": "partial",
+   "r": "48 PoE+ 348 Вт L2+, но стоечный"
+  },
+  "sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "l": "yes",
+   "r": "8G PoE+ 125 Вт управляемый настольный"
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WD8005FFBX": {
+   "l": "no",
+   "r": "Ёмкость 8 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST32000VE000": {
+   "l": "yes",
+   "r": "3.5\" SATA для видеонаблюдения, 32 ТБ"
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST20000VE002": {
+   "l": "no",
+   "r": "Ёмкость 20 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WUH722422ALE6L4": {
+   "l": "partial",
+   "r": "24 ТБ серверный, не серия видеонаблюдения"
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST16000NM000J": {
+   "l": "no",
+   "r": "16 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD240PURP||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+   "l": "no",
+   "r": "4 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WD241PURP": {
+   "l": "yes",
+   "r": "WD Purple Pro 24 ТБ, преемник модели"
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST24000NM001K": {
+   "l": "partial",
+   "r": "24 ТБ серверный Exos, не видеонаблюдение"
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WUH722424ALE604": {
+   "l": "partial",
+   "r": "24 ТБ серверный, не серия видеонаблюдения"
+  },
+  "mpn:western digital:WD240PURP||mpn:western digital:WUS721212BLE6L4": {
+   "l": "no",
+   "r": "12 ТБ меньше 24 ТБ"
+  },
+  "mpn:western digital:WD240PURP||sku:КСК / KSKSHOP:store:ksk-network:69c13a3d03a69d98e88a:offer": {
+   "l": "no",
+   "r": "SAS и 8 ТБ — несовместим"
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:ST24000VE002": {
+   "l": "yes",
+   "r": "SkyHawk AI 24 ТБ для видеонаблюдения"
+  },
+  "mpn:western digital:WD240PURP||mpn:seagate:512E4KN": {
+   "l": "no",
+   "r": "Ёмкость 20 ТБ меньше 24 ТБ"
+  }
+ }
+}

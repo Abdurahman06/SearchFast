@@ -1,0 +1,53 @@
+{
+  "_note": "ДЕМО, «день 2»: обновлённый прайс поставщика А (цена, наличие, снятая и новая позиции). Поставщик Б прислал тот же файл.",
+  "feeds": [
+    {
+      "supplier": "Поставщик А",
+      "path": "day2/supplier_a.csv",
+      "format": "csv",
+      "delimiter": ";",
+      "columns": {
+        "sku": "Артикул",
+        "title": "Наименование",
+        "brand": "Производитель",
+        "mpn": "Парт-номер",
+        "price": "Цена, руб.",
+        "stock": "Остаток",
+        "warranty_months": "Гарантия, мес",
+        "category": "Группа"
+      },
+      "category_map": {
+        "Оптические модули": "net.sfp",
+        "Коммутаторы": "net.switch"
+      }
+    },
+    {
+      "supplier": "Поставщик Б",
+      "path": "supplier_b.json",
+      "format": "json",
+      "encoding": "utf-8",
+      "columns": {
+        "sku": "code",
+        "title": "name",
+        "description": "descr",
+        "brand": "vendor",
+        "mpn": "partnumber",
+        "price": "price_rub",
+        "stock": "availability",
+        "lead_time_days": "delivery_days",
+        "category": "cat"
+      },
+      "category_map": {
+        "sfp": "net.sfp"
+      }
+    }
+  ],
+  "brand_tiers": {
+    "Бренд-А": "a_brand",
+    "Бренд-Б": "a_brand",
+    "Фабрика-1": "factory",
+    "Фабрика-2": "factory",
+    "Фабрика-3": "factory",
+    "Noname": "noname"
+  }
+}

@@ -1,0 +1,54 @@
+{
+ "pairs": 305,
+ "confusion": {
+  "compatible|yes": 46,
+  "compatible|partial": 28,
+  "compatible|no": 4,
+  "compatible|unclear": 0,
+  "needs_check|yes": 32,
+  "needs_check|partial": 33,
+  "needs_check|no": 35,
+  "needs_check|unclear": 4,
+  "incompatible|yes": 7,
+  "incompatible|partial": 13,
+  "incompatible|no": 102,
+  "incompatible|unclear": 1
+ },
+ "точно можно ставить": {
+  "k": 46,
+  "n": 78,
+  "rate": 0.5897435897435898,
+  "ci95": [
+   0.4788794806670461,
+   0.6921826686555478
+  ]
+ },
+ "можно, в т.ч. с оговорками": {
+  "k": 74,
+  "n": 78,
+  "rate": 0.9487179487179487,
+  "ci95": [
+   0.8754314334594728,
+   0.9798793131534966
+  ]
+ },
+ "ОПАСНАЯ ОШИБКА (нельзя)": {
+  "k": 4,
+  "n": 78,
+  "rate": 0.05128205128205128,
+  "ci95": [
+   0.020120686846503345,
+   0.1245685665405272
+  ]
+ },
+ "population_share_of_true_analogs": {
+  "compatible": 0.33678756476683935,
+  "needs_check": 0.5177029360967185,
+  "incompatible": 0.14550949913644215
+ },
+ "agreement": {
+  "pairs": 52,
+  "exact": 0.9807692307692307,
+  "kappa": 0.9650772330423103
+ }
+}

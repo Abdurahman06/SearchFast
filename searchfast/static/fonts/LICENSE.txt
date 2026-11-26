@@ -1,0 +1,2 @@
+Onest (Google Fonts) и JetBrains Mono (JetBrains) — SIL Open Font License 1.1, https://openfontlicense.org
+Файлы взяты с fonts.googleapis.com (подмножества cyrillic и latin) и раздаются сервером, чтобы Mini App не зависела от Google.

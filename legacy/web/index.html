@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>App — поиск товаров</title>
+  <style>
+    :root{font-family:system-ui,sans-serif;color:#172033;background:#f5f7fb}body{max-width:800px;margin:0 auto;padding:28px 16px}h1{margin-bottom:4px}p{color:#475467}form,.controls{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}input,select,button{padding:12px;border:1px solid #d0d5dd;border-radius:10px;font-size:16px}input{flex:1;min-width:180px}button{cursor:pointer;background:#3867f2;color:white}button:disabled{opacity:.6;cursor:wait}.card{background:#fff;border:1px solid #e5e7eb;border-radius:16px;padding:18px;margin:12px 0}.price{font-weight:700;color:#155eef;font-size:22px}.reason{font-size:14px;color:#475467}a{color:#164fd0}.badge{color:#874400;background:#fff3d6;padding:4px 8px;border-radius:6px;display:inline-block}#coverage{font-size:14px}label{align-self:center}
+  </style>
+  <style>
+    #voice-input[aria-pressed="true"]{background:#b42318;border-color:#b42318}
+    #voice-input:disabled{cursor:not-allowed}
+    #query:read-only{background:#eef4ff}
+    #voice-status{font-size:14px;margin-top:-8px}
+  </style>
+</head>
+<body>
+  <h1>App</h1><p>Поиск товаров в местных магазинах</p>
+  <a href="/kit.html" style="display:block;text-decoration:none;background:#eaf0ff;border:1px solid #c8d6ff;border-radius:16px;padding:20px;margin:22px 0"><strong style="font-size:21px">🧰 Собрать комплект →</strong><br><span style="display:block;margin-top:8px;color:#344054">Опишите задачу с IP-камерами. Получите смету, расчёт архива и список того, что нужно проверить до покупки.</span></a>
+  <p>Инструменты, электрика, инженерное оборудование и электроника. Наличие уточняйте у продавца.</p>
+  <p id="refresh-status" role="status">Проверяем состояние обновления…</p>
+  <p id="catalog-summary" aria-live="polite"></p>
+  <p id="discovery-summary" class="reason"></p>
+  <details><summary>Магазины в каталоге</summary><div id="shops"></div></details>
+  <form id="search-form"><input id="query" aria-label="Поисковый запрос" placeholder="Например: зарядка Apple до 3000 рублей" required><button id="voice-input" type="button" aria-label="Ввести запрос голосом" aria-describedby="voice-status">🎤 Голосом</button><button id="submit-search" type="submit">Найти</button></form>
+  <p id="voice-status" role="status" aria-live="polite">Нажмите «Голосом» и произнесите новый запрос.</p>
+  <p class="reason">Речь распознаёт браузер: он может передавать звук своему сервису. SearchFast получает только текст.</p>
+  <div class="controls">
+    <label for="sort">Сортировать:</label><select id="sort"><option value="relevance">По соответствию</option><option value="price">По цене</option><option value="distance">По расстоянию</option></select>
+    <button id="location" type="button">Моё местоположение</button><button id="forget" type="button" hidden>Удалить геопозицию</button>
+  </div>
+  <p id="geo" role="status"></p>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p id="interpreted-query" aria-live="polite"></p>
+  <a id="avito" hidden target="_blank" rel="noopener noreferrer">Искать на Avito ↗</a>
+  <p id="avito-note" hidden>Внешний поиск: объявления Avito не входят в результаты и сравнение.</p>
+  <section id="results"></section>
+  <details><summary>Обновление магазинов</summary><div id="coverage">Загрузка…</div></details>
+  <details><summary>Очередь расширения каталога</summary><div id="discovery"></div><p class="reason">Это найденные ссылки, включая разделы и служебные страницы, а не количество товаров. Нулевая очередь означает завершение найденных ссылок, но не гарантирует полный охват сайта.</p></details>
+  <p class="reason">Avito, Ozon, Wildberries и Яндекс Маркет пока не включены в сравнение цен. Их подключение требует отдельной проверки карточек, продавцов и доставки в ваш город.</p>
+  <details><summary>Актуальность каталога</summary><div id="maintenance"></div>
+    <p>Проверяем известные карточки отдельно от поиска новых. Один сбой сайта не удаляет товар. Повторный 404 через 6 часов или ответ об окончательном удалении скрывает предложение. Цена без успешной проверки более 7 дней исключается из поиска. Вернувшиеся товары появляются снова.</p>
+  </details>
+  <script src="/voice.js?v=1"></script>
+  <script>
+    const $=id=>document.getElementById(id);
+    if(window.SearchFastVoice)SearchFastVoice.attach({button:$('voice-input'),input:$('query'),status:$('voice-status'),form:$('search-form')});else{$('voice-input').disabled=true;$('voice-status').textContent='Голосовой ввод не загрузился. Обновите страницу; текстовый поиск доступен.'}
+    let position=null;
+    function add(parent,tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;parent.append(el);return el}
+    function safeLink(parent,label,url){try{const parsed=new URL(url);if(!['http:','https:'].includes(parsed.protocol))return;const a=add(parent,'a',label);a.href=parsed.href;a.target='_blank';a.rel='noopener noreferrer'}catch{}}
+    async function loadSummary(){try{const r=await fetch('/api/catalog-summary');if(!r.ok)return;const data=await r.json();$('catalog-summary').textContent=`Сохранено карточек: ${data.products} · Магазинов: ${data.stores.length}`;$('shops').replaceChildren();for(const store of data.stores)add($('shops'),'p',`${store.name} · карточек: ${store.products} · ${store.address}`)}catch{}}
+    function date(value){if(!value)return 'неизвестно';const d=new Date(value);return Number.isNaN(d.valueOf())?value:d.toLocaleString('ru-RU')}
+    async function loadMaintenance(){try{const r=await fetch('/api/catalog-maintenance');if(!r.ok)throw Error();const data=await r.json();const queues=data.discovery||[];const pending=queues.reduce((n,s)=>n+(s.pending_urls||0),0);$('discovery-summary').textContent=`Подключено источников: ${queues.length} · В сохранённой очереди: ${pending.toLocaleString('ru-RU')} ссылок. Каталог пополняется по мере обхода.`;$('discovery').replaceChildren();for(const source of queues){const row=add($('discovery'),'p',`${source.name}: ${source.pending_urls==null?'ожидает первого прохода':source.pending_urls.toLocaleString('ru-RU')+' ссылок в очереди'} · `);safeLink(row,'Сайт ↗',source.website)}const automatic=data.workers.find(w=>w.mode==='automatic'),active=automatic||data.workers[0];$('refresh-status').textContent=active?(automatic?'Автообновление включено. ':'Выполняется разовое обновление. ')+(active.phase==='waiting'?`Следующий проход: ${date(active.next_run_at)}.`:'Сейчас проверяем магазины.'):'Автообновление не запущено. Поиск работает по сохранённым данным.';$('maintenance').replaceChildren();add($('maintenance'),'p',`Скрыто после подтверждённого удаления: ${data.removed}. Предложений без свежей цены более 7 дней: ${data.expired}.`);const failed=['error','unparsed','blocked','redirect','missing'].reduce((n,k)=>n+(data.checks[k]||0),0);add($('maintenance'),'p',`Последняя проверка требует повторения или уточнения: ${failed}.`)}catch{$('refresh-status').textContent='Не удалось проверить состояние обновления.'}}
+    function coverage(rows){$('coverage').replaceChildren();if(!rows.length)add($('coverage'),'p','Обновлений магазинов пока нет.');for(const row of rows){add($('coverage'),'p',`${row.source} · ${date(row.checked_at)} · страниц: ${row.scanned_pages}, кандидатов в последнем проходе: ${row.total_candidates}`);for(const warning of row.warnings)add($('coverage'),'p',warning)}add($('coverage'),'p','Обход охватывает найденные HTML-ссылки. Скрытые страницы и товары, загружаемые JavaScript, могут требовать отдельного адаптера.')}
+    async function search(event){if(event)event.preventDefault();const q=$('query').value.trim();if(!q)return;if($('sort').value==='distance'&&!position){$('status').textContent='Для сортировки по расстоянию укажите местоположение.';return}
+      $('submit-search').disabled=true;$('status').textContent='Ищу в сохранённом каталоге…';$('interpreted-query').textContent='';$('results').replaceChildren();$('avito').hidden=true;$('avito-note').hidden=true;
+      try{const params=new URLSearchParams({q,sort:$('sort').value});if(position){params.set('lat',position.latitude);params.set('lon',position.longitude)}const response=await fetch('/api/search?'+params);if(!response.ok)throw new Error('Поиск недоступен. Попробуйте ещё раз.');const data=await response.json();
+        const c=data.criteria,recognized=[];if(c.model_identifier)recognized.push(c.model_identifier.replace('iphone','iPhone').replace(/\b(pro|max|plus|mini|air)\b/g,w=>w[0].toUpperCase()+w.slice(1)));if(c.attributes.storage_gb)recognized.push(`память ${c.minimum_attributes.includes('storage_gb')?'от ':''}${c.attributes.storage_gb} ГБ`);if(c.min_ram_gb)recognized.push(`ОЗУ от ${c.min_ram_gb} ГБ`);if(c.max_price!=null)recognized.push(`до ${c.max_price.toLocaleString('ru-RU')} ₽`);$('interpreted-query').textContent=recognized.length?'Ищем: '+recognized.join(' · '):'';
+        const warnings=data.warnings.filter(w=>!w.includes('каталог проверен частично'));if(warnings.length!==data.warnings.length)warnings.push('Проверка части каталогов ещё не завершена. Подробности — в разделе «Обновление магазинов».');
+        $('status').textContent=(data.results.length?`Найдено предложений: ${data.results.length}.`:'В каталоге подходящих предложений нет.')+' '+warnings.join(' ');
+        $('avito').href=data.avito_url;$('avito').hidden=false;$('avito-note').hidden=false;coverage(data.source_updates||[]);loadSummary();
+        for(const item of data.results){const p=item.product,o=item.offer,s=item.seller,card=add($('results'),'article','','card');if(o?.is_demo)add(card,'span','Демонстрационный товар — вымышленная цена','badge');add(card,'h3',p.model.toLowerCase().startsWith(p.brand.toLowerCase())?p.model:`${p.brand} ${p.model}`);add(card,'div',o?new Intl.NumberFormat('ru-RU',{style:'currency',currency:o.currency}).format(o.price):'Цена не указана','price');add(card,'p',[s?.name,s?.city,s?.address,item.distance_km!=null?`${item.distance_km} км по прямой`:null].filter(Boolean).join(' · '));add(card,'p',p.description.length>420?p.description.slice(0,420)+'…':p.description);add(card,'p',`Проверено: ${date(o?.updated_at)}${item.stale?' · требуется обновление':''}`,'reason');add(card,'p',item.reasons.join(' · '),'reason');if(o?.url)safeLink(card,'Открыть товар ↗',o.url)}
+      }catch(error){$('status').textContent=error.message}finally{$('submit-search').disabled=false}}
+    $('search-form').addEventListener('submit',search);
+    $('location').onclick=()=>{if(!navigator.geolocation){$('geo').textContent='Браузер не поддерживает геопозицию.';return}$('geo').textContent='Определяю местоположение…';navigator.geolocation.getCurrentPosition(p=>{position={latitude:p.coords.latitude,longitude:p.coords.longitude};$('geo').textContent='Геопозиция задана. Расстояние рассчитывается по прямой.';$('forget').hidden=false},()=>{$('geo').textContent='Не удалось получить геопозицию. Разрешите доступ в браузере или ищите по цене.'},{timeout:10000})};
+    $('forget').onclick=()=>{position=null;$('forget').hidden=true;$('geo').textContent='Геопозиция удалена.';if($('sort').value==='distance')$('sort').value='relevance'};
+    loadSummary();
+    loadMaintenance();setInterval(()=>{loadMaintenance();loadSummary()},30000);
+    fetch('/api/sources').then(r=>{if(!r.ok)throw Error();return r.json()}).then(coverage).catch(()=>{$('coverage').textContent='Не удалось загрузить отчёт.'});
+  </script>
+</body>
+</html>

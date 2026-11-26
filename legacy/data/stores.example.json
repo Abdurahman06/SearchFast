@@ -1,0 +1,21 @@
+{
+  "stores": [
+    {
+      "id": "replace-with-shop-id",
+      "enabled": false,
+      "name": "Название магазина",
+      "city": "Ваш город",
+      "address": "Адрес магазина",
+      "website": "https://shop.example",
+      "latitude": null,
+      "longitude": null,
+      "catalog_urls": ["https://shop.example/catalog/"],
+      "crawl": {
+        "max_pages": 1000,
+        "max_depth": 20,
+        "concurrency": 2,
+        "request_delay": 1.0
+      }
+    }
+  ]
+}

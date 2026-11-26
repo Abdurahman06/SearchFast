@@ -1,0 +1,150 @@
+{
+  "stores": [
+    {
+      "id": "komtek-network",
+      "enabled": true,
+      "name": "КомТек",
+      "city": "Симферополь",
+      "address": "",
+      "website": "https://komtek.net.ru",
+      "latitude": null,
+      "longitude": null,
+      "catalog_urls": [
+        "https://komtek.net.ru/setevoe-oborudovanie/aktivnoe-setevoe-oborudovanie/moduli-sfp-transivery/",
+        "https://komtek.net.ru/setevoe-oborudovanie/aktivnoe-setevoe-oborudovanie/kommutatory-switch/",
+        "https://komtek.net.ru/setevoe-oborudovanie/aktivnoe-setevoe-oborudovanie/adaptery-poe/",
+        "https://komtek.net.ru/setevoe-oborudovanie/aktivnoe-setevoe-oborudovanie/media-konvertery/",
+        "https://komtek.net.ru/setevoe-oborudovanie/",
+        "https://komtek.net.ru/audio-video-i-avto-tehnika/videonablyudenie/ip-kamery/",
+        "https://komtek.net.ru/audio-video-i-avto-tehnika/videonablyudenie/videoregistratory-nvr-setevye-ip/",
+        "https://komtek.net.ru/kompyutery/komplektuyuschie-dlya-kompyuterov/zhestkie-diski/"
+      ],
+      "crawl": {
+        "max_pages": 1500,
+        "max_depth": 6,
+        "concurrency": 2,
+        "request_delay": 1.0,
+        "path_prefixes": [
+          "/setevoe-oborudovanie/",
+          "/audio-video-i-avto-tehnika/videonablyudenie/",
+          "/kompyutery/komplektuyuschie-dlya-kompyuterov/zhestkie-diski/"
+        ]
+      }
+    },
+    {
+      "id": "ksk-network",
+      "enabled": true,
+      "name": "КСК / KSKSHOP",
+      "city": "Симферополь",
+      "address": "",
+      "website": "https://kskshop.ru",
+      "latitude": null,
+      "longitude": null,
+      "catalog_urls": [
+        "https://kskshop.ru/catalog/setevoe_oborudovanie/kommutatory/",
+        "https://kskshop.ru/catalog/setevoe_oborudovanie/kabel_vitaya_para/",
+        "https://kskshop.ru/catalog/setevoe_oborudovanie/videonablyudenie/",
+        "https://kskshop.ru/catalog/setevoe_oborudovanie/",
+        "https://kskshop.ru/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/"
+      ],
+      "crawl": {
+        "max_pages": 1000,
+        "max_depth": 6,
+        "concurrency": 2,
+        "request_delay": 1.0,
+        "path_prefixes": [
+          "/catalog/setevoe_oborudovanie/",
+          "/catalog/komplektuyushchie_dlya_kompyutera/zhestkie_diski/"
+        ]
+      }
+    },
+    {
+      "id": "strag24-network",
+      "enabled": true,
+      "name": "Страж24",
+      "city": "Симферополь",
+      "address": "Симферополь, пр. Победы, 147",
+      "website": "https://strag24.ru",
+      "latitude": null,
+      "longitude": null,
+      "catalog_urls": [
+        "https://strag24.ru/network/switches/",
+        "https://strag24.ru/network/poe-switches/",
+        "https://strag24.ru/network/network-components/",
+        "https://strag24.ru/network/",
+        "https://strag24.ru/videonabludenie/ip-videonabljudenie/",
+        "https://strag24.ru/videonabludenie/",
+        "https://strag24.ru/kameri-videonabljudenija/",
+        "https://strag24.ru/kabelnaja-produkcija-/"
+      ],
+      "crawl": {
+        "max_pages": 2500,
+        "max_depth": 6,
+        "concurrency": 2,
+        "request_delay": 1.0,
+        "path_prefixes": [
+          "/network/",
+          "/videonabludenie/",
+          "/kameri-videonabljudenija/",
+          "/kabelnaja-produkcija-/"
+        ]
+      }
+    },
+    {
+      "id": "simftorg-network",
+      "enabled": true,
+      "name": "Симферополь-Торг",
+      "city": "Симферополь",
+      "address": "Симферополь, ул. Крылова, 127",
+      "website": "https://simftorg.ru",
+      "latitude": null,
+      "longitude": null,
+      "catalog_urls": [
+        "https://simftorg.ru/pk-ehlektronika-aksessuary/setevoe-oborudovanie-wi-fi-marshrutizatory-svichi-adaptery/",
+        "https://simftorg.ru/videonablyudenie-i-domofoniya/",
+        "https://simftorg.ru/pk-ehlektronika-aksessuary/kabelya-shtekera-perekhodniki/patch-kordy-utp-internet-kabel-obzhatyj/"
+      ],
+      "crawl": {
+        "max_pages": 900,
+        "max_depth": 6,
+        "concurrency": 2,
+        "request_delay": 1.0,
+        "path_prefixes": [
+          "/pk-ehlektronika-aksessuary/setevoe-oborudovanie-wi-fi-marshrutizatory-svichi-adaptery/",
+          "/videonablyudenie-i-domofoniya/",
+          "/pk-ehlektronika-aksessuary/kabelya-shtekera-perekhodniki/patch-kordy-utp-internet-kabel-obzhatyj/"
+        ]
+      }
+    },
+    {
+      "id": "tvcam82-network",
+      "enabled": true,
+      "name": "TV Cam",
+      "city": "Симферополь",
+      "address": "Симферополь, ул. Объездная, 10б (Радиорынок)",
+      "website": "https://tvcam82.ru",
+      "latitude": null,
+      "longitude": null,
+      "catalog_urls": [
+        "https://tvcam82.ru/setevoe-oborudovanie/kommutatory",
+        "https://tvcam82.ru/setevoe-oborudovanie",
+        "https://tvcam82.ru/videonablyudenie/kamery/cifrovye-kamery-ip",
+        "https://tvcam82.ru/videonablyudenie/videoregistratory/ip-videoregistratory",
+        "https://tvcam82.ru/videonablyudenie",
+        "https://tvcam82.ru/kabeli-i-kommutaciya/kabeli"
+      ],
+      "crawl": {
+        "max_pages": 900,
+        "max_depth": 6,
+        "concurrency": 2,
+        "request_delay": 1.0,
+        "path_prefixes": [
+          "/setevoe-oborudovanie",
+          "/videonablyudenie",
+          "/kabeli-i-kommutaciya/kabeli",
+          "/kamery"
+        ]
+      }
+    }
+  ]
+}

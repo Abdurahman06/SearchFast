@@ -1,0 +1,70 @@
+{
+ "generated_at": "2026-11-24T15:43:23.654757+00:00",
+ "model": "clip-ViT-B-32",
+ "by_class": {
+  "cable": {
+   "correct": 2,
+   "total": 2
+  },
+  "camera": {
+   "correct": 10,
+   "total": 10
+  },
+  "hdd": {
+   "correct": 9,
+   "total": 10
+  },
+  "nvr": {
+   "correct": 3,
+   "total": 4
+  },
+  "sfp": {
+   "correct": 5,
+   "total": 6
+  },
+  "switch": {
+   "correct": 5,
+   "total": 7
+  },
+  "other": {
+   "correct": 19,
+   "total": 19
+  }
+ },
+ "equipment_accuracy": 0.872,
+ "out_of_domain_rejected": 1.0,
+ "overall_accuracy": 0.914,
+ "median_ms": 333,
+ "errors": [
+  {
+   "file": "hdd_00.jpg",
+   "expected": "hdd",
+   "got": "компьютер",
+   "confidence": 0.362
+  },
+  {
+   "file": "nvr_02.jpg",
+   "expected": "nvr",
+   "got": "настольный коммутатор",
+   "confidence": 0.681
+  },
+  {
+   "file": "sfp_05.jpg",
+   "expected": "sfp",
+   "got": "настольный коммутатор",
+   "confidence": 0.296
+  },
+  {
+   "file": "switch_03.jpg",
+   "expected": "switch",
+   "got": "SFP-модуль",
+   "confidence": 0.322
+  },
+  {
+   "file": "switch_04.jpg",
+   "expected": "switch",
+   "got": "жёсткий диск",
+   "confidence": 0.945
+  }
+ ]
+}

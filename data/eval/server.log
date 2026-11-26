@@ -1,0 +1,101 @@
+INFO:     Started server process [187509]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8770 (Press CTRL+C to quit)
+INFO:     127.0.0.1:33714 - "GET /label HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33728 - "GET /label HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33742 - "GET /api/label/queries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33748 - "GET /api/label/semantic-01 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33762 - "GET /api/label/sku-01 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33774 - "POST /api/label/sku-01 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33790 - "POST /api/label/sku-01 HTTP/1.1" 400 Bad Request
+INFO:     127.0.0.1:33804 - "POST /api/label/sku-01 HTTP/1.1" 422 Unprocessable Entity
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [187509]
+INFO:     Started server process [189993]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8770 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58642 - "GET /label HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58650 - "GET /label HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58662 - "GET /api/label/queries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:38100 - "GET /api/label/queries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53170 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54146 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54146 - "GET /label HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54146 - "GET /api/label/queries HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54134 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54146 - "GET /api/label/sku-01 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:36926 - "GET /api/label/queries HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [189993]
+INFO:     Started server process [192865]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8770 (Press CTRL+C to quit)
+INFO:     127.0.0.1:42154 - "GET /check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42158 - "GET /check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42166 - "GET /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54656 - "GET /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54672 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:54882 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35986 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35990 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35990 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39758 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35084 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35088 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35092 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33698 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:35106 - "POST /api/check HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60408 - "GET / HTTP/1.1" 307 Temporary Redirect
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [192865]

@@ -1,0 +1,205 @@
+"""Запуск продукта одной командой: API-сервер + Telegram-бот (+ HTTPS-туннель для Mini App).
+
+    python -X utf8 tools/run_all.py                 # сервер и бот
+    python -X utf8 tools/run_all.py --tunnel        # + https-туннель localhost.run, адрес Mini App подставится сам
+    python -X utf8 tools/run_all.py --tunnel cloudflare   # туннель cloudflared (в России Cloudflare замедляется)
+    python -X utf8 tools/run_all.py --no-bot        # только сервер (веб-демо и Mini App в браузере)
+
+Настройки берутся из файла .env в корне проекта (образец — .env.example).
+Mini App открывается в Telegram только по https; для показа с ноутбука нужен туннель
+(cloudflared: https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/),
+на постоянном сервере — свой домен с сертификатом.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import re
+import shutil
+import signal
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def load_env() -> None:
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(ROOT / ".env")
+    except ImportError:
+        pass
+
+
+def wait_http(url: str, timeout: float = 300) -> bool:
+    t = time.time()
+    while time.time() - t < timeout:
+        try:
+            urllib.request.urlopen(url, timeout=5)
+            return True
+        except Exception:      # noqa: BLE001 — ждём, пока сервер поднимется
+            time.sleep(2)
+    return False
+
+
+def start_serveo(port: int) -> tuple[subprocess.Popen, str]:
+    """Туннель serveo.net через ssh. С зарегистрированным ключом и SF_SERVEO_NAME адрес постоянный:
+    https://<имя>.serveo.net (регистрация ключа — один раз, через Google/GitHub на console.serveo.net)."""
+    name = os.environ.get("SF_SERVEO_NAME", "").strip()
+    remote = f"{name}:80:127.0.0.1:{port}" if name else f"80:127.0.0.1:{port}"
+    p = subprocess.Popen(["ssh", "-o", "StrictHostKeyChecking=accept-new", "-o", "ServerAliveInterval=20",
+                          "-o", "ExitOnForwardFailure=yes", "-R", remote, "serveo.net"],
+                         stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                         text=True, encoding="utf-8", errors="replace")
+    t = time.time()
+    while time.time() - t < 40:
+        line = p.stdout.readline()
+        if "register your SSH public key" in (line or ""):
+            print("serveo: имя не закреплено — ключ не зарегистрирован, беру случайный адрес", flush=True)
+        m = re.search(r"https://[a-z0-9.-]+\.(?:serveo\.net|serveousercontent\.com)", line or "", re.I)
+        if m:
+            return p, m.group(0)
+    p.kill()
+    raise SystemExit("Туннель serveo не поднялся")
+
+
+def start_lhr(port: int) -> tuple[subprocess.Popen, str]:
+    """Туннель localhost.run через ssh (не Cloudflare: соединения с Cloudflare в России замедляются)."""
+    p = subprocess.Popen(["ssh", "-o", "StrictHostKeyChecking=accept-new", "-o", "ServerAliveInterval=30",
+                          "-o", "ExitOnForwardFailure=yes", "-R", f"80:127.0.0.1:{port}", "nokey@localhost.run", "--", "--output", "json"],
+                         stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                         text=True, encoding="utf-8", errors="replace")
+    t = time.time()
+    while time.time() - t < 60:
+        line = p.stdout.readline()
+        m = re.search(r"https://[a-z0-9.-]+\.lhr\.life", line or "")
+        if m:
+            return p, m.group(0)
+    p.kill()
+    raise SystemExit("Туннель localhost.run не поднялся за минуту")
+
+
+def start_tunnel(port: int) -> tuple[subprocess.Popen, str]:
+    exe = shutil.which("cloudflared") or str(ROOT / "tools" / ("cloudflared.exe" if os.name == "nt" else "cloudflared"))
+    if not Path(exe).exists() and not shutil.which(exe):
+        raise SystemExit("Не найден cloudflared: скачайте его и положите в tools/ или в PATH")
+    p = subprocess.Popen([exe, "tunnel", "--no-autoupdate", "--url", f"http://127.0.0.1:{port}"],
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+    t = time.time()
+    while time.time() - t < 60:
+        line = p.stdout.readline()
+        m = re.search(r"https://[a-z0-9-]+\.trycloudflare\.com", line or "")
+        if m:
+            return p, m.group(0)
+    p.kill()
+    raise SystemExit("Туннель не поднялся за минуту")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="Сервер SearchFast + Telegram-бот")
+    ap.add_argument("--port", type=int, default=8771)
+    ap.add_argument("--tunnel", nargs="?", const="auto", choices=["auto", "serveo", "lhr", "cloudflare"],
+                    help="https-туннель для Mini App: auto (serveo, при сбое localhost.run), serveo, lhr или cloudflare")
+    ap.add_argument("--no-bot", action="store_true")
+    args = ap.parse_args()
+    load_env()
+    env = {**os.environ, "PYTHONUTF8": "1", "SF_DEMO_WARMUP": "1",
+           "HF_HOME": os.environ.get("HF_HOME", str(ROOT / "data" / "models"))}
+    server: subprocess.Popen | None = None
+    tunnel: subprocess.Popen | None = None
+    bot: subprocess.Popen | None = None
+
+    def log(msg: str) -> None:
+        print(time.strftime("%H:%M:%S"), msg, flush=True)
+
+    def up_tunnel() -> None:
+        nonlocal tunnel
+        for attempt in range(1, 6):
+            try:
+                kind = args.tunnel
+                if kind == "auto":                     # чередуем: serveo, при сбое — localhost.run
+                    kind = "serveo" if attempt % 2 else "lhr"
+                starter = {"serveo": start_serveo, "lhr": start_lhr, "cloudflare": start_tunnel}[kind]
+                tunnel, url = starter(args.port)
+                env["SF_WEBAPP_URL"] = url + "/app"
+                log(f"Mini App: {env['SF_WEBAPP_URL']}")
+                return
+            except SystemExit as e:
+                log(f"туннель: {e}; попытка {attempt} из 5")
+                time.sleep(10 * attempt)
+        raise SystemExit("Туннель не поднимается — проверьте интернет")
+
+    def up_bot() -> None:
+        nonlocal bot
+        bot = subprocess.Popen([sys.executable, "-X", "utf8", "-m", "searchfast.bot.main"], cwd=ROOT, env=env)
+        log("бот запущен")
+
+    def stop(p: subprocess.Popen | None) -> None:
+        if p is None or p.poll() is not None:
+            return
+        p.send_signal(signal.SIGINT) if os.name != "nt" else p.terminate()
+        try:
+            p.wait(10)
+        except subprocess.TimeoutExpired:
+            p.kill()
+
+    def tunnel_alive() -> bool:
+        try:
+            urllib.request.urlopen(env["SF_WEBAPP_URL"].rsplit("/app", 1)[0] + "/api/status", timeout=20)
+            return True
+        except Exception:      # noqa: BLE001
+            return False
+
+    try:
+        server = subprocess.Popen([sys.executable, "-X", "utf8", "-m", "uvicorn", "searchfast.web:app",
+                                   "--host", "127.0.0.1", "--port", str(args.port)], cwd=ROOT, env=env)
+        log(f"Сервер: http://127.0.0.1:{args.port}/app — загружаю модели и индекс (до минуты)…")
+        if not wait_http(f"http://127.0.0.1:{args.port}/api/status"):
+            raise SystemExit("Сервер не ответил за 5 минут")
+        log(f"Сервер готов. Описание API: http://127.0.0.1:{args.port}/docs")
+        if args.tunnel:
+            up_tunnel()
+        if not args.no_bot:
+            if not env.get("SF_BOT_TOKEN"):
+                raise SystemExit("Нет SF_BOT_TOKEN в .env — бот не запущен (сервер можно запустить с --no-bot)")
+            env["SF_API_URL"] = f"http://127.0.0.1:{args.port}"
+            up_bot()
+        log("Работаю. Остановка — Ctrl+C. Упавший туннель или бот перезапускаются сами.")
+        # надзор: бесплатный туннель время от времени обрывается — поднимаем новый и
+        # перезапускаем бота, чтобы кнопка «Каталог» вела на новый адрес
+        misses, last_check = 0, time.time()
+        while True:
+            time.sleep(2)
+            if server.poll() is not None:
+                log("сервер остановился — выхожу")
+                return 1
+            if args.tunnel:
+                dead = tunnel.poll() is not None
+                if not dead and time.time() - last_check > 60:
+                    last_check = time.time()
+                    misses = 0 if tunnel_alive() else misses + 1
+                    dead = misses >= 3
+                if dead:
+                    log("туннель оборвался — поднимаю новый")
+                    stop(tunnel)
+                    misses = 0
+                    up_tunnel()
+                    if bot is not None:
+                        stop(bot)
+                        up_bot()
+            if bot is not None and bot.poll() is not None:
+                log("бот остановился — перезапускаю через 5 с")
+                time.sleep(5)
+                up_bot()
+    except KeyboardInterrupt:
+        return 0
+    finally:
+        for p in (bot, tunnel, server):
+            stop(p)
+
+if __name__ == "__main__":
+    raise SystemExit(main())

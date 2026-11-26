@@ -1,0 +1,473 @@
+{
+ "annotator": "ai-analog-annotator-3",
+ "labels": {
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD80EFPX": {
+   "l": "yes",
+   "r": "NAS-диск 8 ТБ SATA 3.5, для десктопа подходит"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD10EZEX": {
+   "l": "no",
+   "r": "1 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WUH722424ALE604": {
+   "l": "yes",
+   "r": "серверный 24 ТБ SATA 3.5"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST8000VE001": {
+   "l": "yes",
+   "r": "8 ТБ SATA 3.5, не хуже"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST8000VX009": {
+   "l": "yes",
+   "r": "8 ТБ SATA, серия для видеонаблюдения"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD122PURP": {
+   "l": "yes",
+   "r": "12 ТБ SATA, серия для видеонаблюдения"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD40EZZX": {
+   "l": "yes",
+   "r": "тот же класс WD Blue 4 ТБ"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD11PURZ": {
+   "l": "no",
+   "r": "1 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:ST2000DM005||sku:КСК / KSKSHOP:store:ksk-network:24d8148dd87c25df18a0:offer": {
+   "l": "no",
+   "r": "2 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD141PURP": {
+   "l": "yes",
+   "r": "14 ТБ SATA, серия для видеонаблюдения"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST8000DM004": {
+   "l": "yes",
+   "r": "8 ТБ SATA десктопный"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WD6004FRYZ": {
+   "l": "yes",
+   "r": "серверный 6 ТБ SATA"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST4000NT001": {
+   "l": "yes",
+   "r": "NAS 4 ТБ SATA, не хуже"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST10000VN000": {
+   "l": "yes",
+   "r": "NAS 10 ТБ SATA"
+  },
+  "mpn:western digital:ST2000DM005||mpn:toshiba:HDWL120UZSVAHDKGB84ZKA01T": {
+   "l": "no",
+   "r": "2.5 дюйма и 2 ТБ"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST1000VM002": {
+   "l": "no",
+   "r": "1 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST12000NM000J": {
+   "l": "yes",
+   "r": "серверный 12 ТБ SATA"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST20000VE002": {
+   "l": "yes",
+   "r": "20 ТБ SATA для видеонаблюдения"
+  },
+  "mpn:western digital:ST2000DM005||mpn:western digital:WUS721212BLE6L4": {
+   "l": "yes",
+   "r": "серверный 12 ТБ SATA"
+  },
+  "mpn:western digital:ST2000DM005||mpn:seagate:ST12000NM0027": {
+   "l": "no",
+   "r": "интерфейс SAS вместо SATA"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST16000VE004": {
+   "l": "yes",
+   "r": "16 ТБ SATA 3.5, не хуже"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST6000VX009": {
+   "l": "yes",
+   "r": "6 ТБ SATA, видеонаблюдение 24/7"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST1000VX013": {
+   "l": "no",
+   "r": "1 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD20EARZ": {
+   "l": "no",
+   "r": "2 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST2000VX017": {
+   "l": "no",
+   "r": "2 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD181PURP": {
+   "l": "yes",
+   "r": "18 ТБ SATA, видеонаблюдение"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST20000VE003": {
+   "l": "yes",
+   "r": "20 ТБ SATA, видеонаблюдение"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST16000NM000J": {
+   "l": "yes",
+   "r": "16 ТБ SATA, серверный Exos"
+  },
+  "mpn:western digital:WD40EZZX||sku:КСК / KSKSHOP:store:ksk-network:aff1abe6a2f22b536910:offer": {
+   "l": "no",
+   "r": "2 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD221PURP": {
+   "l": "yes",
+   "r": "22 ТБ SATA, видеонаблюдение"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD60EFPX": {
+   "l": "yes",
+   "r": "NAS 6 ТБ SATA"
+  },
+  "mpn:western digital:WD40EZZX||sku:КСК / KSKSHOP:store:ksk-network:f5650f209420562f4dc9:offer": {
+   "l": "yes",
+   "r": "NAS 4 ТБ SATA, ёмкость та же"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST4000NM000A": {
+   "l": "yes",
+   "r": "серверный 4 ТБ SATA"
+  },
+  "mpn:western digital:WD40EZZX||sku:КСК / KSKSHOP:store:ksk-network:91b4235d74845cb52b47:offer": {
+   "l": "yes",
+   "r": "8 ТБ SATA, видеонаблюдение"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD161KFGX": {
+   "l": "yes",
+   "r": "NAS 16 ТБ SATA"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:HC550": {
+   "l": "no",
+   "r": "интерфейс SAS вместо SATA"
+  },
+  "mpn:western digital:WD40EZZX||mpn:western digital:WD10EZEX": {
+   "l": "no",
+   "r": "1 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST10000VE001": {
+   "l": "yes",
+   "r": "10 ТБ SATA, не хуже"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST1000DM014": {
+   "l": "no",
+   "r": "1 ТБ меньше 4 ТБ"
+  },
+  "mpn:western digital:WD40EZZX||mpn:seagate:ST4000VX015": {
+   "l": "yes",
+   "r": "4 ТБ SATA, видеонаблюдение"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:4b3a6b54d34230c5479c:offer": {
+   "l": "yes",
+   "r": "медь, кат.5e, внутренний"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:itk:LC3C5E04129": {
+   "l": "unclear",
+   "r": "материал жил не указан"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:90250d98dfd4c9d7a3e2:offer": {
+   "l": "partial",
+   "r": "медь кат.6 экран, но наружный PE внутри нежелателен"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КомТек:store:komtek-network:eb1e62c7f6583565ee35:offer": {
+   "l": "yes",
+   "r": "медь, кат.5e, внутренний"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:exegate:EX301067RUS": {
+   "l": "partial",
+   "r": "медь кат.5e, наружный с тросом, внутри избыточен"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:neomax:NM11011": {
+   "l": "yes",
+   "r": "медь, кат.5e, LSZH"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:624630937acfb4b11763:offer": {
+   "l": "no",
+   "r": "CCA вместо меди"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:794943bef80eeb506799:offer": {
+   "l": "no",
+   "r": "CCA вместо меди"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:exegate:EX281815RUS": {
+   "l": "yes",
+   "r": "медь, кат.5e, внутренний"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:8135e0d94ce7a4d8a3fe:offer": {
+   "l": "unclear",
+   "r": "наружный FTP, материал жил не указан"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:abcd0983e41663fa68cb:offer": {
+   "l": "yes",
+   "r": "медь кат.5e, жила 0.47 мм"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||mpn:rexant:010152R": {
+   "l": "yes",
+   "r": "медь кат.5e, экран не мешает"
+  },
+  "sku:КомТек:store:komtek-network:e4dd35c013da82b61099:offer||sku:КСК / KSKSHOP:store:ksk-network:9115d52bc8ba4bce92ef:offer": {
+   "l": "no",
+   "r": "CCA вместо меди"
+  },
+  "mpn:netis:P110GH||sku:КСК / KSKSHOP:store:ksk-network:ee8d9e8fb43da8fc01fa:offer": {
+   "l": "partial",
+   "r": "больше портов и PoE+, но стоечный"
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSG1016PE": {
+   "l": "partial",
+   "r": "8 PoE+ гигабит, нет SFP, бюджет неясен"
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSG3452XP": {
+   "l": "partial",
+   "r": "48 PoE+ и SFP+, но стоечный"
+  },
+  "mpn:netis:P110GH||sku:КСК / KSKSHOP:store:ksk-network:7a61e8cbbd2698dad707:offer": {
+   "l": "no",
+   "r": "9 портов меньше 10, нет SFP"
+  },
+  "mpn:netis:P110GH||sku:КСК / KSKSHOP:store:ksk-network:b0665bb10fb10b0b278e:offer": {
+   "l": "partial",
+   "r": "16 PoE+ и 2 GE, стоечный, нет SFP"
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS313030TSA1A": {
+   "l": "no",
+   "r": "нет PoE"
+  },
+  "mpn:netis:P110GH||mpn:tenda:TEF1126P24250W": {
+   "l": "partial",
+   "r": "24 PoE и uplink, но стоечный"
+  },
+  "mpn:netis:P110GH||mpn:tenda:TEG1016M": {
+   "l": "no",
+   "r": "нет PoE"
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS121028MPF3A": {
+   "l": "partial",
+   "r": "24 PoE и SFP, но стоечный"
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS110005PDV2": {
+   "l": "no",
+   "r": "всего 5 портов"
+  },
+  "mpn:netis:P110GH||mpn:osnovo:SW72402L2": {
+   "l": "unclear",
+   "r": "наличие PoE не указано"
+  },
+  "mpn:netis:P110GH||mpn:tp-link:RJ45SFP": {
+   "l": "partial",
+   "r": "24 PoE+ и combo SFP, стоечный"
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSL1218MP": {
+   "l": "partial",
+   "r": "16 PoE+ и uplink, стоечный"
+  },
+  "mpn:netis:P110GH||mpn:tp-link:TLSG1048": {
+   "l": "no",
+   "r": "нет PoE"
+  },
+  "mpn:netis:P110GH||mpn:cudy:GS105P": {
+   "l": "no",
+   "r": "всего 5 портов"
+  },
+  "mpn:netis:P110GH||mpn:d-link:DGS110026MPV2A3A": {
+   "l": "partial",
+   "r": "24 PoE 370 Вт, стоечный"
+  },
+  "mpn:netis:P110GH||mpn:netis:P110GC": {
+   "l": "partial",
+   "r": "аналог серии, но без SFP-порта"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:2812MM": {
+   "l": "yes",
+   "r": "4 Мп вариофокал 2.8-12, уличная, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hikvision:DS2CD2T83G24I": {
+   "l": "yes",
+   "r": "8 Мп 2.8 мм, уличная, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:IPCT020": {
+   "l": "yes",
+   "r": "2 Мп 2.8 мм, IP67, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:f61f1a2eca15249b74ad:offer": {
+   "l": "no",
+   "r": "внутренняя Wi-Fi камера"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:e8162227f5d5761682b4:offer": {
+   "l": "yes",
+   "r": "8 Мп 2.8 мм, уличная, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:5dc7ef39ec21e890e5fd:offer": {
+   "l": "yes",
+   "r": "8 Мп 2.8 мм, уличная турель, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:7b7a1405d5293c4edc23:offer": {
+   "l": "partial",
+   "r": "объектив 3.6 мм вместо 2.8"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:209dfd32113a01755df0:offer": {
+   "l": "yes",
+   "r": "2 Мп 2.8 мм, турель, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSN211": {
+   "l": "no",
+   "r": "1.3 Мп ниже 2 Мп"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:9ab4fc0cbcf4617cdd41:offer": {
+   "l": "yes",
+   "r": "4 Мп 2.8 мм, уличная, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||sku:КомТек:store:komtek-network:5271db86ef8ec58494db:offer": {
+   "l": "no",
+   "r": "внутренняя Wi-Fi камера"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hikvision:DS2CD2043G2IU": {
+   "l": "partial",
+   "r": "объектив 4 мм вместо 2.8"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:28MM": {
+   "l": "yes",
+   "r": "8 Мп 2.8 мм купол, PoE"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSN201": {
+   "l": "no",
+   "r": "1.3 Мп ниже 2 Мп"
+  },
+  "mpn:hikvision:DS2CD2123G2IS||mpn:hiwatch:DSI214": {
+   "l": "no",
+   "r": "внутренняя камера, оригинал уличный"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH216UAF": {
+   "l": "no",
+   "r": "гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:dahua:DHINVR41084KS3": {
+   "l": "no",
+   "r": "8 каналов меньше 16"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSN208P": {
+   "l": "no",
+   "r": "8 каналов меньше 16"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH116GA": {
+   "l": "no",
+   "r": "гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH208QA": {
+   "l": "no",
+   "r": "гибридный DVR, 8 каналов"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH208UAF": {
+   "l": "no",
+   "r": "гибридный DVR, 8 каналов"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH104GA": {
+   "l": "no",
+   "r": "гибридный DVR, 4 канала"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSH216QA": {
+   "l": "no",
+   "r": "гибридный DVR вместо NVR"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:dahua:DHINVR1108HSS3H": {
+   "l": "no",
+   "r": "8 каналов меньше 16"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hiwatch:DSN204": {
+   "l": "no",
+   "r": "4 канала меньше 16"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:hikvision:DS7716NXIK416P": {
+   "l": "yes",
+   "r": "NVR 16 каналов, 4 HDD, PoE"
+  },
+  "mpn:dahua:DHINVR41164KS3||mpn:dahua:DHINVR21084KS3": {
+   "l": "no",
+   "r": "8 каналов меньше 16"
+  },
+  "mpn:origo:OS1108A1A||mpn:mercusys:MS105GP": {
+   "l": "no",
+   "r": "5 портов меньше 8"
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG1016": {
+   "l": "partial",
+   "r": "16 гигабитных, но стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG2210P": {
+   "l": "yes",
+   "r": "10 гигабитных портов, настольный"
+  },
+  "mpn:origo:OS1108A1A||sku:КомТек:store:komtek-network:3b1d9f6a165ec64564d1:offer": {
+   "l": "yes",
+   "r": "8 портов 100 Мбит, неуправляемый"
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS313030TSA1A": {
+   "l": "partial",
+   "r": "больше и быстрее, но стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS121052MPMEB2A": {
+   "l": "partial",
+   "r": "52 порта, но стоечный"
+  },
+  "mpn:origo:OS1108A1A||sku:КСК / KSKSHOP:store:ksk-network:a23f56fec4fcb5dd9b32:offer": {
+   "l": "no",
+   "r": "5 портов меньше 8"
+  },
+  "mpn:origo:OS1108A1A||mpn:cudy:GS108D": {
+   "l": "yes",
+   "r": "8 гигабитных, настольный"
+  },
+  "mpn:origo:OS1108A1A||mpn:mercusys:MS108": {
+   "l": "yes",
+   "r": "8 портов 100 Мбит"
+  },
+  "mpn:origo:OS1108A1A||mpn:cudy:GS1024": {
+   "l": "partial",
+   "r": "24 гигабитных, стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG3452X": {
+   "l": "partial",
+   "r": "48 гигабитных, стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:mercusys:MS106LP": {
+   "l": "no",
+   "r": "6 портов меньше 8"
+  },
+  "mpn:origo:OS1108A1A||mpn:osnovo:SW8050D": {
+   "l": "no",
+   "r": "5 портов меньше 8"
+  },
+  "mpn:origo:OS1108A1A||mpn:tp-link:TLSG1218MPE": {
+   "l": "partial",
+   "r": "18 гигабитных, стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:cudy:FS1010PG": {
+   "l": "yes",
+   "r": "10 портов, настольный"
+  },
+  "mpn:origo:OS1108A1A||mpn:ip-com:G1124P24250W": {
+   "l": "partial",
+   "r": "24 гигабитных, стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:tenda:TEG1016M": {
+   "l": "partial",
+   "r": "16 гигабитных, стоечный"
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS110018PV2A3A": {
+   "l": "partial",
+   "r": "18 гигабитных, стоечный"
+  },
+  "mpn:origo:OS1108A1A||sku:КСК / KSKSHOP:store:ksk-network:20820bf2d3a7b3a11fd4:offer": {
+   "l": "yes",
+   "r": "8 GE + 2 SFP, настольный"
+  },
+  "mpn:origo:OS1108A1A||mpn:d-link:DGS110010MPPV2A3A": {
+   "l": "yes",
+   "r": "8 GE + 2 SFP, настольный"
+  }
+ }
+}
