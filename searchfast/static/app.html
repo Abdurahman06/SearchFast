@@ -61,6 +61,8 @@ h2{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 .cat:active{transform:scale(.98)}
 .cat img{display:block;width:100%;height:100%;object-fit:cover}
 .cat .c{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:600;color:#fff;background:rgba(8,12,40,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px 10px}
+.cat.v2{aspect-ratio:731/312}
+.cat.v2 .c{left:23.5%;right:auto;bottom:9%;font-size:12.5px;padding:5px 12px;background:rgba(10,16,52,.72)}
 @media (prefers-reduced-motion:reduce){.cat{transition:none}}
 .more{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .mcat{display:flex;gap:10px;align-items:center;text-align:left;background:var(--surface);border-radius:14px;padding:10px;box-shadow:var(--shadow);border:1px solid transparent;min-width:0}
@@ -251,14 +253,14 @@ const CAT = [
   ["Кабель витая пара", "cable", "Витая пара", "кабель витая пара"],
   ["Оптический модуль SFP", "sfp", "SFP-модули", "sfp модуль"],
 ];
-// новые категории: пока без заставок — карточки с иллюстрацией
+// новые категории: заставки со значком слева; число товаров — на месте плашки рядом со значком
 const CAT_MORE = [
-  ["Wi-Fi роутер / точка доступа", "wifi", "Wi-Fi роутеры и точки доступа", "wi-fi роутер"],
-  ["Аналоговая камера (AHD/TVI/CVI)", "camera", "Аналоговые камеры AHD/TVI/CVI", "аналоговая камера ahd"],
-  ["Аналоговый / гибридный видеорегистратор", "nvr", "Гибридные регистраторы", "гибридный видеорегистратор"],
-  ["PoE-инжектор / сплиттер / удлинитель", "poe", "PoE-инжекторы и удлинители", "poe инжектор"],
-  ["Медиаконвертер", "mc", "Медиаконвертеры", "медиаконвертер"],
-  ["Блок питания", "psu", "Блоки питания", "блок питания 12в"],
+  ["Wi-Fi роутер / точка доступа", "wifi", "Wi-Fi роутеры и точки доступа", "wi-fi роутер", "wifi"],
+  ["Аналоговая камера (AHD/TVI/CVI)", "camera", "Аналоговые камеры AHD/TVI/CVI", "аналоговая камера ahd", "analog"],
+  ["Аналоговый / гибридный видеорегистратор", "nvr", "Гибридные регистраторы", "гибридный видеорегистратор", "dvr"],
+  ["PoE-инжектор / сплиттер / удлинитель", "poe", "PoE-инжекторы и удлинители", "poe инжектор", "poe"],
+  ["Медиаконвертер", "mc", "Медиаконвертеры", "медиаконвертер", "mc"],
+  ["Блок питания", "psu", "Блоки питания", "блок питания 12в", "psu"],
 ];
 const art = (catRu, w = 56, h = 38) => S(w, h, ART[([...CAT, ...CAT_MORE].find(c => c[0] === catRu) || [])[1] || "generic"]);
 
@@ -395,8 +397,8 @@ function drawHome() {
   const counts = status ? status.categories : {};
   $("#res").innerHTML = `<h2>Категории</h2><div class="cats">${CAT.map(([ru, k, label, query]) =>
       `<button class="cat" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${k}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
-    <h2>Ещё категории</h2><div class="more">${CAT_MORE.map(([ru, k, label, query]) =>
-      `<button class="mcat" data-q="${esc(query)}"><span class="thumb">${S(48, 32, ART[k])}</span><span><b>${label}</b><span class="c2">${counts[ru] ? counts[ru] + " в каталоге" : "скоро"}</span></span></button>`).join("")}</div>
+    <h2>Ещё категории</h2><div class="cats">${CAT_MORE.map(([ru, k, label, query, banner]) =>
+      `<button class="cat v2" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${banner}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
     <h2>Можно спросить так</h2><div class="ex">${["TL-SG1008P", "коммутатор 8 портов poe", "диск для видеонаблюдения 4 тб", "оптика на 20 км", "камера 4 мп уличная"]
       .map(x => `<button data-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
     <p class="small muted" style="margin-top:22px">Найдём товар по артикулу или описанию задачи, подберём совместимую замену и сравним варианты по цене и характеристикам.</p>`;
