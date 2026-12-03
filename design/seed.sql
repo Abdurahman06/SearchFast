@@ -1,6 +1,7 @@
 -- =====================================================================
 -- SearchFast v2 — справочники. ФАЙЛ СГЕНЕРИРОВАН tools/gen_seed.py
 -- из searchfast/dictionary.py — правьте словарь, а не этот файл.
+-- Идемпотентен: применяется и к новой базе, и к работающей (новые категории без потери товаров).
 -- =====================================================================
 
 BEGIN;
@@ -16,17 +17,22 @@ INSERT INTO unit (code, name_ru, dimension, to_base, is_base, aliases) VALUES
     ('cm', 'см', 'length', 0.01, false, ARRAY['см', 'cm']::text[]),
     ('m', 'м', 'length', 1.0, true, ARRAY['м', 'm', 'метр', 'метров', 'метра']::text[]),
     ('km', 'км', 'length', 1000.0, false, ARRAY['км', 'km']::text[]),
-    ('gb', 'ГБ', 'capacity', 1.0, true, ARRAY['гб', 'gb', 'гбайт']::text[]),
-    ('tb', 'ТБ', 'capacity', 1000.0, false, ARRAY['тб', 'tb', 'тбайт']::text[]),
+    ('gb', 'ГБ', 'capacity', 1.0, true, ARRAY['гб', 'gb', 'гбайт', 'гигабайт', 'гигабайта', 'гигабайтов']::text[]),
+    ('tb', 'ТБ', 'capacity', 1000.0, false, ARRAY['тб', 'tb', 'тбайт', 'терабайт', 'терабайта', 'терабайтов']::text[]),
     ('mp', 'Мп', 'resolution', 1.0, true, ARRAY['мп', 'mp', 'мпикс', 'мегапикс', 'mpx']::text[]),
     ('h', 'ч', 'time', 1.0, true, ARRAY['ч', 'h', 'час', 'часов']::text[]),
-    ('rpm', 'об/мин', 'rotation', 1.0, true, ARRAY['об/мин', 'rpm']::text[]);
+    ('rpm', 'об/мин', 'rotation', 1.0, true, ARRAY['об/мин', 'rpm']::text[]),
+    ('a', 'А', 'current', 1.0, true, ARRAY['а', 'a', 'ампер', 'амп']::text[])
+ON CONFLICT (code) DO UPDATE SET name_ru = EXCLUDED.name_ru, dimension = EXCLUDED.dimension,
+    to_base = EXCLUDED.to_base, is_base = EXCLUDED.is_base, aliases = EXCLUDED.aliases;
 
 INSERT INTO category (code, name_ru) VALUES
     ('net', 'Сетевое оборудование'),
     ('cctv', 'Видеонаблюдение'),
     ('storage', 'Накопители'),
-    ('cable', 'Кабельная продукция');
+    ('cable', 'Кабельная продукция'),
+    ('power', 'Электропитание')
+ON CONFLICT (code) DO UPDATE SET name_ru = EXCLUDED.name_ru;
 
 INSERT INTO category (parent_id, code, name_ru)
 SELECT p.id, v.code, v.name_ru FROM (VALUES
@@ -35,9 +41,16 @@ SELECT p.id, v.code, v.name_ru FROM (VALUES
     ('cctv', 'cctv.ip_camera', 'IP-камера'),
     ('cctv', 'cctv.nvr', 'Сетевой видеорегистратор'),
     ('storage', 'storage.hdd', 'Жёсткий диск'),
-    ('cable', 'cable.twisted_pair', 'Кабель витая пара')
+    ('cable', 'cable.twisted_pair', 'Кабель витая пара'),
+    ('net', 'net.wifi', 'Wi-Fi роутер / точка доступа'),
+    ('net', 'net.poe', 'PoE-инжектор / сплиттер / удлинитель'),
+    ('net', 'net.media_converter', 'Медиаконвертер'),
+    ('cctv', 'cctv.analog_camera', 'Аналоговая камера (AHD/TVI/CVI)'),
+    ('cctv', 'cctv.dvr', 'Аналоговый / гибридный видеорегистратор'),
+    ('power', 'power.psu', 'Блок питания')
 ) AS v(parent, code, name_ru)
-JOIN category p ON p.code = v.parent;
+JOIN category p ON p.code = v.parent
+ON CONFLICT (code) DO UPDATE SET parent_id = EXCLUDED.parent_id, name_ru = EXCLUDED.name_ru;
 
 INSERT INTO attribute (code, name_ru, data_type, dimension, display_unit, is_multi, min_value, max_value, description) VALUES
     ('ports_rj45', 'Порты RJ-45', 'integer', NULL, NULL, false, 0, 96, 'Общее число медных портов RJ-45, включая uplink'),
@@ -82,7 +95,22 @@ INSERT INTO attribute (code, name_ru, data_type, dimension, display_unit, is_mul
     ('cable_cat', 'Категория кабеля', 'enum', NULL, NULL, false, NULL, NULL, 'Категория витой пары'),
     ('conductor', 'Материал жилы', 'enum', NULL, NULL, false, NULL, NULL, 'Медь или омеднённый алюминий (CCA)'),
     ('shielding', 'Экранирование', 'enum', NULL, NULL, false, NULL, NULL, 'UTP, FTP, SFTP'),
-    ('pack_length', 'Длина в упаковке', 'number', 'length', 'm', false, 1, 1000, 'Длина бухты или катушки');
+    ('pack_length', 'Длина в упаковке', 'number', 'length', 'm', false, 1, 1000, 'Длина бухты или катушки'),
+    ('wifi_role', 'Тип устройства Wi-Fi', 'enum', NULL, NULL, false, NULL, NULL, 'Роутер, точка доступа, mesh-система или беспроводной мост'),
+    ('wifi_standard', 'Стандарт Wi-Fi', 'enum', NULL, NULL, false, NULL, NULL, 'Поколение Wi-Fi: 4 (802.11n), 5 (ac), 6 (ax), 6E, 7 (be)'),
+    ('wifi_speed', 'Скорость Wi-Fi (суммарная)', 'number', 'bitrate', 'mbps', false, 100, 50000, 'Суммарная канальная скорость по всем диапазонам (AX3000 = 3000 Мбит/с)'),
+    ('wifi_bands', 'Диапазоны Wi-Fi', 'enum', NULL, NULL, true, NULL, NULL, '2,4 / 5 / 6 ГГц'),
+    ('lte_modem', 'Встроенный 4G/LTE-модем', 'boolean', NULL, NULL, false, NULL, NULL, 'Слот SIM-карты и модем мобильной сети'),
+    ('poe_powered', 'Питание по PoE', 'boolean', NULL, NULL, false, NULL, NULL, 'Устройство получает питание по витой паре (PoE)'),
+    ('analog_format', 'Аналоговые форматы', 'enum', NULL, NULL, true, NULL, NULL, 'Форматы видеосигнала по коаксиалу: AHD, HD-TVI, HD-CVI, CVBS'),
+    ('poe_device', 'Тип PoE-устройства', 'enum', NULL, NULL, false, NULL, NULL, 'Инжектор (добавляет питание), сплиттер (отделяет питание), удлинитель'),
+    ('poe_out_power', 'Мощность PoE на порт', 'number', 'power', 'w', false, 1, 120, 'Максимальная мощность, отдаваемая в один порт'),
+    ('output_current', 'Выходной ток', 'number', 'current', 'a', false, 0.1, 100, 'Максимальный ток нагрузки блока питания'),
+    ('psu_outputs', 'Число выходов', 'integer', NULL, NULL, false, 1, 32, 'Число каналов (выходов) питания'),
+    ('psu_battery', 'Резервное питание (АКБ)', 'boolean', NULL, NULL, false, NULL, NULL, 'Блок рассчитан на аккумулятор: питание при отключении сети')
+ON CONFLICT (code) DO UPDATE SET name_ru = EXCLUDED.name_ru, data_type = EXCLUDED.data_type,
+    dimension = EXCLUDED.dimension, display_unit = EXCLUDED.display_unit, is_multi = EXCLUDED.is_multi,
+    min_value = EXCLUDED.min_value, max_value = EXCLUDED.max_value, description = EXCLUDED.description;
 
 INSERT INTO attribute_enum_value (attribute_id, code, label_ru, synonyms, ord)
 SELECT a.id, v.code, v.label_ru, v.synonyms, v.ord FROM (VALUES
@@ -107,6 +135,7 @@ SELECT a.id, v.code, v.label_ru, v.synonyms, v.ord FROM (VALUES
     ('connector', 'lc', 'LC', ARRAY['lc', 'duplex lc', 'lc duplex', 'lc/upc']::text[], NULL::int),
     ('connector', 'sc', 'SC', ARRAY['sc', 'sc/upc']::text[], NULL::int),
     ('connector', 'rj45', 'RJ-45', ARRAY['rj45', 'rj-45']::text[], NULL::int),
+    ('connector', 'sfp_slot', 'Слот SFP', ARRAY['слот sfp', 'sfp слот', 'sfp-слот', 'sfp slot']::text[], NULL::int),
     ('temp_range', 'commercial', 'Коммерческий 0…+70 °C', ARRAY['commercial', 'коммерческий']::text[], 0::int),
     ('temp_range', 'industrial', 'Промышленный −40…+85 °C', ARRAY['industrial', 'промышленный', 'индустриальный']::text[], 1::int),
     ('vendor_coding', 'generic', 'Универсальная (MSA)', ARRAY['generic', 'универсальный', 'msa']::text[], NULL::int),
@@ -138,9 +167,30 @@ SELECT a.id, v.code, v.label_ru, v.synonyms, v.ord FROM (VALUES
     ('conductor', 'cu', 'Медь', ARRAY['медь', 'cu', 'медный', 'copper', 'чистая медь']::text[], 2::int),
     ('shielding', 'utp', 'UTP', ARRAY['utp', 'u/utp', 'неэкранированный']::text[], 0::int),
     ('shielding', 'ftp', 'FTP', ARRAY['ftp', 'f/utp', 'экранированный']::text[], 1::int),
-    ('shielding', 'sftp', 'SFTP', ARRAY['sftp', 's/ftp']::text[], 2::int)
+    ('shielding', 'sftp', 'SFTP', ARRAY['sftp', 's/ftp']::text[], 2::int),
+    ('wifi_role', 'router', 'Роутер', ARRAY['роутер', 'маршрутизатор', 'router', 'wi-fi роутер', 'wifi роутер']::text[], NULL::int),
+    ('wifi_role', 'ap', 'Точка доступа', ARRAY['точка доступа', 'access point', 'точки доступа']::text[], NULL::int),
+    ('wifi_role', 'mesh', 'Mesh-система', ARRAY['mesh', 'mesh-система', 'меш']::text[], NULL::int),
+    ('wifi_role', 'bridge', 'Беспроводной мост', ARRAY['wi-fi мост', 'беспроводной мост', 'радиомост', 'bridge']::text[], NULL::int),
+    ('wifi_standard', 'wifi4', 'Wi-Fi 4 (802.11n)', ARRAY['802.11n', 'wi-fi 4', 'wifi 4', 'wifi4']::text[], 1::int),
+    ('wifi_standard', 'wifi5', 'Wi-Fi 5 (802.11ac)', ARRAY['802.11ac', 'wi-fi 5', 'wifi 5', 'wifi5']::text[], 2::int),
+    ('wifi_standard', 'wifi6', 'Wi-Fi 6 (802.11ax)', ARRAY['802.11ax', 'wi-fi 6', 'wifi 6', 'wifi6']::text[], 3::int),
+    ('wifi_standard', 'wifi6e', 'Wi-Fi 6E', ARRAY['wi-fi 6e', 'wifi 6e', 'wifi6e']::text[], 4::int),
+    ('wifi_standard', 'wifi7', 'Wi-Fi 7 (802.11be)', ARRAY['802.11be', 'wi-fi 7', 'wifi 7', 'wifi7']::text[], 5::int),
+    ('wifi_bands', 'band24', '2,4 ГГц', ARRAY['2.4 ггц', '2,4 ггц', '2.4ghz', '2.4 ghz', '2,4ghz', '2.4г']::text[], NULL::int),
+    ('wifi_bands', 'band5', '5 ГГц', ARRAY['5 ггц', '5ghz', '5 ghz']::text[], NULL::int),
+    ('wifi_bands', 'band6', '6 ГГц', ARRAY['6 ггц', '6ghz', '6 ghz']::text[], NULL::int),
+    ('analog_format', 'ahd', 'AHD', ARRAY['ahd']::text[], NULL::int),
+    ('analog_format', 'tvi', 'HD-TVI', ARRAY['tvi', 'hd-tvi', 'hdtvi']::text[], NULL::int),
+    ('analog_format', 'cvi', 'HD-CVI', ARRAY['cvi', 'hd-cvi', 'hdcvi']::text[], NULL::int),
+    ('analog_format', 'cvbs', 'CVBS (аналог PAL)', ARRAY['cvbs', '960h', 'pal']::text[], NULL::int),
+    ('poe_device', 'injector', 'PoE-инжектор', ARRAY['инжектор', 'injector', 'poe-инжектор']::text[], NULL::int),
+    ('poe_device', 'splitter', 'PoE-сплиттер', ARRAY['сплиттер', 'splitter', 'разветвитель питания']::text[], NULL::int),
+    ('poe_device', 'extender', 'PoE-удлинитель', ARRAY['удлинитель', 'extender', 'экстендер', 'репитер', 'повторитель']::text[], NULL::int)
 ) AS v(attr, code, label_ru, synonyms, ord)
-JOIN attribute a ON a.code = v.attr;
+JOIN attribute a ON a.code = v.attr
+ON CONFLICT (attribute_id, code) DO UPDATE SET label_ru = EXCLUDED.label_ru, synonyms = EXCLUDED.synonyms,
+    ord = EXCLUDED.ord;
 
 INSERT INTO category_attribute (category_id, attribute_id, is_required, criterion, default_weight,
                                 is_critical, compat_rule, applies_if, absent_means)
@@ -192,9 +242,52 @@ SELECT c.id, a.id, v.req, v.crit, v.w, v.critical, v.compat, v.applies_if, v.abs
     ('cable.twisted_pair', 'cable_cat', true, 'benefit', 0.4::numeric, true, 'gte', NULL, NULL),
     ('cable.twisted_pair', 'conductor', true, 'benefit', 0.6::numeric, true, 'gte', NULL, NULL),
     ('cable.twisted_pair', 'shielding', false, NULL, NULL::numeric, true, 'gte', NULL, NULL),
-    ('cable.twisted_pair', 'pack_length', true, NULL, NULL::numeric, false, 'ignore', NULL, NULL)
+    ('cable.twisted_pair', 'pack_length', true, NULL, NULL::numeric, false, 'ignore', NULL, NULL),
+    ('net.wifi', 'wifi_role', true, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('net.wifi', 'wifi_standard', true, 'benefit', 0.3::numeric, true, 'gte', NULL, NULL),
+    ('net.wifi', 'wifi_speed', false, 'benefit', 0.25::numeric, false, 'gte', NULL, NULL),
+    ('net.wifi', 'wifi_bands', false, NULL, NULL::numeric, true, 'superset', NULL, NULL),
+    ('net.wifi', 'ports_rj45', false, 'benefit', 0.15::numeric, false, 'gte', NULL, NULL),
+    ('net.wifi', 'port_speed_max', false, 'benefit', 0.2::numeric, true, 'gte', NULL, NULL),
+    ('net.wifi', 'lte_modem', false, 'benefit', 0.1::numeric, true, 'gte', NULL, 'false'::jsonb),
+    ('net.wifi', 'poe_powered', false, NULL, NULL::numeric, true, 'gte', NULL, NULL),
+    ('net.wifi', 'ip_rating', false, NULL, NULL::numeric, true, 'gte', NULL, NULL),
+    ('net.poe', 'poe_device', true, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('net.poe', 'poe_standard', false, 'benefit', 0.3::numeric, true, 'gte', NULL, NULL),
+    ('net.poe', 'port_speed_max', false, 'benefit', 0.3::numeric, true, 'gte', NULL, NULL),
+    ('net.poe', 'poe_out_power', false, 'benefit', 0.4::numeric, true, 'gte', NULL, NULL),
+    ('net.poe', 'poe_ports', false, NULL, NULL::numeric, true, 'gte', NULL, NULL),
+    ('net.poe', 'supply_voltage', false, NULL, NULL::numeric, true, 'equal', '{"attribute": "poe_device", "value": "splitter"}'::jsonb, NULL),
+    ('net.media_converter', 'data_rate', true, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('net.media_converter', 'fiber_mode', true, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('net.media_converter', 'connector', false, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('net.media_converter', 'wavelength_tx', false, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('net.media_converter', 'bidi', false, NULL, NULL::numeric, true, 'equal', NULL, 'false'::jsonb),
+    ('net.media_converter', 'reach', false, 'benefit', 0.6::numeric, true, 'gte', NULL, NULL),
+    ('net.media_converter', 'ports_rj45', false, 'benefit', 0.2::numeric, false, 'gte', NULL, NULL),
+    ('net.media_converter', 'temp_range', false, 'benefit', 0.2::numeric, false, 'gte', NULL, NULL),
+    ('cctv.analog_camera', 'analog_format', true, NULL, NULL::numeric, true, 'superset', NULL, NULL),
+    ('cctv.analog_camera', 'resolution_mp', true, 'benefit', 0.45::numeric, true, 'gte', NULL, NULL),
+    ('cctv.analog_camera', 'focal_length', true, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('cctv.analog_camera', 'ir_range', false, 'benefit', 0.3::numeric, false, 'gte', NULL, NULL),
+    ('cctv.analog_camera', 'camera_form', false, NULL, NULL::numeric, false, 'equal', NULL, NULL),
+    ('cctv.analog_camera', 'ip_rating', false, 'benefit', 0.25::numeric, true, 'gte', NULL, NULL),
+    ('cctv.analog_camera', 'supply_voltage', false, NULL, NULL::numeric, false, 'equal', NULL, NULL),
+    ('cctv.dvr', 'channels', true, 'benefit', 0.35::numeric, true, 'gte', NULL, NULL),
+    ('cctv.dvr', 'analog_format', false, NULL, NULL::numeric, true, 'superset', NULL, NULL),
+    ('cctv.dvr', 'resolution_mp', false, 'benefit', 0.25::numeric, true, 'gte', NULL, NULL),
+    ('cctv.dvr', 'hdd_bays', false, 'benefit', 0.2::numeric, true, 'gte', NULL, NULL),
+    ('cctv.dvr', 'hdd_max_capacity', false, 'benefit', 0.1::numeric, false, 'gte', NULL, NULL),
+    ('cctv.dvr', 'video_codec', false, 'benefit', 0.1::numeric, false, 'superset', NULL, NULL),
+    ('power.psu', 'supply_voltage', true, NULL, NULL::numeric, true, 'equal', NULL, NULL),
+    ('power.psu', 'output_current', true, 'benefit', 0.5::numeric, true, 'gte', NULL, NULL),
+    ('power.psu', 'psu_outputs', false, 'benefit', 0.25::numeric, true, 'gte', NULL, NULL),
+    ('power.psu', 'psu_battery', false, 'benefit', 0.25::numeric, true, 'gte', NULL, 'false'::jsonb)
 ) AS v(cat, attr, req, crit, w, critical, compat, applies_if, absent_means)
 JOIN category  c ON c.code = v.cat
-JOIN attribute a ON a.code = v.attr;
+JOIN attribute a ON a.code = v.attr
+ON CONFLICT (category_id, attribute_id) DO UPDATE SET is_required = EXCLUDED.is_required,
+    criterion = EXCLUDED.criterion, default_weight = EXCLUDED.default_weight, is_critical = EXCLUDED.is_critical,
+    compat_rule = EXCLUDED.compat_rule, applies_if = EXCLUDED.applies_if, absent_means = EXCLUDED.absent_means;
 
 COMMIT;

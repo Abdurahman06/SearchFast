@@ -62,6 +62,12 @@ h2{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 .cat img{display:block;width:100%;height:100%;object-fit:cover}
 .cat .c{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:600;color:#fff;background:rgba(8,12,40,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px 10px}
 @media (prefers-reduced-motion:reduce){.cat{transition:none}}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mcat{display:flex;gap:10px;align-items:center;text-align:left;background:var(--surface);border-radius:14px;padding:10px;box-shadow:var(--shadow);border:1px solid transparent;min-width:0}
+.mcat:active{border-color:var(--accent)}
+.mcat .thumb{width:52px;height:44px;flex:none}
+.mcat b{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.mcat .c2{display:block;font-size:11.5px;color:var(--ink2);margin-top:2px}
 .ex{display:flex;flex-wrap:wrap;gap:8px}
 .ex button{background:var(--surface);border:1px dashed var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
 .understood{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 10px;font-size:13px}
@@ -222,6 +228,19 @@ const ART = {
     <path d="M76 40c10 0 12 8 18 8" stroke="var(--cord)"/><rect x="94" y="41" width="16" height="14" rx="2"/><path d="M98 55v4M102 55v4M106 55v4"/>`,
   sfp: `<path d="M10 32h72l8 6v6l-8 6H10z" ${A}/><path d="M10 32h72l8 6v6l-8 6H10z"/><path d="M20 32v18M28 41h40"/>
     <rect x="90" y="36" width="12" height="10" rx="2"/><path d="M102 39c6 0 8-6 12-6M102 43c6 0 8 6 12 6" stroke="var(--cord)"/><circle cx="15" cy="41" r="1.6" ${L}/>`,
+  wifi: `<rect x="18" y="40" width="84" height="22" rx="5" ${A}/><rect x="18" y="40" width="84" height="22" rx="5"/>
+    <path d="M32 40V16M88 40V16"/><circle cx="32" cy="14" r="2.4" ${C}/><circle cx="88" cy="14" r="2.4" ${C}/>
+    <path d="M50 26a14 14 0 0120 0M54 31a8 8 0 0112 0"/><circle cx="60" cy="35" r="1.6" ${L}/>
+    ${[0,1,2,3].map(i => `<circle cx="${34 + i * 8}" cy="51" r="1.5" ${i ? L : C}/>`).join("")}<rect x="74" y="47" width="8" height="8" rx="1.2"/><rect x="86" y="47" width="8" height="8" rx="1.2"/>`,
+  poe: `<rect x="34" y="22" width="52" height="36" rx="5" ${A}/><rect x="34" y="22" width="52" height="36" rx="5"/>
+    <rect x="42" y="34" width="10" height="10" rx="1.2"/><rect x="68" y="34" width="10" height="10" rx="1.2"/>
+    <path d="M60 28v8l-3 4h6l-3 4" stroke="var(--cord)"/><path d="M8 39h26M86 39h26" stroke="var(--cord)"/>`,
+  mc: `<rect x="22" y="26" width="76" height="28" rx="4" ${A}/><rect x="22" y="26" width="76" height="28" rx="4"/>
+    <rect x="30" y="34" width="10" height="10" rx="1.2"/><rect x="74" y="33" width="14" height="12" rx="2"/>
+    <path d="M88 37c8 0 10-6 18-6M88 41c8 0 10 6 18 6" stroke="var(--cord)"/><circle cx="52" cy="40" r="1.6" ${L}/><circle cx="60" cy="40" r="1.6" ${L}/>`,
+  psu: `<rect x="28" y="16" width="64" height="44" rx="5" ${A}/><rect x="28" y="16" width="64" height="44" rx="5"/>
+    <path d="M38 26h44M38 32h44" /><path d="M62 38l-6 8h8l-6 8" stroke="var(--cord)"/>
+    ${[0,1,2,3].map(i => `<circle cx="${40 + i * 6}" cy="${52}" r="1.4" ${L}/>`).join("")}<path d="M92 48h14v10" />`,
   generic: `<rect x="20" y="18" width="80" height="44" rx="6" ${A}/><rect x="20" y="18" width="80" height="44" rx="6"/><path d="M34 34h52M34 46h30"/>`,
 };
 const CAT = [
@@ -232,7 +251,16 @@ const CAT = [
   ["Кабель витая пара", "cable", "Витая пара", "кабель витая пара"],
   ["Оптический модуль SFP", "sfp", "SFP-модули", "sfp модуль"],
 ];
-const art = (catRu, w = 56, h = 38) => S(w, h, ART[(CAT.find(c => c[0] === catRu) || [])[1] || "generic"]);
+// новые категории: пока без заставок — карточки с иллюстрацией
+const CAT_MORE = [
+  ["Wi-Fi роутер / точка доступа", "wifi", "Wi-Fi роутеры и точки доступа", "wi-fi роутер"],
+  ["Аналоговая камера (AHD/TVI/CVI)", "camera", "Аналоговые камеры AHD/TVI/CVI", "аналоговая камера ahd"],
+  ["Аналоговый / гибридный видеорегистратор", "nvr", "Гибридные регистраторы", "гибридный видеорегистратор"],
+  ["PoE-инжектор / сплиттер / удлинитель", "poe", "PoE-инжекторы и удлинители", "poe инжектор"],
+  ["Медиаконвертер", "mc", "Медиаконвертеры", "медиаконвертер"],
+  ["Блок питания", "psu", "Блоки питания", "блок питания 12в"],
+];
+const art = (catRu, w = 56, h = 38) => S(w, h, ART[([...CAT, ...CAT_MORE].find(c => c[0] === catRu) || [])[1] || "generic"]);
 
 // ---------------------------------------------------------------- значки интерфейса
 const I = {
@@ -349,6 +377,8 @@ function drawHome() {
   const counts = status ? status.categories : {};
   $("#res").innerHTML = `<h2>Категории</h2><div class="cats">${CAT.map(([ru, k, label, query]) =>
       `<button class="cat" data-q="${esc(query)}" aria-label="${label}"><img src="/static/img/cat-${k}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
+    <h2>Ещё категории</h2><div class="more">${CAT_MORE.map(([ru, k, label, query]) =>
+      `<button class="mcat" data-q="${esc(query)}"><span class="thumb">${S(48, 32, ART[k])}</span><span><b>${label}</b><span class="c2">${counts[ru] ? counts[ru] + " в каталоге" : "скоро"}</span></span></button>`).join("")}</div>
     <h2>Можно спросить так</h2><div class="ex">${["TL-SG1008P", "коммутатор 8 портов poe", "диск для видеонаблюдения 4 тб", "оптика на 20 км", "камера 4 мп уличная"]
       .map(x => `<button data-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
     <p class="small muted" style="margin-top:22px">Найдём товар по артикулу или описанию задачи, подберём совместимую замену и сравним варианты по цене и характеристикам.</p>`;

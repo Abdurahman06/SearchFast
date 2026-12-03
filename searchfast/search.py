@@ -47,6 +47,10 @@ CONCEPTS: tuple[tuple[str, str], ...] = (
     (r"циск\w*", "Cisco"),
     (r"витух\w*|лан[- ]кабел\w*|сетев\w* кабел\w*|интернет[- ]кабел\w*|кабел\w* (?:для|под) интернет\w*", "витая пара"),
     (r"на улиц\w*|уличн\w*|наружн\w*", "уличная IP67 IP66 внешний"),
+    (r"вай-?фай\w*|вифи|wifi", "Wi-Fi"),
+    (r"сим-?карт\w*|мобильн\w* интернет\w*|(?<![\w])4г(?![\w])", "4G LTE SIM"),
+    (r"аналогов\w* камер\w*|коаксиал\w*", "AHD TVI CVI"),
+    (r"(?:блок|источник)\w* питани\w* (?:для|на) камер\w*|питани\w* камер\w*", "блок питания 12 В"),
 )
 
 
@@ -56,7 +60,12 @@ QUERY_CATEGORY: tuple[tuple[str, str], ...] = (
     (r"коммутатор\w*|(?<![\w])switch", "net.switch"),
     (r"(?<![\w])sfp\+?|трансивер\w*|оптическ\w* модул\w*", "net.sfp"),
     (r"видеорегистратор\w*|(?<![\w])nvr", "cctv.nvr"),
+    (r"(?<![\w])(?:xvr|dvr)(?![\w])", "cctv.dvr"),
     (r"камер\w*", "cctv.ip_camera"),
+    (r"роутер\w*|маршрутизатор\w*|точк\w* доступа|(?<![\w])mesh|wi-?fi|вай-?фай\w*|радиомост\w*", "net.wifi"),
+    (r"инжектор\w*|сплиттер\w*|(?<![\w])poe[- ]?удлинител\w*|удлинител\w* poe|экстендер\w*", "net.poe"),
+    (r"медиа-?конвертер\w*", "net.media_converter"),
+    (r"блок\w* питани\w*|источник\w* питани\w*|(?<![\w])ббп(?![\w])", "power.psu"),
     (r"витая пара|витой пар\w*|(?<![\w])utp|(?<![\w])ftp|кабел\w*", "cable.twisted_pair"),
 )
 
@@ -76,6 +85,10 @@ DOMAIN_RE = re.compile(r"(?<![а-яёa-z0-9])(" + "|".join([
     r"hiwatch", r"хайвот?ч", r"trassir", r"трассир", r"activecam", r"seagate", r"сиге[йи]?т", r"skyhawk", r"скайхок",
     r"ironwolf", r"barracuda", r"western digital", r"wd", r"purple", r"пурпл", r"toshiba", r"тошиба",
     r"lanmaster", r"cabeus", r"rexant", r"netlan", r"exegate",
+    r"роутер\w*", r"маршрутизатор\w*", r"точк\w* доступа", r"wi-?fi", r"вай-?фай\w*", r"mesh", r"радиомост\w*",
+    r"инжектор\w*", r"сплиттер\w*", r"удлинител\w* poe", r"экстендер\w*", r"ahd", r"tvi", r"cvi", r"hdcvi",
+    r"блок\w* питани\w*", r"ббп", r"бастион", r"ubiquiti", r"unifi", r"юбиквити", r"tp-?link", r"zyxel", r"asus",
+    r"xiaomi роутер", r"huawei роутер", r"ps-?link", r"polyvision", r"optimus",
 ]) + r")(?![а-яёa-z])", re.IGNORECASE)
 DENSE_IN_DOMAIN = 0.85     # подобран на 100 эталонных и 30 посторонних запросах (data/eval/ood_queries.json)
 
@@ -84,13 +97,22 @@ def in_domain(q: str) -> bool:
     return bool(DOMAIN_RE.search(q))
 
 
+_ANALOG_RE = re.compile(r"(?<![\w])(?:ahd|tvi|cvi|hdcvi|cvbs)(?![\w])|аналогов\w*|гибридн\w*|4\s?в\s?1|коаксиал\w*", re.IGNORECASE)
+
+
 def query_category(q: str) -> str | None:
     best: tuple[int, str] | None = None
     for pat, cat in QUERY_CATEGORY:
         m = re.search(pat, q, re.IGNORECASE)
         if m and (best is None or m.start() < best[0]):
             best = (m.start(), cat)
-    return best[1] if best else None
+    cat = best[1] if best else None
+    # «камера AHD», «регистратор гибридный» — аналоговое видеонаблюдение, а не IP
+    if cat in ("cctv.ip_camera", "cctv.nvr") and _ANALOG_RE.search(q) and not re.search(r"(?<![\w])ip(?![\w])", q, re.I):
+        cat = "cctv.analog_camera" if cat == "cctv.ip_camera" else "cctv.dvr"
+    # «блок питания для камеры», «инжектор для точки доступа» — главное слово стоит первым, но
+    # «камера … блок питания» — тоже ищут блок питания: решает самое раннее упоминание (выше)
+    return cat
 
 
 def understand_query(q: str) -> tuple[str | None, dict]:

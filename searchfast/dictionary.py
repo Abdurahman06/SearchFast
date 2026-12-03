@@ -107,6 +107,7 @@ UNITS: tuple[Unit, ...] = (
     Unit("mp", "Мп", "resolution", 1, True, ("мп", "mp", "мпикс", "мегапикс", "mpx")),
     Unit("h", "ч", "time", 1, True, ("ч", "h", "час", "часов")),
     Unit("rpm", "об/мин", "rotation", 1, True, ("об/мин", "rpm")),
+    Unit("a", "А", "current", 1, True, ("а", "a", "ампер", "амп")),
 )
 
 # Синонимы разных измерений пересекаются («m» — и Мбит/с в «100M», и метры в
@@ -188,6 +189,7 @@ ATTRIBUTES: tuple[Attribute, ...] = (
                   _e("lc", "LC", ("lc", "duplex lc", "lc duplex", "lc/upc")),
                   _e("sc", "SC", ("sc", "sc/upc")),
                   _e("rj45", "RJ-45", ("rj45", "rj-45")),
+                  _e("sfp_slot", "Слот SFP", ("слот sfp", "sfp слот", "sfp-слот", "sfp slot")),
               )),
     Attribute("reach", "Дальность", "number", "length", "km", min_value=1, max_value=200_000,
               description="Максимальная дальность передачи"),
@@ -300,6 +302,67 @@ ATTRIBUTES: tuple[Attribute, ...] = (
               )),
     Attribute("pack_length", "Длина в упаковке", "number", "length", "m", min_value=1, max_value=1000,
               description="Длина бухты или катушки"),
+
+    # ---------------- сеть: Wi-Fi ----------------
+    Attribute("wifi_role", "Тип устройства Wi-Fi", "enum",
+              description="Роутер, точка доступа, mesh-система или беспроводной мост",
+              values=(
+                  _e("router", "Роутер", ("роутер", "маршрутизатор", "router", "wi-fi роутер", "wifi роутер")),
+                  _e("ap", "Точка доступа", ("точка доступа", "access point", "точки доступа")),
+                  _e("mesh", "Mesh-система", ("mesh", "mesh-система", "меш")),
+                  _e("bridge", "Беспроводной мост", ("wi-fi мост", "беспроводной мост", "радиомост", "bridge")),
+              )),
+    Attribute("wifi_standard", "Стандарт Wi-Fi", "enum",
+              description="Поколение Wi-Fi: 4 (802.11n), 5 (ac), 6 (ax), 6E, 7 (be)",
+              values=(
+                  _e("wifi4", "Wi-Fi 4 (802.11n)", ("802.11n", "wi-fi 4", "wifi 4", "wifi4"), 1),
+                  _e("wifi5", "Wi-Fi 5 (802.11ac)", ("802.11ac", "wi-fi 5", "wifi 5", "wifi5"), 2),
+                  _e("wifi6", "Wi-Fi 6 (802.11ax)", ("802.11ax", "wi-fi 6", "wifi 6", "wifi6"), 3),
+                  _e("wifi6e", "Wi-Fi 6E", ("wi-fi 6e", "wifi 6e", "wifi6e"), 4),
+                  _e("wifi7", "Wi-Fi 7 (802.11be)", ("802.11be", "wi-fi 7", "wifi 7", "wifi7"), 5),
+              )),
+    Attribute("wifi_speed", "Скорость Wi-Fi (суммарная)", "number", "bitrate", "mbps", min_value=100, max_value=50000,
+              description="Суммарная канальная скорость по всем диапазонам (AX3000 = 3000 Мбит/с)"),
+    Attribute("wifi_bands", "Диапазоны Wi-Fi", "enum", is_multi=True,
+              description="2,4 / 5 / 6 ГГц",
+              values=(
+                  _e("band24", "2,4 ГГц", ("2.4 ггц", "2,4 ггц", "2.4ghz", "2.4 ghz", "2,4ghz", "2.4г")),
+                  _e("band5", "5 ГГц", ("5 ггц", "5ghz", "5 ghz")),
+                  _e("band6", "6 ГГц", ("6 ггц", "6ghz", "6 ghz")),
+              )),
+    Attribute("lte_modem", "Встроенный 4G/LTE-модем", "boolean",
+              description="Слот SIM-карты и модем мобильной сети"),
+    Attribute("poe_powered", "Питание по PoE", "boolean",
+              description="Устройство получает питание по витой паре (PoE)"),
+
+    # ---------------- видеонаблюдение: аналог ----------------
+    Attribute("analog_format", "Аналоговые форматы", "enum", is_multi=True,
+              description="Форматы видеосигнала по коаксиалу: AHD, HD-TVI, HD-CVI, CVBS",
+              values=(
+                  _e("ahd", "AHD", ("ahd",)),
+                  _e("tvi", "HD-TVI", ("tvi", "hd-tvi", "hdtvi")),
+                  _e("cvi", "HD-CVI", ("cvi", "hd-cvi", "hdcvi")),
+                  _e("cvbs", "CVBS (аналог PAL)", ("cvbs", "960h", "pal")),
+              )),
+
+    # ---------------- PoE-устройства ----------------
+    Attribute("poe_device", "Тип PoE-устройства", "enum",
+              description="Инжектор (добавляет питание), сплиттер (отделяет питание), удлинитель",
+              values=(
+                  _e("injector", "PoE-инжектор", ("инжектор", "injector", "poe-инжектор")),
+                  _e("splitter", "PoE-сплиттер", ("сплиттер", "splitter", "разветвитель питания")),
+                  _e("extender", "PoE-удлинитель", ("удлинитель", "extender", "экстендер", "репитер", "повторитель")),
+              )),
+    Attribute("poe_out_power", "Мощность PoE на порт", "number", "power", "w", min_value=1, max_value=120,
+              description="Максимальная мощность, отдаваемая в один порт"),
+
+    # ---------------- электропитание ----------------
+    Attribute("output_current", "Выходной ток", "number", "current", "a", min_value=0.1, max_value=100,
+              description="Максимальный ток нагрузки блока питания"),
+    Attribute("psu_outputs", "Число выходов", "integer", min_value=1, max_value=32,
+              description="Число каналов (выходов) питания"),
+    Attribute("psu_battery", "Резервное питание (АКБ)", "boolean",
+              description="Блок рассчитан на аккумулятор: питание при отключении сети"),
 )
 
 
@@ -373,6 +436,61 @@ CATEGORIES: tuple[Category, ...] = (
         _ca("conductor",   True,  "benefit", 0.60, True,  "gte"),
         _ca("shielding",   False, None,      None, True,  "gte"),
         _ca("pack_length", True,  None,      None, False, "ignore"),
+    )),
+
+    # --------------------------------------------------- расширение каталога: товары монтажника
+    Category("power", "Электропитание"),
+    Category("net.wifi", "Wi-Fi роутер / точка доступа", "net", (
+        _ca("wifi_role",      True,  None,      None, True,  "equal"),
+        _ca("wifi_standard",  True,  "benefit", 0.30, True,  "gte"),
+        _ca("wifi_speed",     False, "benefit", 0.25, False, "gte"),
+        _ca("wifi_bands",     False, None,      None, True,  "superset"),
+        _ca("ports_rj45",     False, "benefit", 0.15, False, "gte"),
+        _ca("port_speed_max", False, "benefit", 0.20, True,  "gte"),
+        _ca("lte_modem",      False, "benefit", 0.10, True,  "gte", absent_means=False),
+        _ca("poe_powered",    False, None,      None, True,  "gte"),
+        _ca("ip_rating",      False, None,      None, True,  "gte"),
+    )),
+    Category("net.poe", "PoE-инжектор / сплиттер / удлинитель", "net", (
+        _ca("poe_device",     True,  None,      None, True,  "equal"),
+        _ca("poe_standard",   False, "benefit", 0.30, True,  "gte"),
+        _ca("port_speed_max", False, "benefit", 0.30, True,  "gte"),
+        _ca("poe_out_power",  False, "benefit", 0.40, True,  "gte"),
+        _ca("poe_ports",      False, None,      None, True,  "gte"),
+        _ca("supply_voltage", False, None,      None, True,  "equal", applies_if=("poe_device", "splitter")),
+    )),
+    Category("net.media_converter", "Медиаконвертер", "net", (
+        _ca("data_rate",      True,  None,      None, True,  "equal"),
+        _ca("fiber_mode",     True,  None,      None, True,  "equal"),
+        _ca("connector",      False, None,      None, True,  "equal"),
+        _ca("wavelength_tx",  False, None,      None, True,  "equal"),
+        _ca("bidi",           False, None,      None, True,  "equal", absent_means=False),
+        _ca("reach",          False, "benefit", 0.60, True,  "gte"),
+        _ca("ports_rj45",     False, "benefit", 0.20, False, "gte"),
+        _ca("temp_range",     False, "benefit", 0.20, False, "gte"),
+    )),
+    Category("cctv.analog_camera", "Аналоговая камера (AHD/TVI/CVI)", "cctv", (
+        _ca("analog_format",  True,  None,      None, True,  "superset"),
+        _ca("resolution_mp",  True,  "benefit", 0.45, True,  "gte"),
+        _ca("focal_length",   True,  None,      None, True,  "equal"),
+        _ca("ir_range",       False, "benefit", 0.30, False, "gte"),
+        _ca("camera_form",    False, None,      None, False, "equal"),
+        _ca("ip_rating",      False, "benefit", 0.25, True,  "gte"),
+        _ca("supply_voltage", False, None,      None, False, "equal"),
+    )),
+    Category("cctv.dvr", "Аналоговый / гибридный видеорегистратор", "cctv", (
+        _ca("channels",         True,  "benefit", 0.35, True,  "gte"),
+        _ca("analog_format",    False, None,      None, True,  "superset"),
+        _ca("resolution_mp",    False, "benefit", 0.25, True,  "gte"),
+        _ca("hdd_bays",         False, "benefit", 0.20, True,  "gte"),
+        _ca("hdd_max_capacity", False, "benefit", 0.10, False, "gte"),
+        _ca("video_codec",      False, "benefit", 0.10, False, "superset"),
+    )),
+    Category("power.psu", "Блок питания", "power", (
+        _ca("supply_voltage", True,  None,      None, True,  "equal"),
+        _ca("output_current", True,  "benefit", 0.50, True,  "gte"),
+        _ca("psu_outputs",    False, "benefit", 0.25, True,  "gte"),
+        _ca("psu_battery",    False, "benefit", 0.25, True,  "gte", absent_means=False),
     )),
 )
 

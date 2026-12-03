@@ -49,13 +49,16 @@ def main() -> int:
         "-- =====================================================================",
         "-- SearchFast v2 — справочники. ФАЙЛ СГЕНЕРИРОВАН tools/gen_seed.py",
         "-- из searchfast/dictionary.py — правьте словарь, а не этот файл.",
+        "-- Идемпотентен: применяется и к новой базе, и к работающей (новые категории без потери товаров).",
         "-- =====================================================================",
         "",
         "BEGIN;",
         "",
         "INSERT INTO unit (code, name_ru, dimension, to_base, is_base, aliases) VALUES",
         values_block([f"({q(u.code)}, {q(u.name_ru)}, {q(u.dimension)}, {q(float(u.to_base))}, {q(u.is_base)}, "
-                      f"{arr(u.aliases)})" for u in UNITS]) + ";",
+                      f"{arr(u.aliases)})" for u in UNITS]),
+        "ON CONFLICT (code) DO UPDATE SET name_ru = EXCLUDED.name_ru, dimension = EXCLUDED.dimension,",
+        "    to_base = EXCLUDED.to_base, is_base = EXCLUDED.is_base, aliases = EXCLUDED.aliases;",
         "",
     ]
 
@@ -63,19 +66,24 @@ def main() -> int:
     leaves = [c for c in CATEGORIES if c.parent is not None]
     out += [
         "INSERT INTO category (code, name_ru) VALUES",
-        values_block([f"({q(c.code)}, {q(c.name_ru)})" for c in roots]) + ";",
+        values_block([f"({q(c.code)}, {q(c.name_ru)})" for c in roots]),
+        "ON CONFLICT (code) DO UPDATE SET name_ru = EXCLUDED.name_ru;",
         "",
         "INSERT INTO category (parent_id, code, name_ru)",
         "SELECT p.id, v.code, v.name_ru FROM (VALUES",
         values_block([f"({q(c.parent)}, {q(c.code)}, {q(c.name_ru)})" for c in leaves]),
         ") AS v(parent, code, name_ru)",
-        "JOIN category p ON p.code = v.parent;",
+        "JOIN category p ON p.code = v.parent",
+        "ON CONFLICT (code) DO UPDATE SET parent_id = EXCLUDED.parent_id, name_ru = EXCLUDED.name_ru;",
         "",
         "INSERT INTO attribute (code, name_ru, data_type, dimension, display_unit, is_multi, min_value, max_value, "
         "description) VALUES",
         values_block([f"({q(a.code)}, {q(a.name_ru)}, {q(a.data_type)}, {q(a.dimension)}, {q(a.display_unit)}, "
                       f"{q(a.is_multi)}, {q(a.min_value)}, {q(a.max_value)}, {q(a.description)})"
-                      for a in ATTRIBUTES]) + ";",
+                      for a in ATTRIBUTES]),
+        "ON CONFLICT (code) DO UPDATE SET name_ru = EXCLUDED.name_ru, data_type = EXCLUDED.data_type,",
+        "    dimension = EXCLUDED.dimension, display_unit = EXCLUDED.display_unit, is_multi = EXCLUDED.is_multi,",
+        "    min_value = EXCLUDED.min_value, max_value = EXCLUDED.max_value, description = EXCLUDED.description;",
         "",
     ]
 
@@ -86,7 +94,9 @@ def main() -> int:
         "SELECT a.id, v.code, v.label_ru, v.synonyms, v.ord FROM (VALUES",
         values_block(enum_rows),
         ") AS v(attr, code, label_ru, synonyms, ord)",
-        "JOIN attribute a ON a.code = v.attr;",
+        "JOIN attribute a ON a.code = v.attr",
+        "ON CONFLICT (attribute_id, code) DO UPDATE SET label_ru = EXCLUDED.label_ru, synonyms = EXCLUDED.synonyms,",
+        "    ord = EXCLUDED.ord;",
         "",
     ]
 
@@ -104,7 +114,10 @@ def main() -> int:
         values_block(ca_rows),
         ") AS v(cat, attr, req, crit, w, critical, compat, applies_if, absent_means)",
         "JOIN category  c ON c.code = v.cat",
-        "JOIN attribute a ON a.code = v.attr;",
+        "JOIN attribute a ON a.code = v.attr",
+        "ON CONFLICT (category_id, attribute_id) DO UPDATE SET is_required = EXCLUDED.is_required,",
+        "    criterion = EXCLUDED.criterion, default_weight = EXCLUDED.default_weight, is_critical = EXCLUDED.is_critical,",
+        "    compat_rule = EXCLUDED.compat_rule, applies_if = EXCLUDED.applies_if, absent_means = EXCLUDED.absent_means;",
         "",
         "COMMIT;",
         "",

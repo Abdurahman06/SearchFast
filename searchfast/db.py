@@ -76,11 +76,18 @@ def init_db(conn: psycopg.Connection, reset: bool = False) -> bool:
         conn.execute("DROP SCHEMA public CASCADE; CREATE SCHEMA public;")
     exists = conn.execute("SELECT to_regclass('public.supplier')").fetchone()[0]
     if exists:
+        sync_dictionary(conn)          # новые категории и характеристики словаря — в работающую базу
         return False
     conn.execute(SCHEMA.read_text(encoding="utf-8"))
     conn.execute(SEED.read_text(encoding="utf-8").replace("BEGIN;", "").replace("COMMIT;", ""))
     conn.commit()
     return True
+
+
+def sync_dictionary(conn: psycopg.Connection) -> None:
+    """Применяет design/seed.sql (вставка или обновление) — справочники совпадают со словарём."""
+    conn.execute(SEED.read_text(encoding="utf-8").replace("BEGIN;", "").replace("COMMIT;", ""))
+    conn.commit()
 
 
 # ------------------------------------------------------------------ справочники
@@ -399,6 +406,39 @@ def rebuild_product_attributes(conn, product_ids: set[int] | list[int]) -> None:
                        VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s) ON CONFLICT DO NOTHING""",
                     (pid, attr_ids[code], num, b, enum, txt, best[(pid, code)][0], len(by_item),
                      best[(pid, code)][1]))
+
+
+def reextract(conn, category_codes: list[str] | None = None) -> tuple[int, int]:
+    """Заново извлекает ТТХ уже загруженных позиций текущими правилами (после их улучшения),
+    не трогая цены. Возвращает (позиций, товаров)."""
+    attrs = _ids(conn, "attribute")
+    where, params = "", []
+    if category_codes:
+        where, params = "WHERE c.code = ANY(%s)", [category_codes]
+    rows = conn.execute(f"""SELECT si.id, si.product_id, si.content_hash, c.code, si.title, si.description
+                            FROM supplier_item si JOIN category c ON c.id = si.category_id {where}""", params).fetchall()
+    run_id = conn.execute("INSERT INTO extraction_run (method, started_at, notes) VALUES ('rules', %s, %s) RETURNING id",
+                          (datetime.now(timezone.utc), "повторное извлечение")).fetchone()[0]
+    products = set()
+    for iid, pid, chash, cat, title, desc in rows:
+        text = clean_text(" ".join(x for x in (title, desc) if x))
+        for e in extract(text, cat):
+            for num, b, enum, txt in _attr_columns(e.code, e.value):
+                conn.execute(
+                    """INSERT INTO attribute_extraction (run_id, supplier_item_id, content_hash, attribute_id,
+                       value_num, value_bool, value_enum, value_text, value_raw, unit_raw, evidence,
+                       span_start, span_end, confidence)
+                       VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)""",
+                    (run_id, iid, chash, attrs[e.code], num, b, enum, txt, e.value_raw, e.unit_raw,
+                     e.evidence, e.start, e.end, e.confidence))
+        if pid:
+            products.add(pid)
+    conn.execute("UPDATE extraction_run SET finished_at = %s, items_total = %s WHERE id = %s",
+                 (datetime.now(timezone.utc), len(rows), run_id))
+    if products:
+        rebuild_product_attributes(conn, products)
+    conn.commit()
+    return len(rows), len(products)
 
 
 # ------------------------------------------------------------------ чтение для подбора

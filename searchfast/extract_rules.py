@@ -572,7 +572,179 @@ def _cable(col: _Collector) -> None:
         col.add("pack_length", q.base_value, q.start, q.end, CONF_EXPLICIT, value_raw=q.raw)
 
 
+# ---------------------------------------------------------------- расширение: товары монтажника
+
+# Маркировка скорости Wi-Fi: AX3000, AC1200, N300, BE9300 — суммарная канальная скорость, Мбит/с;
+# буквы задают поколение (n — Wi-Fi 4, ac — 5, ax — 6, be — 7).
+_WIFI_CLASS_RE = re.compile(r"(?<![\w])(n|ac|ax|be)\s?(\d{3,5})(?![\w])", re.IGNORECASE)
+_WIFI_GEN = {"n": "wifi4", "ac": "wifi5", "ax": "wifi6", "be": "wifi7"}
+
+
+def _ports_speed(col: _Collector) -> None:
+    """Порты RJ-45 и их скорость в общих формулировках: «4 порта LAN 10/100/1000», «гигабитные порты»."""
+    t = col.text
+    m = re.search(r"(?<!\d)(\d{1,2})\s*(?:[xх]\s*)?(?:lan|wan/lan|порт\w*|rj-?45|ethernet)", t, re.IGNORECASE)
+    if m:
+        _add_int(col, "ports_rj45", m, 1, CONF_PATTERN)
+    m = _ETH_NAME_RE.search(t) or re.search(r"(?<![\w])(10/100/1000|1000\s?мбит/с|гигабит\w*|gigabit|2\.5g)(?![\w])", t, re.IGNORECASE)
+    if m:
+        token = m.group(1).lower()
+        speed = 2500.0 if "2.5" in token else 1000.0 if ("1000" in token or "гигабит" in token or "gigabit" in token) else 100.0
+        col.add("port_speed_max", speed, m.start(), m.end(), CONF_PATTERN)
+    elif (m := re.search(r"(?<![\w])(10/100|fast\s+ethernet|100\s?мбит/с)(?![\w])", t, re.IGNORECASE)):
+        col.add("port_speed_max", 100.0, m.start(), m.end(), CONF_PATTERN)
+
+
+def _wifi(col: _Collector) -> None:
+    t = col.text
+    for a in ("wifi_standard", "wifi_bands", "ip_rating"):
+        _extract_enum(col, a)
+    # тип устройства — по первому упоминанию: в названии «Wi-Fi роутер», а в описании
+    # могут встречаться «режим точки доступа», «mesh», «ретранслятор» как возможности роутера
+    roles = _enum_matches(t, "wifi_role")
+    if roles:
+        s0, e0, code = min(roles, key=lambda x: x[0])
+        col.add("wifi_role", code, s0, e0, CONF_EXPLICIT)
+    for m in _WIFI_CLASS_RE.finditer(t):
+        col.add("wifi_standard", _WIFI_GEN[m.group(1).lower()], m.start(), m.end(), CONF_IMPLIED)
+        col.add("wifi_speed", float(int(m.group(2))), m.start(), m.end(), CONF_PATTERN, value_raw=m.group(0))
+    if not col.has("wifi_bands"):
+        m = re.search(r"двухдиапазонн\w*|dual[- ]band", t, re.IGNORECASE)
+        if m:
+            col.add("wifi_bands", ("band24", "band5"), m.start(), m.end(), CONF_PATTERN)
+    m = re.search(r"(?<![\w])(4g|lte|3g/4g)(?![\w])|sim[- ]?карт\w*|сим[- ]?карт\w*|слот\w* (?:для )?(?:sim|сим)", t, re.IGNORECASE)
+    if m:
+        col.add("lte_modem", True, m.start(), m.end(), CONF_EXPLICIT)
+    m = re.search(r"питани\w*\s+(?:по\s+)?(?:passive\s+)?poe|poe[- ]?питани\w*|(?:802\.3af|802\.3at)\s*(?:pd|питани)", t, re.IGNORECASE)
+    if m:
+        col.add("poe_powered", True, m.start(), m.end(), CONF_EXPLICIT)
+    _ports_speed(col)
+
+
+def _analog_formats(col: _Collector) -> None:
+    _extract_enum(col, "analog_format")
+    m = re.search(r"(?<![\w])4\s?(?:в|in|-in-)\s?1(?![\w])", col.text, re.IGNORECASE)
+    if m:          # «4 в 1» — AHD/TVI/CVI/CVBS переключаемые
+        col.add("analog_format", ("ahd", "tvi", "cvi", "cvbs"), m.start(), m.end(), CONF_PATTERN)
+
+
+def _analog_camera(col: _Collector) -> None:
+    _camera(col)             # разрешение, фокус, ИК, корпус, IP — те же формулировки, что у IP-камер
+    _analog_formats(col)
+
+
+def _dvr(col: _Collector) -> None:
+    _nvr(col)                # каналы, отсеки HDD, кодеки
+    _analog_formats(col)
+    for q in find_quantities(col.text, "resolution"):
+        col.add("resolution_mp", q.base_value, q.start, q.end, CONF_EXPLICIT, value_raw=q.raw)
+    if not col.has("resolution_mp"):
+        m = re.search(r"(?<![\w])(1080p|1080n|720p|5m-n|4k)(?![\w])", col.text, re.IGNORECASE)
+        if m:
+            mp = {"1080p": 2.0, "1080n": 1.0, "720p": 1.0, "5m-n": 2.5, "4k": 8.0}[m.group(1).lower()]
+            col.add("resolution_mp", mp, m.start(), m.end(), CONF_IMPLIED)
+
+
+def _poe_device(col: _Collector) -> None:
+    t = col.text
+    for a in ("poe_device", "poe_standard"):
+        _extract_enum(col, a)
+    m = re.search(r"(?<!\d)(\d{1,3}(?:[.,]\d)?)\s?(вт|w)(?![\w])", t, re.IGNORECASE)
+    if m:
+        _add_quantity(col, "poe_out_power", m, 1, 2, CONF_PATTERN)
+    if not col.has("poe_out_power") and col.has("poe_standard"):
+        std = col.value("poe_standard")
+        best = max(std, key=lambda c: {"passive": 0, "802.3af": 1, "802.3at": 2, "802.3bt": 3}.get(c, 0)) if isinstance(std, tuple) else std
+        watts = {"802.3af": 15.4, "802.3at": 30.0, "802.3bt": 60.0}.get(best)
+        if watts:
+            ev = col.items["poe_standard"][0]
+            col.add("poe_out_power", watts, ev.start, ev.end, CONF_IMPLIED)
+    m = re.search(r"(?<!\d)(\d{1,2})\s*(?:[xх]\s*)?(?:порт\w*|выход\w*)\s*(?:poe|пое)?", t, re.IGNORECASE)
+    if m:
+        _add_int(col, "poe_ports", m, 1, CONF_PATTERN)
+    m = re.search(r"(?:выход\w*|output)[^0-9]{0,15}(\d{1,2}(?:[.,]\d)?)\s?(в|v)(?![\w])", t, re.IGNORECASE) \
+        or re.search(r"(?<![\d.,])(5|9|12|24|48)\s?(в|v)\s*(?:dc)?(?![\w])", t, re.IGNORECASE)
+    if m:
+        _add_quantity(col, "supply_voltage", m, 1, 2, CONF_PATTERN)
+    _ports_speed(col)
+
+
+# Схемы артикулов (знание о производителе → CONF_IMPLIED):
+#   D-Link DMC-<F|G><дальность, км?><SC|LC|ST>[-BXD|-BXU]: F — 100 Мбит/с, G — 1 Гбит/с, BX — одно волокно (BiDi);
+#          DMC-F02SC / DMC-G02SC — многомод (2 км и 550 м), остальные — одномод
+#   TP-Link MC<1|2><x><x><CM|CS|L>: 1xx — 100 Мбит/с, 2xx — 1 Гбит/с; CM — многомод, CS — одномод, L — слот SFP;
+#          MC111CS / MC112CS — WDM (BiDi)
+_DLINK_MC_RE = re.compile(r"(?<![A-Z0-9])DMC-(F|G)(\d{2})(SC|LC|ST)(?:-(BX[DU]))?", re.IGNORECASE)
+_TPLINK_MC_RE = re.compile(r"(?<![A-Z0-9])MC([12])(\d)(\d)(CM|CS|L)(?![A-Z0-9])", re.IGNORECASE)
+
+
+def _mc_model_codes(col: _Collector) -> None:
+    t = col.text
+    m = _DLINK_MC_RE.search(t)
+    if m:
+        col.add("data_rate", 100.0 if m.group(1).upper() == "F" else 1000.0, m.start(), m.end(), CONF_IMPLIED)
+        col.add("connector", m.group(3).lower() if m.group(3).lower() in ("sc", "lc") else "sc", m.start(), m.end(), CONF_IMPLIED)
+        dist = int(m.group(2))
+        col.add("fiber_mode", "mm" if dist <= 2 and not m.group(4) else "sm", m.start(), m.end(), CONF_IMPLIED)
+        if dist > 2:
+            col.add("reach", dist * 1000.0, m.start(), m.end(), CONF_IMPLIED)
+        if m.group(4):
+            col.add("bidi", True, m.start(), m.end(), CONF_IMPLIED)
+            col.add("wavelength_tx", 1310.0 if m.group(4).upper() == "BXU" else 1550.0, m.start(), m.end(), CONF_IMPLIED)
+    m = _TPLINK_MC_RE.search(t)
+    if m and re.search(r"tp-?link", t, re.IGNORECASE):
+        col.add("data_rate", 100.0 if m.group(1) == "1" else 1000.0, m.start(), m.end(), CONF_IMPLIED)
+        kind = m.group(4).upper()
+        if kind == "L":
+            col.add("connector", "sfp_slot", m.start(), m.end(), CONF_IMPLIED)
+        else:
+            col.add("fiber_mode", "mm" if kind == "CM" else "sm", m.start(), m.end(), CONF_IMPLIED)
+        if m.group(0).upper() in ("MC111CS", "MC112CS"):
+            col.add("bidi", True, m.start(), m.end(), CONF_IMPLIED)
+
+
+def _media_converter(col: _Collector) -> None:
+    _mc_model_codes(col)
+    _sfp(col)                # скорость, волокно, длина волны, разъём, дальность, BiDi, DDM, температура
+    # у конвертера всегда есть медный порт: RJ-45 — не оптический разъём; «100M»/«1000M» — скорость, не метры
+    col.items["connector"] = [e for e in col.items.get("connector", []) if e.value != "rj45"]
+    col.items["reach"] = [e for e in col.items.get("reach", [])
+                          if not re.fullmatch(r"(?:10/)?(?:10|100|1000)\s?m", e.value_raw.strip(), re.IGNORECASE)]
+    for k in ("connector", "reach"):
+        if not col.items[k]:
+            del col.items[k]
+    m = re.search(r"(?<![\w])(?:wdm|bidi|одно волокно|одноволоконн\w*)(?![\w])", col.text, re.IGNORECASE)
+    if m:
+        col.add("bidi", True, m.start(), m.end(), CONF_EXPLICIT)
+    _ports_speed(col)
+    if not col.has("data_rate") and col.has("port_speed_max"):
+        ev = col.items["port_speed_max"][0]
+        col.add("data_rate", ev.value, ev.start, ev.end, CONF_IMPLIED)
+
+
+def _psu(col: _Collector) -> None:
+    t = col.text
+    m = re.search(r"(?<![\d.,])(\d{1,2}(?:[.,]\d)?)\s?(в|v)(?![\w])", t, re.IGNORECASE)
+    if m:
+        _add_quantity(col, "supply_voltage", m, 1, 2)
+    m = re.search(r"(?<![\d.,])(\d{1,2}(?:[.,]\d{1,2})?)\s?(а|a|ампер\w*)(?![а-яёa-z])", t, re.IGNORECASE)
+    if m:
+        _add_quantity(col, "output_current", m, 1, 2)
+    m = re.search(r"(?<!\d)(\d{1,2})\s*(?:-?\s*х\s*)?(?:канал\w*|выход\w*|ch)(?![\w])", t, re.IGNORECASE)
+    if m:
+        _add_int(col, "psu_outputs", m, 1)
+    m = re.search(r"(?:под|с|для)\s+(?:акб|аккумулятор\w*)|резервн\w* питани\w*|бесперебойн\w*|(?<![\w])ббп(?![\w])", t, re.IGNORECASE)
+    if m and not _NEGATION_RE.search(t[max(0, m.start() - 6):m.start()]):
+        col.add("psu_battery", True, m.start(), m.end(), CONF_EXPLICIT)
+
+
 _HANDLERS = {
+    "net.wifi": _wifi,
+    "net.poe": _poe_device,
+    "net.media_converter": _media_converter,
+    "cctv.analog_camera": _analog_camera,
+    "cctv.dvr": _dvr,
+    "power.psu": _psu,
     "net.sfp": _sfp,
     "net.switch": _switch,
     "cctv.ip_camera": _camera,
