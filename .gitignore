@@ -34,3 +34,5 @@ thesis/
 *.pdf
 extracted/
 ПЕРЕДАЧА_ПРОЕКТА_ДРУГОЙ_НЕЙРОСЕТИ.md
+# сборка GitHub Pages (публикуется tools/run_all.py --pages)
+data/gh-pages/

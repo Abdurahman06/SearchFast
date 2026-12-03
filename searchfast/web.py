@@ -12,7 +12,10 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import os
+
 from fastapi import FastAPI, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import HTMLResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -23,6 +26,10 @@ from .dictionary import category
 from .evaluation import EVAL_DIR, load_qrels, load_queries, save_judgment
 
 app = FastAPI(title="SearchFast")
+# Mini App с постоянного адреса GitHub Pages обращается к серверу с другого домена
+app.add_middleware(CORSMiddleware,
+                   allow_origins=[o for o in os.environ.get("SF_PAGES_ORIGIN", "https://abdurahman06.github.io").split(",") if o],
+                   allow_methods=["GET", "POST", "DELETE"], allow_headers=["Authorization", "Content-Type", "X-Telegram-User"])
 app.include_router(demo_router)
 app.include_router(app_router)
 

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SearchFast</title>
-<link rel="stylesheet" href="/static/fonts/fonts.css">
-<script src="/static/telegram-web-app.js"></script><!-- копия https://telegram.org/js/telegram-web-app.js: telegram.org в России ограничен -->
+<link rel="stylesheet" href="static/fonts/fonts.css">
+<script src="static/telegram-web-app.js"></script><!-- копия https://telegram.org/js/telegram-web-app.js: telegram.org в России ограничен -->
 <style>
 /* Монтажный шкаф: графитовые панели, бирюзовый патч-корд как акцент, светодиоды портов как статусы */
 :root{
@@ -66,7 +66,7 @@ h2{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
 .mcat{display:flex;gap:10px;align-items:center;text-align:left;background:var(--surface);border-radius:14px;padding:10px;box-shadow:var(--shadow);border:1px solid transparent;min-width:0}
 .mcat:active{border-color:var(--accent)}
 .mcat .thumb{width:52px;height:44px;flex:none}
-.mcat b{display:block;font-size:13px;font-weight:600;line-height:1.25}
+.mcat b{display:block;font-size:13px;font-weight:600;line-height:1.25;overflow-wrap:anywhere;hyphens:auto}
 .mcat .c2{display:block;font-size:11.5px;color:var(--ink2);margin-top:2px}
 .ex{display:flex;flex-wrap:wrap;gap:8px}
 .ex button{background:var(--surface);border:1px dashed var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
@@ -288,13 +288,31 @@ let current = null, lastSearch = null, status = null, analogTab = "compatible";
 const LOADER = `<div class="ports" role="status" aria-label="Загрузка">${"<i></i>".repeat(8)}</div>`;
 
 const NET_ERR = "Нет связи с сервером. Проверьте интернет и попробуйте ещё раз.";
+// Mini App может открываться с постоянного адреса GitHub Pages, а сервер — за туннелем, адрес которого
+// меняется: тогда текущий адрес сервера лежит в api.json рядом со страницей (его обновляет tools/run_all.py).
+const ON_PAGES = /\.github\.io$/.test(location.hostname);
+let API = "";
+async function loadApiBase() {
+  if (!ON_PAGES) return false;
+  try {
+    const j = await (await fetch("api.json?t=" + Date.now(), {cache: "no-store"})).json();
+    const next = String(j.api || "").replace(/\/$/, "");
+    const changed = next !== API; API = next; return changed;
+  } catch (e) { return false; }
+}
 async function api(path, opts = {}) {
   let r;
   for (let attempt = 0; ; attempt++) {          // мобильная сеть может оборвать запрос — повторяем до трёх раз
-    try { r = await fetch(path, {...opts, headers: {"Content-Type": "application/json", "Authorization": AUTH, ...(opts.headers || {})}}); break; }
-    catch (e) { if (attempt >= 2) throw new Error(NET_ERR); await new Promise(ok => setTimeout(ok, 700 * (attempt + 1))); }
+    try { r = await fetch(API + path, {...opts, headers: {"Content-Type": "application/json", "Authorization": AUTH, ...(opts.headers || {})}}); break; }
+    catch (e) {
+      if (attempt >= 2) { if (attempt < 5 && await loadApiBase()) continue; throw new Error(NET_ERR); }   // сервер переехал — берём новый адрес
+      await new Promise(ok => setTimeout(ok, 700 * (attempt + 1)));
+    }
   }
-  if (r.status >= 502 && r.status <= 504) throw new Error(NET_ERR);
+  if (r.status >= 502 && r.status <= 504) {          // туннель умер: если сервер уже на новом адресе — повторяем
+    if (await loadApiBase()) return api(path, opts);
+    throw new Error(NET_ERR);
+  }
   const data = await r.json().catch(() => ({}));
   if (r.status === 401) throw new Error("Откройте приложение из Telegram-бота, чтобы сохранять сравнение и подписки.");
   if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Сервер ответил ошибкой " + r.status);
@@ -349,7 +367,7 @@ async function refreshBadge() {
 // ---------------------------------------------------------------- главная и поиск
 async function showSearch(q) {
   q = q ?? (lastSearch ? lastSearch.query : "");
-  render(`<div class="top"><div><button class="brand" onclick="goHome()" aria-label="На главную">Search<b>Fast</b></button><div class="tagline">Сетевое оборудование у поставщиков Крыма</div></div>
+  render(`<div class="top"><div><button class="brand" onclick="goHome()" aria-label="На главную">Search<b>Fast</b></button><div class="tagline">Оборудование для сетей и видеонаблюдения у поставщиков Крыма</div></div>
       <div class="fresh" id="fresh"></div></div>
     <form class="search" id="sf"><div class="field">${I.search}<input id="q" type="search" enterkeyhint="search" autocomplete="off"
       placeholder="Что ищете?" value="${esc(q)}">
@@ -376,7 +394,7 @@ async function showSearch(q) {
 function drawHome() {
   const counts = status ? status.categories : {};
   $("#res").innerHTML = `<h2>Категории</h2><div class="cats">${CAT.map(([ru, k, label, query]) =>
-      `<button class="cat" data-q="${esc(query)}" aria-label="${label}"><img src="/static/img/cat-${k}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
+      `<button class="cat" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${k}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
     <h2>Ещё категории</h2><div class="more">${CAT_MORE.map(([ru, k, label, query]) =>
       `<button class="mcat" data-q="${esc(query)}"><span class="thumb">${S(48, 32, ART[k])}</span><span><b>${label}</b><span class="c2">${counts[ru] ? counts[ru] + " в каталоге" : "скоро"}</span></span></button>`).join("")}</div>
     <h2>Можно спросить так</h2><div class="ex">${["TL-SG1008P", "коммутатор 8 портов poe", "диск для видеонаблюдения 4 тб", "оптика на 20 км", "камера 4 мп уличная"]
@@ -403,10 +421,10 @@ async function upload(path, field, blob, name) {
   for (let attempt = 0; ; attempt++) {
     const fd = new FormData(); fd.append(field, blob, name); fd.append("k", "20");
     let r;
-    try { r = await fetch(path, {method: "POST", body: fd, headers: {"Authorization": AUTH}}); }
-    catch (e) { if (attempt >= 2) throw new Error(NET_ERR); await new Promise(ok => setTimeout(ok, 700 * (attempt + 1))); continue; }
+    try { r = await fetch(API + path, {method: "POST", body: fd, headers: {"Authorization": AUTH}}); }
+    catch (e) { if (attempt >= 2 && !(attempt < 5 && await loadApiBase())) throw new Error(NET_ERR); await new Promise(ok => setTimeout(ok, 700 * (attempt + 1))); continue; }
     const data = await r.json().catch(() => ({}));
-    if (r.status >= 502 && r.status <= 504) throw new Error(NET_ERR);
+    if (r.status >= 502 && r.status <= 504) { if (attempt < 3 && await loadApiBase()) continue; throw new Error(NET_ERR); }
     if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Сервер ответил ошибкой " + r.status);
     return data;
   }
@@ -672,7 +690,8 @@ async function showSubs() {
 }
 
 // ---------------------------------------------------------------- старт
-(function start() {
+(async function start() {
+  await loadApiBase();
   const u = new URLSearchParams(location.search);
   const sp = (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || "";
   const pid = +(u.get("p") || (sp.startsWith("p") ? sp.slice(1) : 0));

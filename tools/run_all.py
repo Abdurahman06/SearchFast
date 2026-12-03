@@ -46,6 +46,42 @@ def wait_http(url: str, timeout: float = 300) -> bool:
     return False
 
 
+PAGES_URL = os.environ.get("SF_PAGES_URL", "https://abdurahman06.github.io/SearchFast/")
+PAGES_BUILD = ROOT / "data" / "gh-pages"
+
+
+def publish_pages(api_url: str) -> bool:
+    """Публикует Mini App на GitHub Pages (ветка gh-pages, одна перезаписываемая версия) вместе с api.json —
+    текущим адресом сервера за туннелем. У Mini App адрес постоянный, меняется только api.json."""
+    import json
+    from datetime import datetime, timezone
+    static = ROOT / "searchfast" / "static"
+    if PAGES_BUILD.exists():
+        shutil.rmtree(PAGES_BUILD)
+    (PAGES_BUILD / "static").mkdir(parents=True)
+    shutil.copy(static / "app.html", PAGES_BUILD / "index.html")
+    shutil.copy(static / "telegram-web-app.js", PAGES_BUILD / "static" / "telegram-web-app.js")
+    shutil.copytree(static / "fonts", PAGES_BUILD / "static" / "fonts")
+    shutil.copytree(static / "img", PAGES_BUILD / "static" / "img")
+    (PAGES_BUILD / ".nojekyll").write_text("")
+    (PAGES_BUILD / "api.json").write_text(json.dumps(
+        {"api": api_url, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
+    remote = subprocess.run(["git", "-C", str(ROOT), "remote", "get-url", "origin"],
+                            capture_output=True, text=True).stdout.strip()
+    git = ["git", "-C", str(PAGES_BUILD), "-c", "user.name=SearchFast", "-c",
+           "user.email=Abdurahman06@users.noreply.github.com"]
+    try:
+        for cmd in (["init", "-q", "-b", "gh-pages"], ["add", "-A"],
+                    ["commit", "-q", "-m", "Mini App и адрес сервера (публикуется автоматически)"],
+                    ["push", "-q", "-f", remote, "gh-pages"]):
+            subprocess.run(git + cmd, check=True, capture_output=True, timeout=120)
+        return True
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+        err = getattr(e, "stderr", b"") or b""
+        print("GitHub Pages: не опубликовано —", err.decode("utf-8", "replace").strip()[:200], flush=True)
+        return False
+
+
 def start_serveo(port: int) -> tuple[subprocess.Popen, str]:
     """Туннель serveo.net через ssh. С зарегистрированным ключом и SF_SERVEO_NAME адрес постоянный:
     https://<имя>.serveo.net (регистрация ключа — один раз, через Google/GitHub на console.serveo.net)."""
@@ -105,6 +141,8 @@ def main() -> int:
     ap.add_argument("--tunnel", nargs="?", const="auto", choices=["auto", "serveo", "lhr", "cloudflare"],
                     help="https-туннель для Mini App: auto (serveo, при сбое localhost.run), serveo, lhr или cloudflare")
     ap.add_argument("--no-bot", action="store_true")
+    ap.add_argument("--pages", action="store_true",
+                    help="Mini App с постоянного адреса GitHub Pages; адрес сервера публикуется в api.json")
     args = ap.parse_args()
     load_env()
     env = {**os.environ, "PYTHONUTF8": "1", "SF_DEMO_WARMUP": "1",
@@ -125,8 +163,12 @@ def main() -> int:
                     kind = "serveo" if attempt % 2 else "lhr"
                 starter = {"serveo": start_serveo, "lhr": start_lhr, "cloudflare": start_tunnel}[kind]
                 tunnel, url = starter(args.port)
-                env["SF_WEBAPP_URL"] = url + "/app"
-                log(f"Mini App: {env['SF_WEBAPP_URL']}")
+                if args.pages and publish_pages(url):
+                    env["SF_WEBAPP_URL"] = PAGES_URL
+                    log(f"Mini App: {PAGES_URL} (сервер: {url}, адрес обновлён в api.json)")
+                else:
+                    env["SF_WEBAPP_URL"] = url + "/app"
+                    log(f"Mini App: {env['SF_WEBAPP_URL']}")
                 return
             except SystemExit as e:
                 log(f"туннель: {e}; попытка {attempt} из 5")
@@ -187,8 +229,9 @@ def main() -> int:
                     log("туннель оборвался — поднимаю новый")
                     stop(tunnel)
                     misses = 0
+                    before = env.get("SF_WEBAPP_URL")
                     up_tunnel()
-                    if bot is not None:
+                    if bot is not None and env.get("SF_WEBAPP_URL") != before:   # адрес Mini App изменился
                         stop(bot)
                         up_bot()
             if bot is not None and bot.poll() is not None:
