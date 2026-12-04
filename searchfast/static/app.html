@@ -369,13 +369,17 @@ const NET_ERR = "Нет связи с сервером. Проверьте ин�
 // Mini App может открываться с постоянного адреса GitHub Pages, а сервер — за туннелем, адрес которого
 // меняется: тогда текущий адрес сервера лежит в api.json рядом со страницей (его обновляет tools/run_all.py).
 const ON_PAGES = /\.github\.io$/.test(location.hostname);
-let API = "";
+let API = "", APIS = [];
+// сначала — мгновенно переключиться на запасной адрес из уже загруженного списка, затем — перечитать api.json
 async function loadApiBase() {
   if (!ON_PAGES) return false;
+  const alt = APIS.find(u => u !== API);
+  if (alt) { APIS = APIS.filter(u => u !== API); API = alt; return true; }
   try {
     const j = await (await fetch("api.json?t=" + Date.now(), {cache: "no-store"})).json();
-    const next = String(j.api || "").replace(/\/$/, "");
-    const changed = next !== API; API = next; return changed;
+    const list = [j.api, ...(j.alt || [])].filter(Boolean).map(u => String(u).replace(/\/$/, ""));
+    const next = list[0] || "";
+    const changed = next !== API; API = next; APIS = list; return changed;
   } catch (e) { return false; }
 }
 async function api(path, opts = {}) {
@@ -383,6 +387,7 @@ async function api(path, opts = {}) {
   for (let attempt = 0; ; attempt++) {          // мобильная сеть может оборвать запрос — повторяем до трёх раз
     try { r = await fetch(API + path, {...opts, headers: {"Content-Type": "application/json", "Authorization": AUTH, ...(opts.headers || {})}}); break; }
     catch (e) {
+      if (APIS.length > 1 && attempt < 4 && await loadApiBase()) continue;     // есть запасной туннель — сразу на него
       if (attempt >= 2) { if (attempt < 5 && await loadApiBase()) continue; throw new Error(NET_ERR); }   // сервер переехал — берём новый адрес
       await new Promise(ok => setTimeout(ok, 700 * (attempt + 1)));
     }
@@ -523,7 +528,11 @@ async function upload(path, field, blob, name) {
     const fd = new FormData(); fd.append(field, blob, name); fd.append("k", "20");
     let r;
     try { r = await fetch(API + path, {method: "POST", body: fd, headers: {"Authorization": AUTH}}); }
-    catch (e) { if (attempt >= 2 && !(attempt < 5 && await loadApiBase())) throw new Error(NET_ERR); await new Promise(ok => setTimeout(ok, 700 * (attempt + 1))); continue; }
+    catch (e) {
+      if (APIS.length > 1 && attempt < 4 && await loadApiBase()) continue;     // есть запасной туннель — сразу на него
+      if (attempt >= 2 && !(attempt < 5 && await loadApiBase())) throw new Error(NET_ERR);
+      await new Promise(ok => setTimeout(ok, 700 * (attempt + 1))); continue;
+    }
     const data = await r.json().catch(() => ({}));
     if (r.status >= 502 && r.status <= 504) { if (attempt < 3 && await loadApiBase()) continue; throw new Error(NET_ERR); }
     if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Сервер ответил ошибкой " + r.status);

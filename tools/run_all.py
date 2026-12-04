@@ -50,7 +50,7 @@ PAGES_URL = os.environ.get("SF_PAGES_URL", "https://abdurahman06.github.io/Searc
 PAGES_BUILD = ROOT / "data" / "gh-pages"
 
 
-def publish_pages(api_url: str) -> bool:
+def publish_pages(api_url: str, alt: list[str] | None = None) -> bool:
     """Публикует Mini App на GitHub Pages (ветка gh-pages, одна перезаписываемая версия) вместе с api.json —
     текущим адресом сервера за туннелем. У Mini App адрес постоянный, меняется только api.json."""
     import json
@@ -65,7 +65,8 @@ def publish_pages(api_url: str) -> bool:
     shutil.copytree(static / "img", PAGES_BUILD / "static" / "img")
     (PAGES_BUILD / ".nojekyll").write_text("")
     (PAGES_BUILD / "api.json").write_text(json.dumps(
-        {"api": api_url, "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")}), encoding="utf-8")
+        {"api": api_url, "alt": alt or [], "updated": datetime.now(timezone.utc).isoformat(timespec="seconds")}),
+        encoding="utf-8")
     remote = subprocess.run(["git", "-C", str(ROOT), "remote", "get-url", "origin"],
                             capture_output=True, text=True).stdout.strip()
     git = ["git", "-C", str(PAGES_BUILD), "-c", "user.name=SearchFast", "-c",
@@ -148,38 +149,60 @@ def main() -> int:
     env = {**os.environ, "PYTHONUTF8": "1", "SF_DEMO_WARMUP": "1",
            "HF_HOME": os.environ.get("HF_HOME", str(ROOT / "data" / "models"))}
     server: subprocess.Popen | None = None
-    tunnel: subprocess.Popen | None = None
     bot: subprocess.Popen | None = None
 
     def log(msg: str) -> None:
         print(time.strftime("%H:%M:%S"), msg, flush=True)
 
-    pending = {"url": None, "at": 0.0, "tunnel": ""}      # api.json, который не удалось отправить на GitHub
+    pending = {"urls": None, "at": 0.0}      # адреса для api.json, которые не удалось отправить на GitHub
+    # В режиме --pages с туннелем auto держим ДВА независимых туннеля (serveo и localhost.run):
+    # бесплатные туннели обрываются примерно раз в 10–12 минут, но в разное время, и Mini App
+    # мгновенно переключается на живой, не дожидаясь обновления api.json на GitHub Pages.
+    multi = bool(args.pages and args.tunnel == "auto")
+    # два serveo со сдвигом в 6 минут (обрываются ~через 12 минут после старта — не одновременно)
+    # и localhost.run последним запасным (бывает медленным)
+    kinds = ["serveo", "serveo2", "lhr"] if multi else [args.tunnel or "auto"]
+    tunnels: dict[str, dict] = {}            # вид → {"proc", "url", "misses", "checked"}
+
+    def start_kind(kind: str) -> bool:
+        for attempt in range(1, 4):
+            k = {"auto": "serveo" if attempt % 2 else "lhr", "serveo2": "serveo"}.get(kind, kind)
+            try:
+                proc, url = {"serveo": start_serveo, "lhr": start_lhr, "cloudflare": start_tunnel}[k](args.port)
+                tunnels[kind] = {"proc": proc, "url": url, "misses": 0, "checked": time.time()}
+                log(f"туннель {k}: {url}")
+                return True
+            except SystemExit as e:
+                log(f"туннель {k}: {e}; попытка {attempt} из 3")
+                time.sleep(5 * attempt)
+        tunnels.pop(kind, None)
+        return False
+
+    def live_urls() -> list[str]:
+        return [tunnels[k]["url"] for k in kinds if k in tunnels]
+
+    def announce() -> None:
+        urls = live_urls()
+        if not urls:
+            return
+        if args.pages:
+            env["SF_WEBAPP_URL"] = PAGES_URL
+            ok = publish_pages(urls[0], urls[1:])
+            pending["urls"] = None if ok else urls
+            log(f"Mini App: {PAGES_URL} (серверы: {', '.join(urls)}" + (", api.json обновлён)" if ok else ", api.json будет отправлен повторно)"))
+        else:
+            env["SF_WEBAPP_URL"] = urls[0] + "/app"
+            log(f"Mini App: {env['SF_WEBAPP_URL']}")
 
     def up_tunnel() -> None:
-        nonlocal tunnel
-        for attempt in range(1, 6):
-            try:
-                kind = args.tunnel
-                if kind == "auto":                     # чередуем: serveo, при сбое — localhost.run
-                    kind = "serveo" if attempt % 2 else "lhr"
-                starter = {"serveo": start_serveo, "lhr": start_lhr, "cloudflare": start_tunnel}[kind]
-                tunnel, url = starter(args.port)
-                pending["tunnel"] = url
-                if args.pages:
-                    # адрес Mini App постоянный; если GitHub временно не принял api.json — повторим в цикле надзора
-                    env["SF_WEBAPP_URL"] = PAGES_URL
-                    pending["url"] = None if publish_pages(url) else url
-                    log(f"Mini App: {PAGES_URL} (сервер: {url}, " + (
-                        "адрес обновлён в api.json)" if not pending["url"] else "api.json будет отправлен повторно)"))
-                else:
-                    env["SF_WEBAPP_URL"] = url + "/app"
-                    log(f"Mini App: {env['SF_WEBAPP_URL']}")
-                return
-            except SystemExit as e:
-                log(f"туннель: {e}; попытка {attempt} из 5")
-                time.sleep(10 * attempt)
-        raise SystemExit("Туннель не поднимается — проверьте интернет")
+        for k in kinds:
+            if k == "serveo2":                  # второй serveo — через 6 минут, чтобы обрывы не совпадали
+                pending["retry_serveo2"] = time.time() + 300
+                continue
+            start_kind(k)
+        if not tunnels:
+            raise SystemExit("Туннель не поднимается — проверьте интернет")
+        announce()
 
     def up_bot() -> None:
         nonlocal bot
@@ -195,10 +218,9 @@ def main() -> int:
         except subprocess.TimeoutExpired:
             p.kill()
 
-    def tunnel_alive() -> bool:
+    def tunnel_alive(url: str) -> bool:
         try:
-            # проверяем сам туннель (в режиме --pages адрес Mini App — github.io, там API нет)
-            urllib.request.urlopen(pending["tunnel"] + "/api/status", timeout=20)
+            urllib.request.urlopen(url + "/api/status", timeout=20)
             return True
         except Exception:      # noqa: BLE001
             return False
@@ -220,32 +242,42 @@ def main() -> int:
         log("Работаю. Остановка — Ctrl+C. Упавший туннель или бот перезапускаются сами.")
         # надзор: бесплатный туннель время от времени обрывается — поднимаем новый и
         # перезапускаем бота, чтобы кнопка «Каталог» вела на новый адрес
-        misses, last_check = 0, time.time()
         while True:
             time.sleep(2)
             if server.poll() is not None:
                 log("сервер остановился — выхожу")
                 return 1
             if args.tunnel:
-                dead = tunnel.poll() is not None
-                if not dead and time.time() - last_check > 60:
-                    last_check = time.time()
-                    misses = 0 if tunnel_alive() else misses + 1
-                    dead = misses >= 3
-                if dead:
-                    log("туннель оборвался — поднимаю новый")
-                    stop(tunnel)
-                    misses = 0
+                changed = False
+                for k in kinds:
+                    t = tunnels.get(k)
+                    if t is None:                       # не поднялся раньше — пробуем раз в минуту
+                        if time.time() - pending.get("retry_" + k, 0) > 60:
+                            pending["retry_" + k] = time.time()
+                            changed |= start_kind(k)
+                        continue
+                    dead = t["proc"].poll() is not None
+                    if not dead and time.time() - t["checked"] > 45:
+                        t["checked"] = time.time()
+                        t["misses"] = 0 if tunnel_alive(t["url"]) else t["misses"] + 1
+                        dead = t["misses"] >= 2
+                    if dead:
+                        log(f"туннель {t['url']} оборвался — поднимаю новый")
+                        stop(t["proc"])
+                        tunnels.pop(k, None)
+                        start_kind(k)
+                        changed = True
+                if changed:
                     before = env.get("SF_WEBAPP_URL")
-                    up_tunnel()
+                    announce()
                     if bot is not None and env.get("SF_WEBAPP_URL") != before:   # адрес Mini App изменился
                         stop(bot)
                         up_bot()
-            if pending["url"] and time.time() - pending["at"] > 60:
+            if pending["urls"] and time.time() - pending["at"] > 60:
                 pending["at"] = time.time()
-                if publish_pages(pending["url"]):
-                    log(f"api.json отправлен: {pending['url']}")
-                    pending["url"] = None
+                if publish_pages(pending["urls"][0], pending["urls"][1:]):
+                    log(f"api.json отправлен: {', '.join(pending['urls'])}")
+                    pending["urls"] = None
             if bot is not None and bot.poll() is not None:
                 log("бот остановился — перезапускаю через 5 с")
                 time.sleep(5)
@@ -253,7 +285,7 @@ def main() -> int:
     except KeyboardInterrupt:
         return 0
     finally:
-        for p in (bot, tunnel, server):
+        for p in [bot, server] + [t["proc"] for t in tunnels.values()]:
             stop(p)
 
 if __name__ == "__main__":
