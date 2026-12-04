@@ -175,6 +175,15 @@ nav .in{display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:64
 nav button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;font-size:11.5px;font-weight:500;color:var(--ink2);position:relative}
 nav button.on{color:var(--accent)}
 nav .badge{position:absolute;top:2px;left:calc(50% + 8px);min-width:17px;height:17px;border-radius:9px;background:var(--cord);color:#fff;font:600 11px/17px var(--m);padding:0 4px}
+.sheet-bg{position:fixed;inset:0;z-index:30;background:rgba(10,15,20,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet-bg[hidden]{display:none}
+.sheet{width:100%;max-width:640px;background:var(--surface);border-radius:18px 18px 0 0;padding:18px max(16px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:10px;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.sheet b{font-size:17px}
+.sheet p{margin:0 0 4px}
+.sheet-btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;padding:14px;font-weight:600;background:var(--accent);color:var(--accent-ink);cursor:pointer;overflow:hidden}
+.sheet-btn.sec{background:var(--panel);color:var(--ink)}
+.sheet-btn span{display:inline-flex}
+.vh{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:20;max-width:88vw;text-align:center;box-shadow:var(--shadow)}
 .sub-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12.5px;color:var(--ink2)}
 .back{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-weight:600;font-size:14px;padding:14px 0 0}
@@ -182,6 +191,15 @@ nav .badge{position:absolute;top:2px;left:calc(50% + 8px);min-width:17px;height:
 </head>
 <body>
 <main id="view"></main>
+<div class="sheet-bg" id="ph-sheet" hidden>
+  <div class="sheet" role="dialog" aria-labelledby="ph-title">
+    <b id="ph-title">Поиск по фото</b>
+    <p class="small muted">Наклейка с моделью — найдём точно. Само устройство — определим, что это, и покажем похожие.</p>
+    <label class="sheet-btn"><span id="ph-cam-ico"></span>Сфотографировать<input class="vh" type="file" id="f-cam" accept="image/*" capture="environment"></label>
+    <label class="sheet-btn"><span id="ph-gal-ico"></span>Выбрать из галереи<input class="vh" type="file" id="f-gal" accept="image/*"></label>
+    <button type="button" class="sheet-btn sec" id="ph-cancel">Отмена</button>
+  </div>
+</div>
 <nav><div class="in">
   <button data-go="search"></button><button data-go="compare"></button><button data-go="subs"></button>
 </div></nav>
@@ -376,12 +394,11 @@ async function showSearch(q) {
       <button type="button" class="ico" id="b-mic" aria-label="Голосовой поиск">${I.mic}</button>
       <button type="button" class="ico" id="b-cam" aria-label="Поиск по фото">${I.cam}</button>
       <button class="btn sm">Найти</button></div>
-      <input type="file" id="f-cam" accept="image/*" capture="environment" hidden></form>
+</form>
     <div id="res"></div>`);
   $("#sf").onsubmit = e => { e.preventDefault(); const v = $("#q").value.trim(); if (v) { $("#q").blur(); runSearch(v); } };
   $("#b-mic").onclick = toggleVoice;
-  $("#b-cam").onclick = () => { haptic("tap"); $("#f-cam").click(); };
-  $("#f-cam").onchange = e => { const f = e.target.files[0]; e.target.value = ""; if (f) photoSearch(f); };
+  $("#b-cam").onclick = () => { haptic("tap"); photoSheet(true); };
   $("#q").oninput = e => { if (!e.target.value.trim() && lastSearch) { lastSearch = null; if (current) current.arg = ""; drawHome(); } };
   if (lastSearch && lastSearch.query === q) drawResults(lastSearch);
   else if (q) runSearch(q);
@@ -410,6 +427,18 @@ async function runSearch(q) {
   catch (e) { $("#res").innerHTML = homeLink() + errbox(e, "retry-search"); $("#retry-search").onclick = () => runSearch(q); bindHome(); }
 }
 // ---------------------------------------------------------------- голос и фото
+const IMG_ICO = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg>';
+function photoSheet(open) {
+  const sh = $("#ph-sheet"); sh.hidden = !open;
+  if (open && !sh.dataset.ready) {
+    sh.dataset.ready = "1";
+    $("#ph-cam-ico").innerHTML = I.cam; $("#ph-gal-ico").innerHTML = IMG_ICO;
+    const pick = e => { const f = e.target.files[0]; e.target.value = ""; photoSheet(false); if (f) photoSearch(f); };
+    $("#f-cam").onchange = pick; $("#f-gal").onchange = pick;
+    $("#ph-cancel").onclick = () => photoSheet(false);
+    sh.onclick = e => { if (e.target === sh) photoSheet(false); };
+  }
+}
 const heard = d => {
   if (d.recognized) return `<div class="heard"><span class="small muted">Вы сказали</span>«${esc(d.recognized)}»</div>`;
   if (!d.ocr_lines) return "";
