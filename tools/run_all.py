@@ -154,7 +154,7 @@ def main() -> int:
     def log(msg: str) -> None:
         print(time.strftime("%H:%M:%S"), msg, flush=True)
 
-    pending = {"url": None, "at": 0.0}      # api.json, который не удалось отправить на GitHub
+    pending = {"url": None, "at": 0.0, "tunnel": ""}      # api.json, который не удалось отправить на GitHub
 
     def up_tunnel() -> None:
         nonlocal tunnel
@@ -165,6 +165,7 @@ def main() -> int:
                     kind = "serveo" if attempt % 2 else "lhr"
                 starter = {"serveo": start_serveo, "lhr": start_lhr, "cloudflare": start_tunnel}[kind]
                 tunnel, url = starter(args.port)
+                pending["tunnel"] = url
                 if args.pages:
                     # адрес Mini App постоянный; если GitHub временно не принял api.json — повторим в цикле надзора
                     env["SF_WEBAPP_URL"] = PAGES_URL
@@ -196,7 +197,8 @@ def main() -> int:
 
     def tunnel_alive() -> bool:
         try:
-            urllib.request.urlopen(env["SF_WEBAPP_URL"].rsplit("/app", 1)[0] + "/api/status", timeout=20)
+            # проверяем сам туннель (в режиме --pages адрес Mini App — github.io, там API нет)
+            urllib.request.urlopen(pending["tunnel"] + "/api/status", timeout=20)
             return True
         except Exception:      # noqa: BLE001
             return False
