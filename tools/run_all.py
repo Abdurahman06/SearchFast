@@ -154,6 +154,8 @@ def main() -> int:
     def log(msg: str) -> None:
         print(time.strftime("%H:%M:%S"), msg, flush=True)
 
+    pending = {"url": None, "at": 0.0}      # api.json, который не удалось отправить на GitHub
+
     def up_tunnel() -> None:
         nonlocal tunnel
         for attempt in range(1, 6):
@@ -163,9 +165,12 @@ def main() -> int:
                     kind = "serveo" if attempt % 2 else "lhr"
                 starter = {"serveo": start_serveo, "lhr": start_lhr, "cloudflare": start_tunnel}[kind]
                 tunnel, url = starter(args.port)
-                if args.pages and publish_pages(url):
+                if args.pages:
+                    # адрес Mini App постоянный; если GitHub временно не принял api.json — повторим в цикле надзора
                     env["SF_WEBAPP_URL"] = PAGES_URL
-                    log(f"Mini App: {PAGES_URL} (сервер: {url}, адрес обновлён в api.json)")
+                    pending["url"] = None if publish_pages(url) else url
+                    log(f"Mini App: {PAGES_URL} (сервер: {url}, " + (
+                        "адрес обновлён в api.json)" if not pending["url"] else "api.json будет отправлен повторно)"))
                 else:
                     env["SF_WEBAPP_URL"] = url + "/app"
                     log(f"Mini App: {env['SF_WEBAPP_URL']}")
@@ -234,6 +239,11 @@ def main() -> int:
                     if bot is not None and env.get("SF_WEBAPP_URL") != before:   # адрес Mini App изменился
                         stop(bot)
                         up_bot()
+            if pending["url"] and time.time() - pending["at"] > 60:
+                pending["at"] = time.time()
+                if publish_pages(pending["url"]):
+                    log(f"api.json отправлен: {pending['url']}")
+                    pending["url"] = None
             if bot is not None and bot.poll() is not None:
                 log("бот остановился — перезапускаю через 5 с")
                 time.sleep(5)
