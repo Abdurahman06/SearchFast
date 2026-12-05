@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SearchFast</title>
+<link rel="stylesheet" href="static/fonts/fonts.css">
+<script src="static/telegram-web-app.js"></script><!-- копия https://telegram.org/js/telegram-web-app.js: telegram.org в России ограничен -->
+<style>
+/* Монтажный шкаф: графитовые панели, бирюзовый патч-корд как акцент, светодиоды портов как статусы */
+:root{
+  --bg:#eef1f0; --surface:#ffffff; --panel:#e3e8e7; --ink:#15212a; --ink2:#53616b; --line:#d3dad9;
+  --accent:#0a8fe6; --accent-ink:#ffffff; --accent-soft:#e0f2fe; --cord:#e0702a;
+  --grad:linear-gradient(180deg,#0bccfa 0%,#0a9ffb 100%); --glow:0 6px 18px rgba(10,159,251,.32);
+  --led-ok:#1f9d55; --led-warn:#d98a0b; --led-bad:#d2433a; --led-off:#a7b1b6;
+  --shadow:0 1px 2px rgba(21,33,42,.06),0 4px 14px rgba(21,33,42,.06);
+  --f:"Onest",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --m:"JetBrains Mono",ui-monospace,Menlo,monospace;
+}
+:root[data-theme="dark"]{
+  --bg:#0d1317; --surface:#151e24; --panel:#1c272e; --ink:#e4ebee; --ink2:#93a3ac; --line:#26343c;
+  --accent:#2cbcff; --accent-ink:#ffffff; --accent-soft:#0f2f45; --cord:#f08a45;
+  --glow:0 6px 20px rgba(11,204,250,.25);
+  --led-ok:#3ccf7c; --led-warn:#f0ad3a; --led-bad:#f0645a; --led-off:#4d5d66;
+  --shadow:0 1px 2px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 var(--f);-webkit-font-smoothing:antialiased}
+main{max-width:640px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-right)) calc(88px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.muted{color:var(--ink2)}.small{font-size:13px}
+h1{font-size:22px;line-height:1.2;font-weight:700;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:26px 0 10px}
+.top{padding:18px 0 6px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.brand{position:relative;display:inline-flex;align-items:baseline;font-weight:800;font-size:27px;line-height:1.05;letter-spacing:-.025em;padding:0 22px 4px 0;text-align:left}
+.brand .s{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .lens{display:inline-block;width:.6em;height:.6em;margin:0 .01em;vertical-align:-.02em}
+.brand .f{position:relative;color:var(--ink)}
+.brand .trace{position:absolute;left:.62em;top:.18em;width:1.75em;height:.62em;overflow:visible;pointer-events:none}
+.brand .speed{position:absolute;right:0;bottom:2px;width:46px;height:8px;overflow:visible}
+.brand .speed i{position:absolute;right:0;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#0bccfa)}
+.brand .speed i:nth-child(1){top:0;width:34px}.brand .speed i:nth-child(2){top:5px;width:22px;right:8px;opacity:.7}
+.brand:active .lens{animation:shutter .5s ease}
+@keyframes shutter{40%{transform:rotate(-60deg) scale(.86)}}
+.tagline{font-size:13px;color:var(--ink2);margin-top:2px}
+.fresh{font-size:12px;color:var(--ink2);text-align:right;white-space:nowrap;line-height:1.6}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px}
+.field{display:flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 4px 4px 12px;box-shadow:var(--shadow)}
+.field svg{flex:none;color:var(--ink2)}
+.field input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:16px var(--f);padding:9px 0;outline:none}
+.field input::placeholder{color:var(--ink2);opacity:.8}
+.field input::-webkit-search-cancel-button{-webkit-appearance:none}
+.ico{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--ink2);flex:none}
+.ico:active{background:var(--panel)}
+.ico.rec{background:color-mix(in srgb,var(--led-bad) 14%,transparent);color:var(--led-bad);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--led-bad) 18%,transparent)}}
+.recbar{display:flex;align-items:center;gap:10px;font-size:13.5px;justify-content:space-between;background:var(--surface);border-radius:12px;padding:10px 14px;margin:0 0 12px;box-shadow:var(--shadow);font-size:14px}
+.recbar .t{font-variant-numeric:tabular-nums;font-weight:600}
+.heard{background:var(--surface);border-left:3px solid var(--accent);border-radius:0 12px 12px 0;padding:9px 12px;margin:0 0 12px;font-size:14px;box-shadow:var(--shadow)}
+.heard .small{display:block;margin-bottom:2px}
+.heard code{font-family:var(--m);font-size:13px;background:var(--panel);border-radius:5px;padding:1px 5px}
+@media (prefers-reduced-motion:reduce){.ico.rec{animation:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:11px;padding:11px 16px;font-weight:600;background:var(--accent);color:var(--accent-ink);transition:transform .08s}
+.btn:not(.sec):not(.on){background:var(--grad);box-shadow:var(--glow);text-shadow:0 1px 1px rgba(0,60,110,.25)}
+.btn:active{transform:scale(.95)}
+.btn.sec{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.btn.on{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.btn.sm{padding:7px 11px;font-size:13px;border-radius:9px}
+.cats{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:560px){.cats{grid-template-columns:1fr 1fr}}
+.cat{position:relative;display:block;width:100%;aspect-ratio:733/312;border-radius:16px;overflow:hidden;background:#0b1030;box-shadow:var(--shadow);transition:transform .12s}
+.cat:active{transform:scale(.98)}
+.cat img{display:block;width:100%;height:100%;object-fit:cover}
+.cat .c{position:absolute;right:10px;bottom:10px;font-size:12px;font-weight:600;color:#fff;background:rgba(8,12,40,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px 10px}
+.cat.v2{aspect-ratio:731/312}
+.cat.v2 .c{left:23.5%;right:auto;bottom:9%;font-size:12.5px;padding:5px 12px;background:rgba(10,16,52,.72)}
+@media (prefers-reduced-motion:reduce){.cat{transition:none}}
+.more{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mcat{display:flex;gap:10px;align-items:center;text-align:left;background:var(--surface);border-radius:14px;padding:10px;box-shadow:var(--shadow);border:1px solid transparent;min-width:0}
+.mcat:active{border-color:var(--accent)}
+.mcat .thumb{width:52px;height:44px;flex:none}
+.mcat b{display:block;font-size:13px;font-weight:600;line-height:1.25;overflow-wrap:anywhere;hyphens:auto}
+.mcat .c2{display:block;font-size:11.5px;color:var(--ink2);margin-top:2px}
+.ex{display:flex;flex-wrap:wrap;gap:8px}
+.ex button{background:var(--surface);border:1px dashed var(--line);border-radius:999px;padding:6px 12px;font-size:13px}
+.understood{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 10px;font-size:13px}
+.tag{background:var(--accent-soft);color:var(--accent);border-radius:7px;padding:3px 8px;font-weight:500}
+.item{display:grid;grid-template-columns:64px 1fr;gap:12px;background:var(--surface);border-radius:14px;padding:12px;margin:0 0 10px;box-shadow:var(--shadow);text-align:left;width:100%}
+.thumb{width:64px;height:64px;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.item .t{font-weight:600;font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:6px;font-size:12.5px;color:var(--ink2)}
+.price{font-weight:700;font-size:16px;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.price.none{font-family:var(--f);font-weight:500;font-size:13px;color:var(--ink2);letter-spacing:0}
+.sku{font-family:var(--m);font-size:12px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:3px 7px;color:var(--ink)}
+.led{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.led::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c,var(--led-off));box-shadow:0 0 0 3px color-mix(in srgb,var(--c,var(--led-off)) 22%,transparent)}
+.led.ok{--c:var(--led-ok)}.led.warn{--c:var(--led-warn)}.led.bad{--c:var(--led-bad)}
+.ch{font-size:11px;color:var(--ink2);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+.ch.hit{color:var(--accent);border-color:var(--accent)}
+.hero{margin-top:14px;background:var(--surface);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.hero .pic{background:var(--panel);height:150px;display:flex;align-items:center;justify-content:center;position:relative;color:var(--ink)}
+.hero .pic .sku{position:absolute;left:12px;bottom:12px}
+.hero .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.cat-line{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.hero .best{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;border-top:1px dashed var(--line);padding-top:12px}
+.hero .best .price{font-size:28px;letter-spacing:-.02em}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.actions .btn{padding:12px 8px;font-size:14.5px}
+.actions .btn:first-child{grid-column:1/-1;padding:14px}
+.list{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.row{display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .grow{flex:1;min-width:0}
+.row a{color:var(--accent);text-decoration:none;font-size:13px;font-weight:600}
+.stale{color:var(--led-warn)}
+.spec{display:grid;grid-template-columns:1fr 1.1fr;gap:4px 10px;padding:10px 14px;border-bottom:1px solid var(--line);position:relative;width:100%;text-align:left}
+.spec:last-child{border-bottom:0}
+.spec.crit::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:3px;border-radius:0 3px 3px 0;background:var(--cord)}
+.spec .k{color:var(--ink2);font-size:13.5px}
+.spec .v{font-weight:600;font-size:14px}
+.spec .src{grid-column:1/-1;font-size:12.5px;color:var(--ink2);background:var(--panel);border-radius:8px;padding:7px 9px;margin-top:6px;display:none}
+.spec.open .src{display:block}
+.note{font-size:12.5px;color:var(--ink2);margin:8px 2px 0;display:flex;gap:8px;align-items:center}
+.note i{display:inline-block;width:3px;height:13px;background:var(--cord);border-radius:2px}
+.warnbox{background:color-mix(in srgb,var(--led-warn) 13%,var(--surface));border-radius:12px;padding:10px 12px;font-size:13px;margin-top:10px}
+.errbox{background:color-mix(in srgb,var(--led-bad) 12%,var(--surface));color:var(--ink);border-radius:12px;padding:12px 14px;font-size:14px;margin:16px 0}
+.chart{background:var(--surface);border-radius:14px;padding:12px 12px 10px;box-shadow:var(--shadow)}
+.chart svg text{fill:var(--ink2);font:11px var(--f);font-variant-numeric:tabular-nums}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin-top:6px}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle}
+.orig{display:grid;grid-template-columns:48px 1fr;gap:10px;align-items:center;background:var(--surface);border-radius:14px;padding:10px 12px;box-shadow:var(--shadow);margin-top:14px}
+.orig .thumb{width:48px;height:48px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--panel);border-radius:12px;padding:4px;margin:14px 0 12px}
+.seg button{border-radius:9px;padding:8px 4px;font-size:12.5px;font-weight:600;color:var(--ink2);display:flex;flex-direction:column;align-items:center;gap:3px}
+.seg button.on{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.seg .cnt{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--ink)}
+.an{background:var(--surface);border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:var(--shadow)}
+.an .hd{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start}
+.an .nm{font-weight:600;font-size:14.5px;line-height:1.3}
+.rank{font-family:var(--m);font-weight:600;font-size:13px;width:26px;height:26px;border-radius:8px;background:var(--panel);display:flex;align-items:center;justify-content:center}
+.score{text-align:right}
+.score b{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;display:block;line-height:1}
+.score span{font-size:11px;color:var(--ink2)}
+.meter{height:4px;background:var(--panel);border-radius:2px;margin-top:10px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:2px}
+.why{margin-top:10px;font-size:13px}
+.why summary{color:var(--accent);font-weight:600;list-style:none;cursor:pointer}
+.why summary::-webkit-details-marker{display:none}
+.why ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:5px}
+.why li{display:grid;grid-template-columns:16px 1fr;gap:6px;align-items:start}
+.why li svg{margin-top:2px}
+.pri{background:var(--surface);border-radius:14px;padding:2px 14px;box-shadow:var(--shadow);margin-top:12px}
+.pri summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 0;font-weight:600;cursor:pointer;list-style:none}
+.pri summary::-webkit-details-marker{display:none}
+.pri summary span{font-weight:400;font-size:12.5px;color:var(--ink2);text-align:right}
+.w{display:grid;grid-template-columns:108px 1fr 30px;gap:10px;align-items:center;font-size:13.5px;padding:7px 0}
+.w output{font-family:var(--m);text-align:right;font-size:13px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:4px;border-radius:2px;background:var(--panel);outline:none;margin:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:var(--surface);border:2px solid var(--accent);box-shadow:var(--shadow)}
+input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.pri .foot{display:flex;justify-content:flex-end;padding:4px 0 12px}
+.matrix{overflow-x:auto;background:var(--surface);border-radius:14px;box-shadow:var(--shadow)}
+.matrix table{border-collapse:collapse;min-width:100%;font-size:13px}
+.matrix th,.matrix td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;white-space:nowrap}
+.matrix tr:last-child td{border-bottom:0}
+.matrix th{font-weight:600;color:var(--ink2);font-size:12px;background:var(--surface)}
+.matrix td:first-child,.matrix th:first-child{position:sticky;left:0;background:var(--surface);white-space:normal;min-width:118px;max-width:130px;box-shadow:1px 0 0 var(--line)}
+.matrix td+td,.matrix th+th{min-width:96px;white-space:normal}
+.matrix td.best{color:var(--accent);font-weight:700}
+.matrix .kind{font-size:11px;color:var(--ink2)}
+.pill{font-size:11.5px;font-weight:600;border-radius:6px;padding:2px 7px;white-space:nowrap}
+.pill.ok{background:color-mix(in srgb,var(--led-ok) 15%,transparent);color:var(--led-ok)}
+.pill.warn{background:color-mix(in srgb,var(--led-warn) 16%,transparent);color:var(--led-warn)}
+.empty{padding:36px 12px;text-align:center;color:var(--ink2);display:flex;flex-direction:column;align-items:center;gap:10px}
+.empty b{color:var(--ink);font-size:16px}
+.empty .ill{color:var(--ink2);opacity:.75}
+.ports{display:flex;gap:6px;justify-content:center;padding:48px 0}
+.ports i{width:15px;height:12px;border-radius:2px;border:1.5px solid var(--line);position:relative;background:var(--surface)}
+.ports i::after{content:"";position:absolute;top:-7px;left:4.5px;width:4px;height:3px;border-radius:1px;background:var(--led-off);animation:blink 1.2s infinite}
+.ports i:nth-child(2)::after{animation-delay:.15s}.ports i:nth-child(3)::after{animation-delay:.3s}.ports i:nth-child(4)::after{animation-delay:.45s}
+.ports i:nth-child(5)::after{animation-delay:.6s}.ports i:nth-child(6)::after{animation-delay:.75s}.ports i:nth-child(7)::after{animation-delay:.9s}.ports i:nth-child(8)::after{animation-delay:1.05s}
+@keyframes blink{0%,60%,100%{background:var(--led-off)}20%{background:var(--led-ok)}}
+.rp{position:absolute;border-radius:50%;pointer-events:none;background:currentColor;opacity:.28;transform:scale(0);animation:rp .55s ease-out forwards}
+.btn .rp,.sheet-btn:not(.sec) .rp{background:#fff;opacity:.45}
+@keyframes rp{to{transform:scale(1);opacity:0}}
+.item,.an,.mcat,.cat,.seg button,nav button,.ex button{position:relative;overflow:hidden;transition:transform .12s ease}
+.item:active,.an:active,.ex button:active{transform:scale(.985)}
+nav button:active svg{transform:scale(.85)}
+nav button svg{transition:transform .15s}
+#view>*{animation:rise .32s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.ld{display:flex;flex-direction:column;align-items:center;gap:10px;padding:34px 0 14px;color:var(--accent)}
+.ld svg{overflow:visible}
+.ld .wire{stroke:var(--line);stroke-width:2;stroke-linecap:round}
+.ld .node{fill:var(--surface);stroke:var(--accent);stroke-width:2}
+.ld .pk{fill:#0bccfa;filter:drop-shadow(0 0 3px #0bccfa)}
+.ld .glass{fill:var(--surface);stroke:var(--accent);stroke-width:3}
+.ld .sweep{transform-origin:96px 30px;animation:spin 1.1s linear infinite}
+.ld .handle{stroke:var(--accent);stroke-width:5;stroke-linecap:round}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ld-t{position:relative;height:18px;width:220px;text-align:center;font-size:13px;color:var(--ink2)}
+.ld-t span{position:absolute;inset:0;opacity:0;animation:say 4.5s infinite}
+.ld-t span:nth-child(2){animation-delay:1.5s}.ld-t span:nth-child(3){animation-delay:3s}
+@keyframes say{0%{opacity:0;transform:translateY(5px)}6%,30%{opacity:1;transform:none}36%,100%{opacity:0;transform:translateY(-5px)}}
+.skel{background:var(--surface);border-radius:14px;padding:12px;margin:0 0 10px;display:grid;grid-template-columns:64px 1fr;gap:12px;box-shadow:var(--shadow)}
+.skel i{display:block;border-radius:8px;background:linear-gradient(90deg,var(--panel) 0%,color-mix(in srgb,var(--panel) 55%,var(--surface)) 50%,var(--panel) 100%);background-size:200% 100%;animation:shim 1.2s linear infinite}
+.skel .a{height:64px}.skel .b{height:14px;margin:4px 0 8px}.skel .c{height:12px;width:60%}
+@keyframes shim{from{background-position:200% 0}to{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.ports i::after,.ld .sweep,.ld .pk,.skel i,#view>*,.rp,.brand:active .lens{animation:none}.ld-t span:first-child{opacity:1;animation:none}.btn{transition:none}}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px max(8px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+nav .in{display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:640px}
+nav button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;font-size:11.5px;font-weight:500;color:var(--ink2);position:relative}
+nav button.on{color:var(--accent)}
+nav .badge{position:absolute;top:2px;left:calc(50% + 8px);min-width:17px;height:17px;border-radius:9px;background:var(--cord);color:#fff;font:600 11px/17px var(--m);padding:0 4px}
+.sheet-bg{position:fixed;inset:0;z-index:30;background:rgba(10,15,20,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet-bg[hidden]{display:none}
+.sheet{width:100%;max-width:640px;background:var(--surface);border-radius:18px 18px 0 0;padding:18px max(16px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:10px;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
+.sheet b{font-size:17px}
+.sheet p{margin:0 0 4px}
+.sheet-btn{position:relative;display:flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;padding:14px;font-weight:600;background:var(--accent);color:var(--accent-ink);cursor:pointer;overflow:hidden}
+.sheet-btn:not(.sec){background:var(--grad);box-shadow:var(--glow);text-shadow:0 1px 1px rgba(0,60,110,.25);transition:transform .1s}
+.sheet-btn:active{transform:scale(.97)}
+.sheet-btn.sec{background:var(--panel);color:var(--ink)}
+.sheet-btn span{display:inline-flex}
+.vh{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:20;max-width:88vw;text-align:center;box-shadow:var(--shadow)}
+.sub-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:12.5px;color:var(--ink2)}
+.back{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-weight:600;font-size:14px;padding:14px 0 0}
+</style>
+</head>
+<body>
+<main id="view"></main>
+<div class="sheet-bg" id="ph-sheet" hidden>
+  <div class="sheet" role="dialog" aria-labelledby="ph-title">
+    <b id="ph-title">Поиск по фото</b>
+    <p class="small muted">Наклейка с моделью — найдём точно. Само устройство — определим, что это, и покажем похожие.</p>
+    <label class="sheet-btn"><span id="ph-cam-ico"></span>Сфотографировать<input class="vh" type="file" id="f-cam" accept="image/*" capture="environment"></label>
+    <label class="sheet-btn"><span id="ph-gal-ico"></span>Выбрать из галереи<input class="vh" type="file" id="f-gal" accept="image/*"></label>
+    <button type="button" class="sheet-btn sec" id="ph-cancel">Отмена</button>
+  </div>
+</div>
+<nav><div class="in">
+  <button data-go="search"></button><button data-go="compare"></button><button data-go="subs"></button>
+</div></nav>
+<script>
+"use strict";
+const tg = window.Telegram && Telegram.WebApp;
+const inTg = !!(tg && tg.initData);
+const AUTH = inTg ? "tma " + tg.initData : "dev 1";
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const rub = p => p == null ? "—" : Math.round(p).toLocaleString("ru-RU").replace(/ /g, " ") + " ₽";
+
+// ---------------------------------------------------------------- тема: своя палитра, светлая или тёмная по Telegram
+function applyTheme() {
+  const q = new URLSearchParams(location.search).get("theme");
+  const dark = q ? q === "dark" : inTg ? tg.colorScheme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+  if (tg && tg.setHeaderColor) {
+    const bg = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+    try { tg.setHeaderColor(bg); tg.setBackgroundColor(bg); if (tg.setBottomBarColor) tg.setBottomBarColor(bg); } catch (e) {}
+  }
+}
+applyTheme();
+if (tg) { tg.ready(); tg.expand(); if (tg.onEvent) tg.onEvent("themeChanged", applyTheme); }
+else matchMedia("(prefers-color-scheme: dark)").addEventListener("change", applyTheme);
+
+// ---------------------------------------------------------------- иллюстрации оборудования (собственные, SVG)
+const S = (w, h, body) => `<svg width="${w}" height="${h}" viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+const A = 'fill="var(--accent-soft)"', L = 'fill="var(--accent)" stroke="none"', C = 'fill="var(--cord)" stroke="none"';
+const ART = {
+  switch: `<rect x="8" y="26" width="104" height="30" rx="5" ${A}/><rect x="8" y="26" width="104" height="30" rx="5"/>
+    ${[0,1,2,3,4,5,6,7].map(i => `<rect x="${18 + i * 10.5}" y="36" width="8" height="8" rx="1.2"/><circle cx="${22 + i * 10.5}" cy="49" r="1.4" ${i % 3 ? L : C}/>`).join("")}
+    <circle cx="104" cy="34" r="1.6" ${L}/><path d="M14 56v4M106 56v4"/>`,
+  camera: `<path d="M22 30l52-10a6 6 0 017 4.6l3 13a6 6 0 01-4.6 7.2L28 55a6 6 0 01-7-4.6l-3-13A6 6 0 0122 30z" ${A}/>
+    <path d="M22 30l52-10a6 6 0 017 4.6l3 13a6 6 0 01-4.6 7.2L28 55a6 6 0 01-7-4.6l-3-13A6 6 0 0122 30z"/>
+    <path d="M81 25l14-4M83 41l12 2"/><circle cx="34" cy="42" r="6"/><circle cx="34" cy="42" r="2" ${L}/>
+    <path d="M58 50l6 14M50 66h26"/><circle cx="70" cy="30" r="1.6" ${C}/>`,
+  nvr: `<rect x="10" y="28" width="100" height="26" rx="4" ${A}/><rect x="10" y="28" width="100" height="26" rx="4"/>
+    <path d="M18 36h40M18 42h40M18 48h40"/><circle cx="72" cy="41" r="1.8" ${L}/><circle cx="80" cy="41" r="1.8" ${L}/><circle cx="88" cy="41" r="1.8" ${C}/>
+    <rect x="95" y="36" width="9" height="10" rx="2"/><path d="M18 54v5M102 54v5"/>`,
+  hdd: `<rect x="26" y="10" width="68" height="60" rx="6" ${A}/><rect x="26" y="10" width="68" height="60" rx="6"/>
+    <circle cx="58" cy="36" r="17"/><circle cx="58" cy="36" r="4" ${L}/><path d="M84 58L66 41"/><circle cx="84" cy="58" r="3"/>
+    <circle cx="33" cy="17" r="1.6"/><circle cx="87" cy="17" r="1.6"/><circle cx="33" cy="63" r="1.6"/><path d="M40 63h16" stroke="var(--cord)"/>`,
+  cable: `<ellipse cx="46" cy="40" rx="30" ry="24" ${A}/><ellipse cx="46" cy="40" rx="30" ry="24"/><ellipse cx="46" cy="40" rx="20" ry="15"/><ellipse cx="46" cy="40" rx="10" ry="7"/>
+    <path d="M76 40c10 0 12 8 18 8" stroke="var(--cord)"/><rect x="94" y="41" width="16" height="14" rx="2"/><path d="M98 55v4M102 55v4M106 55v4"/>`,
+  sfp: `<path d="M10 32h72l8 6v6l-8 6H10z" ${A}/><path d="M10 32h72l8 6v6l-8 6H10z"/><path d="M20 32v18M28 41h40"/>
+    <rect x="90" y="36" width="12" height="10" rx="2"/><path d="M102 39c6 0 8-6 12-6M102 43c6 0 8 6 12 6" stroke="var(--cord)"/><circle cx="15" cy="41" r="1.6" ${L}/>`,
+  wifi: `<rect x="18" y="40" width="84" height="22" rx="5" ${A}/><rect x="18" y="40" width="84" height="22" rx="5"/>
+    <path d="M32 40V16M88 40V16"/><circle cx="32" cy="14" r="2.4" ${C}/><circle cx="88" cy="14" r="2.4" ${C}/>
+    <path d="M50 26a14 14 0 0120 0M54 31a8 8 0 0112 0"/><circle cx="60" cy="35" r="1.6" ${L}/>
+    ${[0,1,2,3].map(i => `<circle cx="${34 + i * 8}" cy="51" r="1.5" ${i ? L : C}/>`).join("")}<rect x="74" y="47" width="8" height="8" rx="1.2"/><rect x="86" y="47" width="8" height="8" rx="1.2"/>`,
+  poe: `<rect x="34" y="22" width="52" height="36" rx="5" ${A}/><rect x="34" y="22" width="52" height="36" rx="5"/>
+    <rect x="42" y="34" width="10" height="10" rx="1.2"/><rect x="68" y="34" width="10" height="10" rx="1.2"/>
+    <path d="M60 28v8l-3 4h6l-3 4" stroke="var(--cord)"/><path d="M8 39h26M86 39h26" stroke="var(--cord)"/>`,
+  mc: `<rect x="22" y="26" width="76" height="28" rx="4" ${A}/><rect x="22" y="26" width="76" height="28" rx="4"/>
+    <rect x="30" y="34" width="10" height="10" rx="1.2"/><rect x="74" y="33" width="14" height="12" rx="2"/>
+    <path d="M88 37c8 0 10-6 18-6M88 41c8 0 10 6 18 6" stroke="var(--cord)"/><circle cx="52" cy="40" r="1.6" ${L}/><circle cx="60" cy="40" r="1.6" ${L}/>`,
+  psu: `<rect x="28" y="16" width="64" height="44" rx="5" ${A}/><rect x="28" y="16" width="64" height="44" rx="5"/>
+    <path d="M38 26h44M38 32h44" /><path d="M62 38l-6 8h8l-6 8" stroke="var(--cord)"/>
+    ${[0,1,2,3].map(i => `<circle cx="${40 + i * 6}" cy="${52}" r="1.4" ${L}/>`).join("")}<path d="M92 48h14v10" />`,
+  generic: `<rect x="20" y="18" width="80" height="44" rx="6" ${A}/><rect x="20" y="18" width="80" height="44" rx="6"/><path d="M34 34h52M34 46h30"/>`,
+};
+const CAT = [
+  ["Коммутатор", "switch", "Коммутаторы", "коммутатор"],
+  ["IP-камера", "camera", "IP-камеры", "ip камера"],
+  ["Сетевой видеорегистратор", "nvr", "Видеорегистраторы", "сетевой видеорегистратор"],
+  ["Жёсткий диск", "hdd", "Жёсткие диски", "жесткий диск"],
+  ["Кабель витая пара", "cable", "Витая пара", "кабель витая пара"],
+  ["Оптический модуль SFP", "sfp", "SFP-модули", "sfp модуль"],
+];
+// новые категории: заставки со значком слева; число товаров — на месте плашки рядом со значком
+const CAT_MORE = [
+  ["Wi-Fi роутер / точка доступа", "wifi", "Wi-Fi роутеры и точки доступа", "wi-fi роутер", "wifi"],
+  ["Аналоговая камера (AHD/TVI/CVI)", "camera", "Аналоговые камеры AHD/TVI/CVI", "аналоговая камера ahd", "analog"],
+  ["Аналоговый / гибридный видеорегистратор", "nvr", "Гибридные регистраторы", "гибридный видеорегистратор", "dvr"],
+  ["PoE-инжектор / сплиттер / удлинитель", "poe", "PoE-инжекторы и удлинители", "poe инжектор", "poe"],
+  ["Медиаконвертер", "mc", "Медиаконвертеры", "медиаконвертер", "mc"],
+  ["Блок питания", "psu", "Блоки питания", "блок питания 12в", "psu"],
+];
+const art = (catRu, w = 56, h = 38) => S(w, h, ART[([...CAT, ...CAT_MORE].find(c => c[0] === catRu) || [])[1] || "generic"]);
+
+// ---------------------------------------------------------------- значки интерфейса
+const I = {
+  search: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>',
+  compare: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>',
+  bell: '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 004 0"/></svg>',
+  back: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>',
+  ok: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="var(--led-ok)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3 3 7-7"/></svg>',
+  q: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="var(--led-warn)" stroke-width="2.2" stroke-linecap="round"><circle cx="8" cy="8" r="6"/><path d="M8 5v3.5M8 11h.01"/></svg>',
+  no: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="var(--led-bad)" stroke-width="2.4" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>',
+  mic: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0013 0M12 17.5V21"/></svg>',
+  cam: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/></svg>',
+  diff: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="var(--ink2)" stroke-width="2.2" stroke-linecap="round"><path d="M3 8h10"/></svg>',
+};
+const NAV = {search: [I.search, "Поиск"], compare: [I.compare, "Сравнение"], subs: [I.bell, "Подписки"]};
+$$("nav button").forEach(b => b.innerHTML = NAV[b.dataset.go][0] + `<span>${NAV[b.dataset.go][1]}</span>`);
+
+// ---------------------------------------------------------------- общее
+const GROUPS = [["price","Цена"],["tech","Характеристики"],["brand_tier","Производитель"],["warranty","Гарантия"],["lead_time","Срок поставки"]];
+const DEFAULT_W = {price:35, tech:30, brand_tier:15, warranty:10, lead_time:10};
+let weights = {...DEFAULT_W};
+try { weights = {...DEFAULT_W, ...JSON.parse(localStorage.getItem("sf_w") || "{}")}; } catch (e) {}
+const stack = [];
+let current = null, lastSearch = null, status = null, analogTab = "compatible";
+// Загрузка: пакеты данных бегут по сети к лупе, лупа «сканирует», подписи сменяют друг друга
+const LOADER = `<div class="ld" role="status" aria-label="Загрузка">
+  <svg width="132" height="60" viewBox="0 0 132 60" aria-hidden="true">
+    <path class="wire" d="M8 30H78"/>
+    <circle class="node" cx="8" cy="30" r="5"/><circle class="node" cx="42" cy="30" r="5"/>
+    ${[0, .4, .8].map(d => `<circle class="pk" r="3.2"><animateMotion dur="1.2s" begin="${d}s" repeatCount="indefinite" path="M8 30H80"/></circle>`).join("")}
+    <circle class="glass" cx="96" cy="30" r="15"/>
+    <path class="sweep" d="M96 30L96 17A13 13 0 0 1 108.5 26.5Z" fill="#0bccfa" opacity=".35"/>
+    <path class="handle" d="M107 41l11 11"/>
+  </svg>
+  <div class="ld-t"><span>Ищу у поставщиков…</span><span>Сверяю характеристики…</span><span>Сравниваю цены…</span></div></div>`;
+const SKELETON = LOADER + `<div aria-hidden="true">${'<div class="skel"><i class="a"></i><div><i class="b"></i><i class="c"></i></div></div>'.repeat(3)}</div>`;
+const LENS = `<svg class="lens" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0bccfa"/><stop offset="1" stop-color="#0a9ffb"/></linearGradient>
+  <radialGradient id="lr" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#3b6d97"/><stop offset=".55" stop-color="#16324d"/><stop offset="1" stop-color="#0a1726"/></radialGradient></defs>
+  <rect x="19.2" y="2" width="4.2" height="21.5" rx="1.6" fill="url(#lg)"/><circle cx="11" cy="12.6" r="10.4" fill="url(#lg)"/><circle cx="11" cy="12.6" r="7.6" fill="url(#lr)"/>
+  <g stroke="#0bccfa" stroke-width=".9" opacity=".75">${[0, 60, 120, 180, 240, 300].map(a => `<path d="M11 12.6l3.4-5" transform="rotate(${a} 11 12.6)"/>`).join("")}</g>
+  <circle cx="11" cy="12.6" r="2.1" fill="#0a1726"/><path d="M7.2 8.6a5 5 0 0 1 3.4-1.6" stroke="#fff" stroke-width="1.2" stroke-linecap="round" fill="none" opacity=".8"/></svg>`;
+const TRACE = `<svg class="trace" viewBox="0 0 70 25" aria-hidden="true" fill="none" stroke="#0bccfa" stroke-width="1.3" stroke-linecap="round">
+  <path d="M8 9h22l5-5h20M8 14h40M10 19h18l4 4h26"/><g fill="#0bccfa" stroke="none"><circle cx="55" cy="4" r="1.9"/><circle cx="48" cy="14" r="1.9"/><circle cx="58" cy="23" r="1.9"/></g></svg>`;
+const BRAND = `<button class="brand" onclick="goHome()" aria-label="SearchFast — на главную"><span class="s">Se</span>${LENS}<span class="s">rch</span><span class="f">Fast${TRACE}</span><span class="speed" aria-hidden="true"><i></i><i></i></span></button>`;
+
+const NET_ERR = "Нет связи с сервером. Проверьте интернет и попробуйте ещё раз.";
+// Mini App может открываться с постоянного адреса GitHub Pages, а сервер — за туннелем, адрес которого
+// меняется: тогда текущий адрес сервера лежит в api.json рядом со страницей (его обновляет tools/run_all.py).
+const ON_PAGES = /\.github\.io$/.test(location.hostname);
+let API = "", APIS = [];
+// сначала — мгновенно переключиться на запасной адрес из уже загруженного списка, затем — перечитать api.json
+async function loadApiBase() {
+  if (!ON_PAGES) return false;
+  const alt = APIS.find(u => u !== API);
+  if (alt) { APIS = APIS.filter(u => u !== API); API = alt; return true; }
+  try {
+    const j = await (await fetch("api.json?t=" + Date.now(), {cache: "no-store"})).json();
+    const list = [j.api, ...(j.alt || [])].filter(Boolean).map(u => String(u).replace(/\/$/, ""));
+    const next = list[0] || "";
+    const changed = next !== API; API = next; APIS = list; return changed;
+  } catch (e) { return false; }
+}
+async function api(path, opts = {}) {
+  let r;
+  for (let attempt = 0; ; attempt++) {          // мобильная сеть может оборвать запрос — повторяем до трёх раз
+    try { r = await fetch(API + path, {...opts, headers: {"Content-Type": "application/json", "Authorization": AUTH, ...(opts.headers || {})}}); break; }
+    catch (e) {
+      if (APIS.length > 1 && attempt < 4 && await loadApiBase()) continue;     // есть запасной туннель — сразу на него
+      if (attempt >= 2) { if (attempt < 5 && await loadApiBase()) continue; throw new Error(NET_ERR); }   // сервер переехал — берём новый адрес
+      await new Promise(ok => setTimeout(ok, 700 * (attempt + 1)));
+    }
+  }
+  if (r.status >= 502 && r.status <= 504) {          // туннель умер: если сервер уже на новом адресе — повторяем
+    if (await loadApiBase()) return api(path, opts);
+    throw new Error(NET_ERR);
+  }
+  const data = await r.json().catch(() => ({}));
+  if (r.status === 401) throw new Error("Откройте приложение из Telegram-бота, чтобы сохранять сравнение и подписки.");
+  if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Сервер ответил ошибкой " + r.status);
+  return data;
+}
+function haptic(kind) {
+  try { if (!tg || !tg.HapticFeedback) return; kind === "tap" ? tg.HapticFeedback.selectionChanged() : tg.HapticFeedback.notificationOccurred(kind); } catch (e) {}
+}
+function toast(t, kind = "success") {
+  haptic(kind);
+  const d = document.createElement("div"); d.className = "toast"; d.textContent = t; document.body.appendChild(d);
+  setTimeout(() => d.remove(), 2400);
+}
+function openLink(u) { if (inTg) tg.openLink(u); else window.open(u, "_blank", "noopener"); }
+function render(html) { $("#view").innerHTML = html; window.scrollTo(0, 0); }
+function backLink() { return !inTg && stack.length ? `<button class="back" onclick="back()">${I.back}Назад</button>` : ""; }
+const errbox = (e, retry) => `<div class="errbox">${esc(e.message)}${retry ? `<div style="margin-top:10px"><button class="btn sm" id="${retry}">Повторить</button></div>` : ""}</div>`;
+function fail(e) {
+  render(backLink() + errbox(e, "retry-view"));
+  const v = current; $("#retry-view").onclick = () => go(v.view, v.arg, false);
+}
+function goHome() { lastSearch = null; stack.length = 0; go("search", "", false); }
+window.goHome = goHome;
+const stockCls = s => /^в наличии/.test(s) ? "ok" : /мало|под заказ/.test(s) ? "warn" : /нет в наличии/.test(s) ? "bad" : "";
+const offer = b => b ? `<span class="price">${rub(b.price)}</span>` : `<span class="price none">нет свежих цен</span>`;
+const offerMeta = b => b ? `<span>${esc(b.supplier)}</span><span class="led ${stockCls(b.stock)}">${esc(b.stock)}</span>` : "";
+
+function go(view, arg, push = true) {
+  if (push && current) stack.push(current);
+  current = {view, arg};
+  if (tg && tg.BackButton) stack.length ? tg.BackButton.show() : tg.BackButton.hide();
+  const tab = {product: "search", analogs: "search"}[view] || view;
+  $$("nav button").forEach(b => b.classList.toggle("on", b.dataset.go === tab));
+  ({search: showSearch, product: showProduct, analogs: showAnalogs, compare: showCompare, subs: showSubs})[view](arg);
+}
+function back() { const p = stack.pop(); if (p) go(p.view, p.arg, false); }
+window.back = back; window.go = go;
+if (tg && tg.BackButton) tg.BackButton.onClick(back);
+$$("nav button").forEach(b => b.onclick = () => {
+  haptic("tap");
+  if (b.dataset.go === "search" && current && current.view === "search") return goHome();   // повторное нажатие — на главную
+  stack.length = 0; go(b.dataset.go, null, false);
+});
+async function refreshBadge() {
+  try {
+    const me = await api("/api/me"), b = $("nav [data-go=compare]");
+    const old = b.querySelector(".badge"); if (old) old.remove();
+    if (me.compare.length) b.insertAdjacentHTML("beforeend", `<span class="badge">${me.compare.length}</span>`);
+  } catch (e) {}
+}
+
+// ---------------------------------------------------------------- главная и поиск
+async function showSearch(q) {
+  q = q ?? (lastSearch ? lastSearch.query : "");
+  render(`<div class="top"><div>${BRAND}<div class="tagline">Оборудование для сетей и видеонаблюдения у поставщиков Крыма</div></div>
+      <div class="fresh" id="fresh"></div></div>
+    <form class="search" id="sf"><div class="field">${I.search}<input id="q" type="search" enterkeyhint="search" autocomplete="off"
+      placeholder="Что ищете?" value="${esc(q)}">
+      <button type="button" class="ico" id="b-mic" aria-label="Голосовой поиск">${I.mic}</button>
+      <button type="button" class="ico" id="b-cam" aria-label="Поиск по фото">${I.cam}</button>
+      <button class="btn sm">Найти</button></div>
+</form>
+    <div id="res"></div>`);
+  $("#sf").onsubmit = e => { e.preventDefault(); const v = $("#q").value.trim(); if (v) { $("#q").blur(); runSearch(v); } };
+  $("#b-mic").onclick = toggleVoice;
+  $("#b-cam").onclick = () => { haptic("tap"); photoSheet(true); };
+  $("#q").oninput = e => { if (!e.target.value.trim() && lastSearch) { lastSearch = null; if (current) current.arg = ""; drawHome(); } };
+  if (lastSearch && lastSearch.query === q) drawResults(lastSearch);
+  else if (q) runSearch(q);
+  else drawHome();
+  if (!status) { try { status = await api("/api/status"); } catch (e) {} }
+  if (status && $("#fresh")) {
+    const t = status.data_synced_at ? new Date(status.data_synced_at) : null;
+    $("#fresh").innerHTML = `<span class="led ok">${status.products} товаров</span>${t ? `<br>цены от ${t.toLocaleDateString("ru-RU", {day: "numeric", month: "long"})}` : ""}`;
+    if (!q && !lastSearch) drawHome();
+  }
+}
+function drawHome() {
+  const counts = status ? status.categories : {};
+  $("#res").innerHTML = `<h2>Категории</h2><div class="cats">${CAT.map(([ru, k, label, query]) =>
+      `<button class="cat" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${k}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
+    <h2>Ещё категории</h2><div class="cats">${CAT_MORE.map(([ru, k, label, query, banner]) =>
+      `<button class="cat v2" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${banner}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
+    <h2>Можно спросить так</h2><div class="ex">${["TL-SG1008P", "коммутатор 8 портов poe", "диск для видеонаблюдения 4 тб", "оптика на 20 км", "камера 4 мп уличная"]
+      .map(x => `<button data-q="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+    <p class="small muted" style="margin-top:22px">Найдём товар по артикулу или описанию задачи, подберём совместимую замену и сравним варианты по цене и характеристикам.</p>`;
+  $$("#res [data-q]").forEach(b => b.onclick = () => { haptic("tap"); $("#q").value = b.dataset.q; runSearch(b.dataset.q); });
+}
+async function runSearch(q) {
+  $("#res").innerHTML = SKELETON;
+  try { lastSearch = await api("/api/search?k=20&q=" + encodeURIComponent(q)); if (current) current.arg = q; drawResults(lastSearch); }
+  catch (e) { $("#res").innerHTML = homeLink() + errbox(e, "retry-search"); $("#retry-search").onclick = () => runSearch(q); bindHome(); }
+}
+// ---------------------------------------------------------------- волна от пальца
+document.addEventListener("pointerdown", e => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const el = e.target.closest(".btn, .sheet-btn, .item, .cat, .an, .seg button, nav button, .ex button, .ico");
+  if (!el) return;
+  const r = el.getBoundingClientRect(), d = Math.max(r.width, r.height) * 2.2;
+  const w = document.createElement("span"); w.className = "rp";
+  w.style.cssText = `width:${d}px;height:${d}px;left:${e.clientX - r.left - d / 2}px;top:${e.clientY - r.top - d / 2}px`;
+  if (getComputedStyle(el).position === "static") el.style.position = "relative";
+  el.style.overflow = "hidden"; el.appendChild(w); setTimeout(() => w.remove(), 600);
+}, {passive: true});
+
+// ---------------------------------------------------------------- голос и фото
+const IMG_ICO = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 9"/></svg>';
+function photoSheet(open) {
+  const sh = $("#ph-sheet"); sh.hidden = !open;
+  if (open && !sh.dataset.ready) {
+    sh.dataset.ready = "1";
+    $("#ph-cam-ico").innerHTML = I.cam; $("#ph-gal-ico").innerHTML = IMG_ICO;
+    const pick = e => { const f = e.target.files[0]; e.target.value = ""; photoSheet(false); if (f) photoSearch(f); };
+    $("#f-cam").onchange = pick; $("#f-gal").onchange = pick;
+    $("#ph-cancel").onclick = () => photoSheet(false);
+    sh.onclick = e => { if (e.target === sh) photoSheet(false); };
+  }
+}
+const heard = d => {
+  if (d.recognized) return `<div class="heard"><span class="small muted">Вы сказали</span>«${esc(d.recognized)}»</div>`;
+  if (!d.ocr_lines) return "";
+  const v = d.vision || {};
+  if (d.codes.length) return `<div class="heard"><span class="small muted">На фото артикул</span>${d.codes.slice(0, 3).map(c => `<code>${esc(c)}</code>`).join(" ")}</div>`;
+  const alts = (v.alternatives || []).slice(0, 2).map(a => `<button class="ch" data-alt="${esc(d.brand ? a.query + " " + d.brand : a.query)}">${esc(a.label)}?</button>`).join(" ");
+  if (d.matched_by === "vision") return `<div class="heard"><span class="small muted">На фото${v.category_confidence < 0.6 ? " (не уверен)" : ""}</span><b>${esc(v.label)}</b>${d.brand ? ", " + esc(d.brand) : ""}${alts ? `<div class="meta"><span>Другое:</span>${alts}</div>` : ""}</div>`;
+  return "";
+};
+async function upload(path, field, blob, name) {
+  for (let attempt = 0; ; attempt++) {
+    const fd = new FormData(); fd.append(field, blob, name); fd.append("k", "20");
+    let r;
+    try { r = await fetch(API + path, {method: "POST", body: fd, headers: {"Authorization": AUTH}}); }
+    catch (e) {
+      if (APIS.length > 1 && attempt < 4 && await loadApiBase()) continue;     // есть запасной туннель — сразу на него
+      if (attempt >= 2 && !(attempt < 5 && await loadApiBase())) throw new Error(NET_ERR);
+      await new Promise(ok => setTimeout(ok, 700 * (attempt + 1))); continue;
+    }
+    const data = await r.json().catch(() => ({}));
+    if (r.status >= 502 && r.status <= 504) { if (attempt < 3 && await loadApiBase()) continue; throw new Error(NET_ERR); }
+    if (!r.ok) throw new Error(typeof data.detail === "string" ? data.detail : "Сервер ответил ошибкой " + r.status);
+    return data;
+  }
+}
+async function mediaSearch(path, field, blob, name, label) {
+  $("#res").innerHTML = `<p class="small muted" style="text-align:center;margin:18px 0 0">${label}</p>` + LOADER;
+  try {
+    lastSearch = await upload(path, field, blob, name);
+    $("#q").value = lastSearch.recognized || ""; if (current) current.arg = lastSearch.query;
+    haptic("success"); drawResults(lastSearch);
+  } catch (e) { $("#res").innerHTML = homeLink() + errbox(e); bindHome(); haptic("error"); }
+}
+// Фото с телефона — 3–5 МБ; уменьшаем до 1280 px JPEG (~200–300 КБ) перед отправкой:
+// для распознавания хватает, а на мобильной сети отправка в 10–20 раз легче.
+async function shrink(file, side = 1280) {
+  try {
+    const bmp = await createImageBitmap(file, {imageOrientation: "from-image"});
+    const k = Math.min(1, side / Math.max(bmp.width, bmp.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
+    c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+    const blob = await new Promise(ok => c.toBlob(ok, "image/jpeg", 0.85));
+    return blob && blob.size < file.size ? blob : file;
+  } catch (e) { return file; }                 // старый браузер — отправляем как есть
+}
+async function photoSearch(file) {
+  $("#res").innerHTML = `<p class="small muted" style="text-align:center;margin:18px 0 0">Готовлю фото…</p>` + LOADER;
+  const img = await shrink(file);
+  mediaSearch("/api/search/photo", "image", img, "photo.jpg", "Смотрю, что на фото…");
+}
+let rec = null;
+async function toggleVoice() {
+  haptic("tap");
+  if (rec) { rec.stop(); return; }
+  if (!navigator.mediaDevices || !window.MediaRecorder) return voiceFallback();
+  let stream;
+  try { stream = await navigator.mediaDevices.getUserMedia({audio: true}); } catch (e) { return voiceFallback(); }
+  const type = ["audio/webm;codecs=opus", "audio/mp4", "audio/ogg"].find(t => MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(t)) || "";
+  const chunks = [], mr = new MediaRecorder(stream, type ? {mimeType: type} : undefined), t0 = Date.now();
+  rec = mr;
+  $("#b-mic").classList.add("rec");
+  $("#res").innerHTML = `<div class="recbar"><span class="led bad">Говорите… нажмите ещё раз, чтобы закончить</span><span class="t" id="rec-t">0:00</span></div>`;
+  const tick = setInterval(() => { const s = Math.floor((Date.now() - t0) / 1000); const el = $("#rec-t"); if (el) el.textContent = `0:${String(s).padStart(2, "0")}`; if (s >= 15) mr.stop(); }, 250);
+  mr.ondataavailable = e => e.data.size && chunks.push(e.data);
+  mr.onstop = () => {
+    clearInterval(tick); stream.getTracks().forEach(t => t.stop()); rec = null; $("#b-mic").classList.remove("rec");
+    if (Date.now() - t0 < 700) { drawHome(); return toast("Нажмите, скажите запрос и нажмите ещё раз"); }
+    const blob = new Blob(chunks, {type: mr.mimeType || "audio/webm"});
+    mediaSearch("/api/search/voice", "audio", blob, /mp4/.test(blob.type) ? "voice.mp4" : "voice.webm", "Распознаю речь…");
+  };
+  mr.start();
+}
+function voiceFallback() {
+  $("#res").innerHTML = homeLink() + `<div class="warnbox">Telegram не дал доступ к микрофону в приложении. Отправьте запрос <b>голосовым сообщением боту</b> — он распознает речь и пришлёт результаты.</div>`;
+  bindHome();
+}
+const homeLink = () => `<button class="back home-link" style="padding:0 0 12px">${I.back}Все категории</button>`;
+const bindHome = () => { const h = $("#res .home-link"); if (h) h.onclick = () => { haptic("tap"); $("#q").value = ""; goHome(); }; };
+function drawResults(d) {
+  const u = d.understood;
+  if (u.out_of_domain) {
+    const v = d.vision;
+    $("#res").innerHTML = homeLink() + `<div class="empty"><div class="ill">${S(120, 80, ART.generic)}</div><b>${v ? "На фото, похоже, " + esc(v.label) + ". Такого в каталоге нет" : "Такого в каталоге нет"}</b>
+      <div class="small">Здесь коммутаторы, IP-камеры, видеорегистраторы, жёсткие диски, витая пара и SFP-модули.</div></div>`;
+    bindHome(); return;
+  }
+  const tags = [];
+  if (u.category_ru) tags.push(`<span class="tag">${esc(u.category_ru)}</span>`);
+  u.constraints.forEach(c => tags.push(`<span class="tag">${esc(c.name)}: ${esc(c.value)}</span>`));
+  if (u.exact_sku) tags.push(`<span class="tag">точный артикул</span>`);
+  const how = {bm25: "по словам", dense: "по смыслу", attrs: "по характеристикам"};
+  const ms = Math.round(Object.values(d.timings_ms).reduce((a, b) => a + b, 0));
+  $("#res").innerHTML = homeLink() + heard(d) + (tags.length ? `<div class="understood"><span class="muted">Понял как</span>${tags.join("")}</div>` : "")
+    + (d.hits.length ? d.hits.map(h => `<button class="item" data-id="${h.id}">
+        <div class="thumb">${art(h.category_ru)}</div>
+        <div><div class="t">${esc(h.title)}</div>
+          <div class="meta">${offer(h.best)}${offerMeta(h.best)}</div>
+          <div class="meta">${h.exact_sku ? `<span class="ch hit">артикул совпал</span>` : ""}
+            ${Object.entries(h.ranks || {}).filter(([k, r]) => how[k] && r <= 10).map(([k]) => `<span class="ch">${how[k]}</span>`).join("")}
+            ${h.offers.length > 1 ? `<span>${h.offers.length} поставщика</span>` : ""}</div></div></button>`).join("")
+      : `<div class="empty"><b>Ничего не нашлось</b><div class="small">Попробуйте артикул или опишите задачу иначе</div></div>`)
+    + `<p class="small muted">Найдено за ${ms} мс. Метки под товаром — какими способами поиска он найден.</p>`;
+  $$("#res .item").forEach(c => c.onclick = () => { haptic("tap"); go("product", +c.dataset.id); });
+  $$("#res [data-alt]").forEach(b => b.onclick = () => { haptic("tap"); runSearch(b.dataset.alt); });
+  bindHome();
+}
+
+// ---------------------------------------------------------------- карточка товара
+async function showProduct(pid) {
+  render(LOADER);
+  let p; try { p = await api("/api/products/" + pid); } catch (e) { return fail(e); }
+  const fresh = o => o.checked_at && Date.now() - new Date(o.checked_at) <= 7 * 864e5;
+  render(backLink() + `<div class="hero"><div class="pic">${art(p.category_ru, 180, 120)}
+      ${p.mpn ? `<span class="sku">${esc(p.mpn)}</span>` : ""}</div>
+    <div class="body"><div class="cat-line">${esc(p.category_ru)}${p.tier ? " · " + esc(p.tier) : ""}</div>
+      <h1>${esc(p.title)}</h1>
+      <div class="best"><div><div class="small muted">Лучшая цена</div>${offer(p.best)}</div>
+        <div class="small" style="text-align:right;line-height:1.7">${p.best ? `${esc(p.best.supplier)}<br><span class="led ${stockCls(p.best.stock)}">${esc(p.best.stock)}</span>` : ""}</div></div></div></div>
+    <div class="actions"><button class="btn" id="b-an">Подобрать аналог</button>
+      <button class="btn sec" id="b-cmp">Сравнить</button><button class="btn sec" id="b-sub">Следить</button></div>
+    <h2>Предложения</h2><div class="list">${p.offers.length ? p.offers.map(o => `<div class="row"><div class="grow"><b>${esc(o.supplier)}</b>
+        <div class="small muted"><span class="led ${stockCls(o.stock)}">${esc(o.stock)}</span> · ${o.checked_at ? new Date(o.checked_at).toLocaleDateString("ru-RU", {day: "numeric", month: "short"}) : "—"}${fresh(o) ? "" : ` · <span class="stale">цена устарела</span>`}</div></div>
+        <span class="price" style="font-size:15px">${rub(o.price)}</span>${o.url ? `<a href="#" data-url="${esc(o.url)}">сайт</a>` : ""}</div>`).join("")
+      : `<div class="row muted">Активных предложений нет</div>`}</div>
+    <h2>История цены</h2>${chart(p.price_history)}
+    <h2>Характеристики</h2><div class="list">${p.specs.length ? p.specs.map(s => `<button class="spec ${s.critical ? "crit" : ""}">
+        <span class="k">${esc(s.name)}</span><span class="v">${esc(s.value)}</span>
+        <span class="src">${s.evidence ? `«${esc(s.evidence)}» — ${esc(s.supplier || "")}${s.sources > 1 ? `, подтверждают ${s.sources} поставщика` : ""}` : "Определено по обозначению модели"}</span></button>`).join("")
+      : `<div class="row muted">Характеристики не извлечены</div>`}</div>
+    <div class="note"><i></i>важны для совместимости · нажмите на строку, чтобы увидеть источник</div>
+    ${p.conflicts.length ? `<div class="warnbox">Поставщики расходятся: ${esc(p.conflicts.join(", "))}. Эти значения не используются при подборе.</div>` : ""}
+    <h2>Как называют поставщики</h2><div class="list">${p.supplier_titles.map(s => `<div class="row"><div class="grow"><div class="small muted">${esc(s.supplier)}</div>${esc(s.title)}</div></div>`).join("")}</div>`);
+  $$("[data-url]").forEach(a => a.onclick = e => { e.preventDefault(); openLink(a.dataset.url); });
+  $$(".spec").forEach(s => s.onclick = () => s.classList.toggle("open"));
+  $("#b-an").onclick = () => { haptic("tap"); go("analogs", pid); };
+  $("#b-cmp").onclick = async () => {
+    try { const r = await api("/api/me/compare", {method: "POST", body: JSON.stringify({product_id: pid})});
+      $("#b-cmp").classList.add("on"); $("#b-cmp").textContent = "В сравнении";
+      toast(r.reset ? "Другая категория — сравнение начато заново" : `В сравнении: ${r.compare.length}`); refreshBadge();
+    } catch (e) { toast(e.message, "error"); } };
+  $("#b-sub").onclick = async () => {
+    try { await api("/api/me/subscriptions", {method: "POST", body: JSON.stringify({product_id: pid, kind: "any_change"})});
+      $("#b-sub").classList.add("on"); $("#b-sub").textContent = "Слежу";
+      toast("Бот напишет, когда изменится цена или наличие");
+    } catch (e) { toast(e.message, "error"); } };
+}
+function chart(hist) {
+  const pts = hist.filter(h => h.price != null);
+  if (pts.length < 2) return `<div class="chart small muted">История начнёт копиться после следующих обновлений прайсов.</div>`;
+  const W = 340, H = 150, L = 4, R = 6, T = 20, B = 20;
+  const ts = pts.map(h => +new Date(h.at)), ps = pts.map(h => h.price);
+  const t0 = Math.min(...ts), t1 = Math.max(...ts), lo = Math.min(...ps), hi = Math.max(...ps), pad = (hi - lo) * 0.15 || hi * 0.05;
+  const x = t => L + (W - L - R) * (t1 === t0 ? 0.5 : (t - t0) / (t1 - t0));
+  const y = p => T + (H - T - B) * (1 - (p - (lo - pad)) / ((hi + pad) - (lo - pad)));
+  const colors = ["var(--accent)", "var(--cord)", "var(--led-ok)", "var(--ink2)"];
+  const sups = [...new Set(pts.map(h => h.supplier))];
+  const series = sups.map((s, i) => {
+    const q = pts.filter(h => h.supplier === s).sort((a, b) => new Date(a.at) - new Date(b.at));
+    const line = q.map(h => `${x(+new Date(h.at)).toFixed(1)},${y(h.price).toFixed(1)}`).join(" ");
+    const last = q[q.length - 1];
+    return `<polyline fill="none" stroke="${colors[i % 4]}" stroke-width="2.5" stroke-linejoin="round" points="${line}"/>`
+      + `<circle cx="${x(+new Date(last.at))}" cy="${y(last.price)}" r="4" fill="${colors[i % 4]}"/>`;
+  }).join("");
+  const d = t => new Date(t).toLocaleDateString("ru-RU", {day: "numeric", month: "short"});
+  return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="История цены">
+      <line x1="${L}" x2="${W - R}" y1="${y(hi)}" y2="${y(hi)}" stroke="var(--line)" stroke-dasharray="4 4"/>
+      <line x1="${L}" x2="${W - R}" y1="${y(lo)}" y2="${y(lo)}" stroke="var(--line)" stroke-dasharray="4 4"/>
+      <text x="${L}" y="${y(hi) - 6}">${rub(hi)}</text><text x="${L}" y="${y(lo) + 15}">${rub(lo)}</text>
+      <text x="${L}" y="${H - 3}">${d(t0)}</text><text x="${W - R}" y="${H - 3}" text-anchor="end">${d(t1)}</text>${series}</svg>
+    <div class="legend">${sups.map((s, i) => `<span><i style="background:${colors[i % 4]}"></i>${esc(s)}</span>`).join("")}</div></div>`;
+}
+
+// ---------------------------------------------------------------- приоритеты (веса TOPSIS)
+function priorities(onChange, open) {
+  const sum = () => GROUPS.filter(([k]) => weights[k]).sort((a, b) => weights[b[0]] - weights[a[0]]).slice(0, 2).map(([, n]) => n.toLowerCase()).join(" и ");
+  setTimeout(() => {
+    let t;
+    GROUPS.forEach(([k]) => $("#w-" + k).oninput = e => {
+      weights[k] = +e.target.value; $("#o-" + k).textContent = weights[k]; $("#w-sum").textContent = "в первую очередь " + sum();
+      try { localStorage.setItem("sf_w", JSON.stringify(weights)); } catch (er) {}
+      clearTimeout(t); t = setTimeout(onChange, 250);
+    });
+    $("#w-reset").onclick = () => { weights = {...DEFAULT_W};
+      GROUPS.forEach(([k]) => { $("#w-" + k).value = weights[k]; $("#o-" + k).textContent = weights[k]; });
+      $("#w-sum").textContent = "в первую очередь " + sum(); onChange(); };
+  });
+  return `<details class="pri" ${open ? "open" : ""}><summary>Что для вас важнее <span id="w-sum">в первую очередь ${sum()}</span></summary>
+    ${GROUPS.map(([k, n]) => `<div class="w"><label for="w-${k}">${n}</label><input id="w-${k}" type="range" min="0" max="100" value="${weights[k]}"><output id="o-${k}">${weights[k]}</output></div>`).join("")}
+    <div class="foot"><button class="btn sec sm" id="w-reset" type="button">По умолчанию</button></div></details>`;
+}
+const wq = () => GROUPS.map(([k]) => `${k}=${weights[k] / 100}`).join("&");
+const why = (items, icon) => items.map(x => `<li>${icon}<span>${esc(x)}</span></li>`).join("");
+
+// ---------------------------------------------------------------- аналоги
+async function showAnalogs(pid) {
+  render(LOADER);
+  let first = true;
+  const load = async () => {
+    let d; try { d = await api(`/api/analogs/${pid}?${wq()}`); } catch (e) { return fail(e); }
+    const o = d.original;
+    if (first) {
+      first = false;
+      render(backLink() + `<div class="orig"><div class="thumb">${art(o.category_ru, 40, 28)}</div><div><div class="small muted">Замена для</div>
+          <div style="font-weight:600;line-height:1.3">${esc(o.title)}</div></div></div>
+        ${o.gaps.length ? `<div class="warnbox">У оригинала не указано: ${esc(o.gaps.join(", "))}. По этим характеристикам совместимость проверить нельзя.</div>` : ""}
+        ${priorities(load, false)}<div id="an-body"></div>`);
+    }
+    const tabs = [["compatible", "Совместимы", "ok"], ["needs_check", "Уточнить", "warn"], ["incompatible", "Не подходят", "bad"]];
+    const all = d[analogTab], rows = analogTab === "incompatible" ? all.slice(0, 30) : all;
+    $("#an-body").innerHTML = `<div class="seg">${tabs.map(([k, n, c]) => `<button data-t="${k}" class="${k === analogTab ? "on" : ""}">
+        <span class="cnt">${d[k].length}</span><span class="led ${c}">${n}</span></button>`).join("")}</div>`
+      + (rows.length ? rows.map(v => analogTab === "incompatible"
+        ? `<div class="an"><div class="nm">${esc(v.title)}</div><div class="why"><ul>${why(v.reasons, I.no)}</ul></div></div>`
+        : `<div class="an"><div class="hd"><span class="rank">${v.rank}</span>
+            <button style="text-align:left" data-id="${v.id}"><div class="nm">${esc(v.title)}</div>
+              <div class="meta">${offer(v.offer)}${offerMeta(v.offer)}</div></button>
+            <div class="score"><b>${v.closeness != null ? Math.round(v.closeness * 100) : "—"}</b><span>из 100</span></div></div>
+          <div class="meter"><i style="width:${(v.closeness || 0) * 100}%"></i></div>
+          ${v.dominated_by.length ? `<div class="small" style="margin-top:8px;color:var(--led-warn)">Есть вариант лучше по всем критериям: ${esc(v.dominated_by[0])}</div>` : ""}
+          <details class="why"><summary>${analogTab === "compatible" ? "Почему подходит" : "Что уточнить"}</summary><ul>${why(v.passed, I.ok)}${why(v.problems, I.q)}${why(v.warnings, I.diff)}</ul>
+            ${v.imputed.length ? `<div class="small muted" style="margin-top:6px">Неизвестно, засчитано как худшее: ${esc(v.imputed.join(", "))}</div>` : ""}</details></div>`).join("")
+        : `<div class="empty"><b>${analogTab === "compatible" ? "Полностью совместимых нет" : "Нет вариантов"}</b>${analogTab === "compatible" && d.needs_check.length ? `<div class="small">Загляните во вкладку «Уточнить»: там варианты, у которых не хватает данных для проверки.</div>` : ""}</div>`)
+      + (all.length > rows.length ? `<p class="small muted">Показаны первые ${rows.length} из ${all.length}</p>` : "")
+      + `<p class="small muted">Оценка — близость к идеальному варианту по методу TOPSIS с вашими приоритетами. ${d.no_offer.length ? `Ещё ${d.no_offer.length} подходящих без свежей цены не показаны. ` : ""}Расчёт ${d.took_ms} мс.</p>`;
+    $$(".seg button").forEach(b => b.onclick = () => { haptic("tap"); analogTab = b.dataset.t; load(); });
+    $$("#an-body [data-id]").forEach(t => t.onclick = () => go("product", +t.dataset.id));
+  };
+  await load();
+}
+
+// ---------------------------------------------------------------- сравнение
+async function showCompare() {
+  render(LOADER);
+  let me; try { me = await api("/api/me"); } catch (e) { return fail(e); }
+  const items = me.compare;
+  if (items.length < 2) {
+    render(`<div class="top"><h1>Сравнение</h1></div><div class="empty"><div class="ill">${S(150, 100, ART.switch)}</div>
+      <b>${items.length ? "Нужен ещё хотя бы один товар" : "Список сравнения пуст"}</b>
+      <div class="small">${items.length ? esc(items[0].title) + " уже в списке. " : ""}Откройте товары одной категории и нажмите «Сравнить».</div>
+      <button class="btn" onclick="go('search', null, false)">К поиску</button></div>`);
+    return;
+  }
+  render(`<div class="top"><h1>Сравнение</h1><button class="btn sec sm" id="cmp-clear">Очистить</button></div>` + priorities(draw, false) + `<div id="cmp">${LOADER}</div>`);
+  $("#cmp-clear").onclick = async () => { await api("/api/me/compare/0", {method: "DELETE"}); refreshBadge(); showCompare(); };
+  async function draw() {
+    let d; try {
+      d = await api("/api/compare", {method: "POST", body: JSON.stringify({ids: items.map(i => i.id), weights: Object.fromEntries(GROUPS.map(([k]) => [k, weights[k] / 100]))})});
+    } catch (e) { $("#cmp").innerHTML = errbox(e, "retry-cmp"); $("#retry-cmp").onclick = draw; return; }
+    const best = d.criteria.map((c, j) => { const v = d.rows.map(r => r.raw[j]).filter(x => x != null);
+      return v.length > 1 && new Set(v).size > 1 ? (c.kind === "cost" ? Math.min(...v) : Math.max(...v)) : null; });
+    $("#cmp").innerHTML = `<h2>${esc(d.category_ru)} · рейтинг</h2>`
+      + d.rows.map(r => `<div class="an"><div class="hd"><span class="rank">${r.rank}</span>
+          <button style="text-align:left" data-id="${r.id}"><div class="nm">${esc(r.title)}</div>
+            <div class="meta">${offer(r.offer)}${r.pareto ? `<span class="pill ok">оптимален по Парето</span>` : `<span class="pill warn">есть вариант лучше</span>`}</div></button>
+          <div class="score"><b>${r.closeness != null ? Math.round(r.closeness * 100) : "—"}</b><span>из 100</span></div></div>
+          <div class="meter"><i style="width:${(r.closeness || 0) * 100}%"></i></div>
+          <div class="sub-foot"><span>${r.imputed.length ? "нет данных: " + esc(r.imputed.slice(0, 2).join(", ")) : ""}</span><button class="btn sec sm" data-rm="${r.id}">Убрать</button></div></div>`).join("")
+      + (d.no_offer.length ? `<p class="small muted">Без свежей цены, в расчёт не вошли: ${esc(d.no_offer.map(x => x.title).join("; "))}</p>` : "")
+      + `<h2>Характеристики рядом</h2><div class="matrix"><table><tr><th>Критерий</th>${d.rows.map(r => `<th>№${r.rank}</th>`).join("")}</tr>`
+      + d.criteria.map((c, j) => d.rows.every(r => r.values[j] === "—") ? "" : `<tr><td>${esc(c.name)}<div class="kind">вес ${Math.round(c.weight * 100)}% · ${c.kind === "cost" ? "↓ лучше" : "↑ лучше"}</div></td>${d.rows.map(r =>
+          `<td class="${best[j] != null && r.raw[j] === best[j] ? "best" : ""}">${esc(r.values[j])}</td>`).join("")}</tr>`).join("")
+      + `</table></div><p class="small muted">Лучшее значение в строке выделено цветом. Строки, где данных нет ни у одного товара, скрыты.</p>`;
+    $$("#cmp [data-id]").forEach(t => t.onclick = () => go("product", +t.dataset.id));
+    $$("#cmp [data-rm]").forEach(b => b.onclick = async () => { await api("/api/me/compare/" + b.dataset.rm, {method: "DELETE"}); refreshBadge(); showCompare(); });
+  }
+  draw();
+}
+
+// ---------------------------------------------------------------- подписки
+async function showSubs() {
+  render(LOADER);
+  let me; try { me = await api("/api/me"); } catch (e) { return fail(e); }
+  render(`<div class="top"><h1>Подписки</h1></div><p class="small muted" style="margin:6px 0 14px">Бот напишет в Telegram, когда у товара изменится цена или наличие. Цены обновляются раз в сутки.</p>`
+    + (me.subscriptions.length ? me.subscriptions.map(s => `<div class="item" style="cursor:default"><div class="thumb">${art(s.product.category_ru)}</div>
+        <div><button style="text-align:left" data-id="${s.product_id}"><div class="t">${esc(s.product.title)}</div></button>
+          <div class="meta">${offer(s.product.best)}${offerMeta(s.product.best)}</div>
+          <div class="sub-foot"><span>${esc(s.kind_ru)} · с ${new Date(s.created_at).toLocaleDateString("ru-RU", {day: "numeric", month: "short"})}</span>
+            <button class="btn sec sm" data-un="${s.id}">Отписаться</button></div></div></div>`).join("")
+      : `<div class="empty"><div class="ill">${S(150, 100, ART.hdd)}</div><b>Пока ни на что не подписаны</b><div class="small">Откройте товар и нажмите «Следить».</div></div>`)
+    + `<p class="small muted" style="margin-top:20px">${inTg ? "Вход через Telegram" : "Демонстрационный режим в браузере"}${me.user.first_name ? " · " + esc(me.user.first_name) : ""}</p>`);
+  $$("[data-id]").forEach(t => t.onclick = () => go("product", +t.dataset.id));
+  $$("[data-un]").forEach(b => b.onclick = async () => { await api("/api/me/subscriptions/" + b.dataset.un, {method: "DELETE"}); toast("Подписка отменена"); showSubs(); });
+}
+
+// ---------------------------------------------------------------- старт
+(async function start() {
+  await loadApiBase();
+  const u = new URLSearchParams(location.search);
+  const sp = (tg && tg.initDataUnsafe && tg.initDataUnsafe.start_param) || "";
+  const pid = +(u.get("p") || (sp.startsWith("p") ? sp.slice(1) : 0));
+  const view = u.get("view");
+  refreshBadge();
+  if (view === "compare" || view === "subs") return go(view, null, false);
+  if (pid && view === "analogs") { current = {view: "product", arg: pid}; return go("analogs", pid); }
+  if (pid) return go("product", pid, false);
+  go("search", u.get("q") || "", false);
+})();
+</script>
+</body>
+</html>
