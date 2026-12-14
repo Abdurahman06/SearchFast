@@ -24,7 +24,7 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.client.session.aiohttp import AiohttpSession
 from aiogram.exceptions import TelegramAPIError, TelegramForbiddenError
 from aiogram.filters import Command, CommandObject, CommandStart
-from aiogram.types import (BotCommand, ReplyKeyboardRemove, CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, MenuButtonWebApp,
+from aiogram.types import (BotCommand, BufferedInputFile, ReplyKeyboardRemove, CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, MenuButtonWebApp,
                            Message, WebAppInfo)
 
 from ..tgauth import bot_secret
@@ -60,6 +60,14 @@ class Api:
 
     async def post(self, path, uid=None, body=None):
         return await self._req("POST", path, uid, json=body)
+
+    async def post_bytes(self, path, body=None) -> bytes:
+        if self.http is None:
+            self.http = aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=60))
+        async with self.http.post(self.base + path, json=body, headers={"Authorization": f"bot {self.secret}"}) as r:
+            if r.status >= 400:
+                raise ApiError(f"ошибка {r.status}")
+            return await r.read()
 
     async def upload(self, path, field: str, filename: str, data: bytes, content_type: str):
         form = aiohttp.FormData()
@@ -171,6 +179,28 @@ def build_router(api: Api, webapp: str | None) -> Router:
             markup = kb(buttons, [webapp_button("📱 Все результаты", webapp, "?q=" + quote(q))])
         await m.answer((head + "\n\n" if head else "") + texts.search_results(data), reply_markup=markup)
 
+    async def send_kit(m: Message, body: dict):
+        await m.bot.send_chat_action(m.chat.id, "upload_document")
+        kit = await safe(m, api.post("/api/kit", body=body))
+        if kit is None:
+            return
+        await m.answer(texts.kit(kit), reply_markup=kb(
+            [webapp_button("📱 Открыть и заменить позиции", webapp, "?view=kit&q=" + quote(body.get("text", "")))]))
+        if kit["items"]:
+            data = await api.post_bytes("/api/kit/xlsx", kit["request"])
+            await m.answer_document(BufferedInputFile(data, filename=f"smeta_{kit['request']['cameras']}cam.xlsx"),
+                                    caption="Смета в Excel: позиции, цены, поставщики и проверки совместимости")
+
+    @r.message(Command("kit"))
+    async def kit_cmd(m: Message, command: CommandObject):
+        if not command.args:
+            return await m.answer(texts.KIT_HELP)
+        await send_kit(m, {"text": command.args[:300]})
+
+    @r.message(F.text & F.text.regexp(texts.KIT_INTENT))
+    async def kit_text(m: Message):
+        await send_kit(m, {"text": m.text.strip()[:300]})
+
     @r.message(F.text & ~F.text.startswith("/"))
     async def search(m: Message):
         q = m.text.strip()[:200]
@@ -277,8 +307,14 @@ async def notifier(bot: Bot, api: Api, period: int = 60) -> None:
         try:
             for n in await api.get("/api/notifications/pending"):
                 try:
-                    await bot.send_message(n["user_id"], n["text"], reply_markup=kb(
-                        [InlineKeyboardButton(text="Открыть товар", callback_data=f"p:{n['product_id']}")]))
+                    kit_req = (n.get("payload") or {}).get("kit")
+                    if kit_req:
+                        data = await api.post_bytes("/api/kit/xlsx", kit_req)
+                        await bot.send_document(n["user_id"], BufferedInputFile(
+                            data, filename=f"smeta_{kit_req.get('cameras', '')}cam.xlsx"), caption=n["text"])
+                    else:
+                        await bot.send_message(n["user_id"], n["text"], reply_markup=kb(
+                            [InlineKeyboardButton(text="Открыть товар", callback_data=f"p:{n['product_id']}")]))
                 except TelegramForbiddenError:
                     log.info("пользователь %s заблокировал бота", n["user_id"])
                 except TelegramAPIError:
@@ -306,6 +342,7 @@ async def run() -> None:
     dp = Dispatcher()
     dp.include_router(build_router(api, webapp))
     await bot.set_my_commands([BotCommand(command="start", description="Начало"),
+                               BotCommand(command="kit", description="Собрать систему видеонаблюдения под объект"),
                                BotCommand(command="compare", description="Список сравнения"),
                                BotCommand(command="subs", description="Мои подписки"),
                                BotCommand(command="status", description="Актуальность данных"),

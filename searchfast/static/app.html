@@ -208,10 +208,40 @@ nav button svg{transition:transform .15s}
 @keyframes shim{from{background-position:200% 0}to{background-position:0 0}}
 @media (prefers-reduced-motion:reduce){.ports i::after,.ld .sweep,.ld .pk,.skel i,#view>*,.rp,.brand:active .lens{animation:none}.ld-t span:first-child{opacity:1;animation:none}.btn{transition:none}}
 nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);display:flex;justify-content:center;padding:6px max(8px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
-nav .in{display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:640px}
+nav .in{display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:640px}
 nav button{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 0;font-size:11.5px;font-weight:500;color:var(--ink2);position:relative}
 nav button.on{color:var(--accent)}
 nav .badge{position:absolute;top:2px;left:calc(50% + 8px);min-width:17px;height:17px;border-radius:9px;background:var(--cord);color:#fff;font:600 11px/17px var(--m);padding:0 4px}
+.kitcta{display:flex;gap:14px;align-items:center;width:100%;text-align:left;background:var(--grad);color:#fff;border-radius:16px;padding:16px;box-shadow:var(--glow);margin:4px 0 2px;position:relative;overflow:hidden}
+.kitcta b{display:block;font-size:16px;margin-bottom:2px}
+.kitcta span span{font-size:13px;opacity:.92;line-height:1.35}
+.kitcta .kc-ico{flex:none;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center}
+.kf{background:var(--surface);border-radius:16px;padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
+.kf textarea{width:100%;min-height:62px;resize:vertical;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);font:15px var(--f);padding:10px 12px}
+.kr{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font-size:14px}
+.kr .lab{color:var(--ink2);font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.chips2{display:flex;flex-wrap:wrap;gap:6px}
+.chips2 button{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13.5px;background:var(--bg)}
+.chips2 button.on{background:var(--grad);color:#fff;border-color:transparent}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.step button{width:40px;height:38px;font-size:20px;background:var(--bg)}
+.step input{width:56px;height:38px;border:0;text-align:center;font:600 16px var(--f);background:var(--surface);color:var(--ink)}
+.kr input.num{width:110px;height:38px;border:1px solid var(--line);border-radius:10px;padding:0 10px;font:15px var(--f);background:var(--bg);color:var(--ink)}
+.ksum{background:var(--surface);border-radius:16px;padding:14px 16px;box-shadow:var(--shadow);margin-top:14px}
+.ksum .tot{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.kbadges{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.kline{background:var(--surface);border-radius:14px;padding:12px 14px;margin-bottom:10px;box-shadow:var(--shadow)}
+.kline .rl{font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.kline .nm{font-weight:600;line-height:1.3;margin:3px 0 6px}
+.kline .pr{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:13.5px;color:var(--ink2)}
+.kline .pr b{color:var(--ink);font-size:16px}
+.kalts{margin-top:8px;display:flex;flex-direction:column;gap:6px}
+.kalts button{display:flex;justify-content:space-between;gap:10px;text-align:left;font-size:13px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--bg)}
+.kalts b{white-space:nowrap}
+.kchk{display:grid;grid-template-columns:18px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.kchk:last-child{border-bottom:0}
+.kchk b{display:block;font-size:14px}
+.kact{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
 .sheet-bg{position:fixed;inset:0;z-index:30;background:rgba(10,15,20,.45);display:flex;align-items:flex-end;justify-content:center}
 .sheet-bg[hidden]{display:none}
 .sheet{width:100%;max-width:640px;background:var(--surface);border-radius:18px 18px 0 0;padding:18px max(16px,env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:flex;flex-direction:column;gap:10px;box-shadow:0 -8px 30px rgba(0,0,0,.18)}
@@ -240,7 +270,7 @@ nav .badge{position:absolute;top:2px;left:calc(50% + 8px);min-width:17px;height:
   </div>
 </div>
 <nav><div class="in">
-  <button data-go="search"></button><button data-go="compare"></button><button data-go="subs"></button>
+  <button data-go="search"></button><button data-go="kit"></button><button data-go="compare"></button><button data-go="subs"></button>
 </div></nav>
 <script>
 "use strict";
@@ -334,7 +364,8 @@ const I = {
   cam: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2.5h7L17 8h3v11H4z"/><circle cx="12" cy="13.5" r="3.5"/></svg>',
   diff: '<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="var(--ink2)" stroke-width="2.2" stroke-linecap="round"><path d="M3 8h10"/></svg>',
 };
-const NAV = {search: [I.search, "Поиск"], compare: [I.compare, "Сравнение"], subs: [I.bell, "Подписки"]};
+I.kit = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/><circle cx="17.5" cy="6.5" r="1.4" fill="currentColor" stroke="none"/></svg>';
+const NAV = {search: [I.search, "Поиск"], kit: [I.kit, "Объект"], compare: [I.compare, "Сравнение"], subs: [I.bell, "Подписки"]};
 $$("nav button").forEach(b => b.innerHTML = NAV[b.dataset.go][0] + `<span>${NAV[b.dataset.go][1]}</span>`);
 
 // ---------------------------------------------------------------- общее
@@ -429,7 +460,7 @@ function go(view, arg, push = true) {
   if (tg && tg.BackButton) stack.length ? tg.BackButton.show() : tg.BackButton.hide();
   const tab = {product: "search", analogs: "search"}[view] || view;
   $$("nav button").forEach(b => b.classList.toggle("on", b.dataset.go === tab));
-  ({search: showSearch, product: showProduct, analogs: showAnalogs, compare: showCompare, subs: showSubs})[view](arg);
+  ({search: showSearch, product: showProduct, analogs: showAnalogs, compare: showCompare, subs: showSubs, kit: showKit})[view](arg);
 }
 function back() { const p = stack.pop(); if (p) go(p.view, p.arg, false); }
 window.back = back; window.go = go;
@@ -475,7 +506,9 @@ async function showSearch(q) {
 }
 function drawHome() {
   const counts = status ? status.categories : {};
-  $("#res").innerHTML = `<h2>Категории</h2><div class="cats">${CAT.map(([ru, k, label, query]) =>
+  $("#res").innerHTML = `<button class="kitcta" onclick="go('kit')"><span class="kc-ico">${I.kit}</span><span><b>Собрать систему под объект</b>
+      <span>Камеры, регистратор, диски, PoE и кабель — с проверкой совместимости и сметой</span></span></button>
+    <h2>Категории</h2><div class="cats">${CAT.map(([ru, k, label, query]) =>
       `<button class="cat" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${k}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
     <h2>Ещё категории</h2><div class="cats">${CAT_MORE.map(([ru, k, label, query, banner]) =>
       `<button class="cat v2" data-q="${esc(query)}" aria-label="${label}"><img src="static/img/cat-${banner}.webp" alt="${label}" decoding="async">${counts[ru] ? `<span class="c">${counts[ru]} в каталоге</span>` : ""}</button>`).join("")}</div>
@@ -799,6 +832,98 @@ async function showSubs() {
   $$("[data-un]").forEach(b => b.onclick = async () => { await api("/api/me/subscriptions/" + b.dataset.un, {method: "DELETE"}); toast("Подписка отменена"); showSubs(); });
 }
 
+// ---------------------------------------------------------------- система под объект
+const KIT = {req: {text: "", cameras: 4, outdoor: true, resolution: 4, days: 30, trace_m: 30, budget: null, one_shop: false}, fixed: {}, last: null, open: null};
+const CHK_ICO = {ok: I.ok, check: I.q, fail: I.no};
+function kitBody() { const r = KIT.req; return {...r, text: undefined, budget: r.budget || undefined, fixed: KIT.fixed}; }
+function showKit(arg) {
+  if (typeof arg === "string" && arg) { KIT.req.text = arg; KIT.fixed = {}; }
+  const r = KIT.req;
+  const chips = (key, vals, fmt) => `<div class="chips2" data-k="${key}">${vals.map(v => `<button type="button" data-v="${v}" class="${r[key] === v ? "on" : ""}">${fmt(v)}</button>`).join("")}</div>`;
+  render(`<div class="top"><div><h1>Система под объект</h1><div class="tagline">Видеонаблюдение на IP-камерах: подберу комплект и проверю совместимость</div></div></div>
+    <div class="kf">
+      <textarea id="k-text" placeholder="Опишите объект: 8 уличных камер 4 Мп, запись 30 дней, трасса 25 м, бюджет 100 тысяч">${esc(r.text)}</textarea>
+      <div class="kr"><span class="lab">Камер</span><span class="step"><button type="button" id="k-minus">−</button><input id="k-cams" inputmode="numeric" value="${r.cameras}"><button type="button" id="k-plus">+</button></span></div>
+      <div class="kr"><span class="lab">Где</span>${chips("outdoor", [true, false], v => v ? "На улице" : "В помещении")}</div>
+      <div class="kr"><span class="lab">Разрешение</span>${chips("resolution", [2, 4, 5, 8], v => v + " Мп")}</div>
+      <div class="kr"><span class="lab">Архив</span>${chips("days", [7, 14, 30, 60], v => v + " дн.")}</div>
+      <div class="kr"><span class="lab">Трасса до камеры</span><span><input class="num" id="k-trace" inputmode="numeric" value="${r.trace_m}"> м</span></div>
+      <div class="kr"><span class="lab">Бюджет</span><span><input class="num" id="k-budget" inputmode="numeric" placeholder="не важно" value="${r.budget || ""}"> ₽</span></div>
+      <div class="kr"><span class="lab">Магазины</span>${chips("one_shop", [false, true], v => v ? "Всё в одном" : "Самая выгодная корзина")}</div>
+      <button class="btn" id="k-go">Подобрать комплект</button>
+    </div><div id="k-res"></div>`);
+  $$(".chips2").forEach(g => g.onclick = e => { const b = e.target.closest("button"); if (!b) return; haptic("tap");
+    const v = b.dataset.v; r[g.dataset.k] = v === "true" ? true : v === "false" ? false : +v;
+    g.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); });
+  const cams = $("#k-cams");
+  $("#k-minus").onclick = () => { cams.value = Math.max(1, (+cams.value || 1) - 1); };
+  $("#k-plus").onclick = () => { cams.value = Math.min(64, (+cams.value || 0) + 1); };
+  $("#k-text").oninput = e => { r.text = e.target.value; };
+  $("#k-go").onclick = () => kitRun(true);
+  if (KIT.last) drawKit(KIT.last); else if (r.text) kitRun(true);
+}
+function readForm() {
+  const r = KIT.req;
+  r.cameras = Math.max(1, Math.min(64, +$("#k-cams").value || r.cameras));
+  r.trace_m = Math.max(3, Math.min(100, +$("#k-trace").value || r.trace_m));
+  r.budget = +String($("#k-budget").value).replace(/\s/g, "") || null;
+}
+async function kitRun(fromForm) {
+  if (fromForm) readForm();
+  const r = KIT.req, text = r.text.trim();
+  $("#k-res").innerHTML = SKELETON;
+  try {
+    let body = kitBody();
+    if (text && fromForm && text !== KIT.parsedText) {        // фраза — главнее: из неё берём параметры и обновляем форму
+      const parsed = await api("/api/kit", {method: "POST", body: JSON.stringify({text, fixed: KIT.fixed})});
+      Object.assign(r, parsed.request, {text}); delete r.fixed; KIT.parsedText = text;
+      KIT.last = parsed; showKit(); return;
+    }
+    KIT.last = await api("/api/kit", {method: "POST", body: JSON.stringify(body)});
+    drawKit(KIT.last);
+  } catch (e) { $("#k-res").innerHTML = errbox(e, "k-retry"); $("#k-retry").onclick = () => kitRun(false); }
+}
+function drawKit(k) {
+  const s = k.summary, rub2 = v => rub(v);
+  $("#k-res").innerHTML = `<div class="ksum">
+      ${k.understood && k.understood.length ? `<div class="understood"><span class="muted">Понял как</span>${k.understood.map(u => `<span class="tag">${esc(u)}</span>`).join("")}</div>` : ""}
+      <div class="small muted">Итого за комплект</div><div class="tot">${k.items.length ? rub2(k.total) : "—"}</div>
+      <div class="small muted">${k.shops.length ? "Поставщики: " + esc(k.shops.join(", ")) : ""}</div>
+      <div class="kbadges"><span class="pill ok">выполнено ${s.ok}</span>${s.check ? `<span class="pill warn">уточнить ${s.check}</span>` : ""}${s.fail ? `<span class="pill" style="background:color-mix(in srgb,var(--led-bad) 15%,transparent);color:var(--led-bad)">не выполнено ${s.fail}</span>` : ""}</div>
+      ${k.note ? `<p class="small muted" style="margin-top:8px">${esc(k.note)}</p>` : ""}
+    </div>
+    <h2>Комплект</h2>
+    ${k.items.map(l => `<div class="kline"><div class="rl">${esc(l.role_ru)}</div>
+        <button style="text-align:left" data-id="${l.id}"><div class="nm">${esc(l.title)}</div></button>
+        <div class="pr"><span>${l.qty} ${esc(l.unit)} × ${rub2(l.unit_price)} · ${esc(l.supplier)}</span><b>${rub2(l.sum)}</b></div>
+        ${l.alternatives.length ? `<button class="btn sec sm" style="margin-top:8px" data-alt="${l.role}">${KIT.open === l.role ? "Скрыть замены" : "Заменить"}</button>` : ""}
+        ${KIT.open === l.role ? `<div class="kalts">${l.alternatives.map(a => `<button data-pick="${l.role}:${a.id}"><span>${esc(a.title)}</span><b>${rub2(a.price)}</b></button>`).join("")}</div>` : ""}
+      </div>`).join("")}
+    <h2>Проверки совместимости</h2>
+    <div class="list" style="padding:2px 14px">${k.checks.map(c => `<div class="kchk"><span>${CHK_ICO[c.status]}</span><span><b>${esc(c.name)}</b>${esc(c.detail)}</span></div>`).join("")}</div>
+    <p class="small muted">Поток камер, потребление по PoE и объём архива — расчёт по типовым значениям, если у товара они не указаны. Неизвестное не засчитывается как выполненное.</p>
+    ${k.items.length ? `<div class="kact"><button class="btn" id="k-send">Смета в Telegram</button><button class="btn sec" id="k-xlsx">Скачать Excel</button></div>` : ""}`;
+  $$("#k-res [data-id]").forEach(b => b.onclick = () => go("product", +b.dataset.id));
+  $$("#k-res [data-alt]").forEach(b => b.onclick = () => { haptic("tap"); KIT.open = KIT.open === b.dataset.alt ? null : b.dataset.alt; drawKit(k); });
+  $$("#k-res [data-pick]").forEach(b => b.onclick = () => { haptic("tap"); const [role, id] = b.dataset.pick.split(":");
+    KIT.fixed[role] = +id; KIT.open = null; kitRun(false); });
+  const send = $("#k-send");
+  if (send) send.onclick = async () => {
+    try { await api("/api/me/kit/send", {method: "POST", body: JSON.stringify(kitBody())}); toast("Смета придёт в чат с ботом в течение минуты"); }
+    catch (e) { toast(e.message, "error"); } };
+  const xl = $("#k-xlsx");
+  if (xl) xl.onclick = async () => {
+    const q = btoa(unescape(encodeURIComponent(JSON.stringify(kitBody())))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+    const url = (API || location.origin) + "/api/kit/xlsx?q=" + q;
+    if (inTg && tg.downloadFile) { try { tg.downloadFile({url, file_name: `smeta_${KIT.req.cameras}cam.xlsx`}); return; } catch (e) {} }
+    try {
+      const r = await fetch(url); const blob = await r.blob();
+      const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `smeta_${KIT.req.cameras}cam.xlsx`;
+      document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    } catch (e) { toast("Не удалось скачать — отправьте смету в Telegram", "error"); }
+  };
+}
+
 // ---------------------------------------------------------------- старт
 (async function start() {
   await loadApiBase();
@@ -808,6 +933,7 @@ async function showSubs() {
   const view = u.get("view");
   refreshBadge();
   if (view === "compare" || view === "subs") return go(view, null, false);
+  if (view === "kit") return go("kit", u.get("q") || "", false);
   if (pid && view === "analogs") { current = {view: "product", arg: pid}; return go("analogs", pid); }
   if (pid) return go("product", pid, false);
   go("search", u.get("q") || "", false);

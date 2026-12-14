@@ -340,3 +340,87 @@ def search_photo(image: UploadFile = File(...), k: int = Form(10)):
     return {**base, "matched_by": "none", "query": "", "mode": "hybrid", "timings_ms": {}, "hits": [],
             "understood": {"category": None, "category_ru": None, "constraints": [], "expansions": [],
                            "exact_sku": False, "out_of_domain": True}}
+
+
+# ------------------------------------------------------------------ система под объект (комплект видеонаблюдения)
+
+class KitBody(BaseModel):
+    text: str | None = Field(None, max_length=300)
+    cameras: int | None = Field(None, ge=1, le=64)
+    outdoor: bool | None = None
+    resolution: float | None = Field(None, ge=1, le=12)
+    days: int | None = Field(None, ge=1, le=365)
+    trace_m: float | None = Field(None, ge=3, le=100)
+    budget: float | None = Field(None, gt=0)
+    one_shop: bool | None = None
+    fixed: dict[str, int] | None = None
+
+
+def _kit_request(body: KitBody):
+    from .kits import KitRequest, parse_kit
+    req, understood = parse_kit(body.text) if body.text else (KitRequest(), [])
+    for f in ("cameras", "outdoor", "resolution", "days", "trace_m", "budget", "one_shop"):
+        v = getattr(body, f)
+        if v is not None:
+            setattr(req, f, v)
+    req.fixed = {k: int(v) for k, v in (body.fixed or {}).items() if k in ("camera", "nvr", "switch", "hdd", "cable")}
+    return req.clean(), understood
+
+
+def _build(body: KitBody) -> dict:
+    from .kits import build_kit
+    req, understood = _kit_request(body)
+    t = time.perf_counter()
+    with _lock:
+        st = _init()
+        kit = build_kit(st["items"], req)
+    kit["understood"] = understood
+    kit["took_ms"] = round((time.perf_counter() - t) * 1000)
+    return kit
+
+
+@router.post("/api/kit")
+def kit(body: KitBody):
+    """Подбор системы видеонаблюдения под объект: комплект, проверки совместимости, корзина по магазинам."""
+    return _build(body)
+
+
+def _xlsx_response(kit: dict):
+    from fastapi.responses import Response
+    from .kit_export import kit_xlsx
+    name = f"smeta_{kit['request']['cameras']}cam.xlsx"
+    return Response(kit_xlsx(kit), media_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+                    headers={"Content-Disposition": f'attachment; filename="{name}"'})
+
+
+@router.post("/api/kit/xlsx")
+def kit_xlsx_post(body: KitBody):
+    return _xlsx_response(_build(body))
+
+
+@router.get("/api/kit/xlsx")
+def kit_xlsx_get(q: str):
+    """Тот же файл по ссылке (для Telegram.WebApp.downloadFile): q — параметры комплекта в JSON (base64url)."""
+    import base64
+    import json
+    try:
+        data = json.loads(base64.urlsafe_b64decode(q + "=" * (-len(q) % 4)).decode("utf-8"))
+        body = KitBody(**data)
+    except Exception:      # noqa: BLE001
+        raise HTTPException(400, "неверные параметры комплекта") from None
+    return _xlsx_response(_build(body))
+
+
+@router.post("/api/me/kit/send")
+def kit_send(body: KitBody, user: TgUser = Depends(current_user)):
+    """Смета в чат: бот пришлёт пользователю файл Excel с пояснением."""
+    from .kit_export import kit_title
+    kit = _build(body)
+    s = kit["summary"]
+    text = (f"Смета: {kit_title(kit)}\nИтого {kit['total']:,.0f} ₽ · поставщики: {', '.join(kit['shops'])}\n"
+            f"Проверки: ✓ {s['ok']}  ? {s['check']}  ✗ {s['fail']}").replace(",", " ")
+    with _lock:
+        st = _init()
+        nid = store.queue_kit(st["conn"], user.id, kit["request"], text)
+        st["conn"].commit()
+    return {"ok": True, "id": nid}

@@ -29,3 +29,6 @@ faster-whisper==1.1.0     # Whisper small int8 (~480 МБ, скачиваетс�
 av==13.1.0                # декодер аудио для faster-whisper 1.1 (av 14+ несовместим)
 rapidocr-onnxruntime==1.4.4
 python-multipart==0.0.20  # загрузка файлов в FastAPI
+
+# Смета комплекта в Excel
+openpyxl==3.1.5

@@ -515,7 +515,8 @@ def _nvr(col: _Collector) -> None:
 #                               DM — BarraCuda (ПК, 3.5"), LM — BarraCuda Mobile (2.5"), VN — IronWolf (NAS)
 #   WD <ёмкость><серия>: PURZ/PURX/PURP — Purple (видеонаблюдение), EZEX/EZAZ/EZAX/EZZX/EARZ/EARX — Blue (ПК)
 _SEAGATE_RE = re.compile(r"(?<![A-Z0-9])ST\d{3,5}(VX|VE|VM|DM|LM|VN)\d{3}", re.IGNORECASE)
-_WD_RE = re.compile(r"(?<![A-Z0-9])WD\d{2,3}(PUR[XZP]|EZEX|EZAZ|EZAX|EZZX|EARZ|EARX)", re.IGNORECASE)
+# WD: PUR* — Purple (видеонаблюдение); EZ*/EAR* — Blue, FZ* — Black (ПК)
+_WD_RE = re.compile(r"(?<![A-Z0-9])WD\d{2,3}(PUR[XZP]|EZEX|EZAZ|EZAX|EZZX|EARZ|EARX|FZWX|FZBX|FZEX)", re.IGNORECASE)
 _SEAGATE_SERIES = {"VX": (True, "3.5"), "VE": (True, "3.5"), "VM": (True, "3.5"), "DM": (False, "3.5"),
                    "LM": (False, "2.5"), "VN": (None, "3.5")}
 
@@ -536,7 +537,7 @@ def _hdd_model_codes(col: _Collector) -> None:
     if m:
         col.add("surveillance_class", m.group(1).upper().startswith("PUR"), m.start(), m.end(), CONF_IMPLIED)
         col.add("disk_form", "3.5", m.start(), m.end(), CONF_IMPLIED)
-    m = re.search(r"(?<![\w])(barracuda|wd\s+blue|ironwolf)(?![\w])", t, re.IGNORECASE)
+    m = re.search(r"(?<![\w])(barracuda|wd\s+blue|wd\s+black|ironwolf)(?![\w])", t, re.IGNORECASE)
     if m and not col.has("surveillance_class"):
         col.add("surveillance_class", False, m.start(), m.end(), CONF_PATTERN)
 

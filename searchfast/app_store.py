@@ -138,9 +138,16 @@ def scan_subscriptions(conn, items: dict[int, Item] | None = None) -> int:
 
 
 def pending_notifications(conn, limit: int = 50) -> list[dict]:
-    rows = conn.execute("""SELECT id, user_id, product_id, text FROM notification WHERE sent_at IS NULL
+    rows = conn.execute("""SELECT id, user_id, product_id, text, payload FROM notification WHERE sent_at IS NULL
                            ORDER BY id LIMIT %s""", (limit,)).fetchall()
-    return [{"id": i, "user_id": u, "product_id": p, "text": t} for i, u, p, t in rows]
+    return [{"id": i, "user_id": u, "product_id": p, "text": t, "payload": pl} for i, u, p, t, pl in rows]
+
+
+def queue_kit(conn, uid: int, request: dict, text: str) -> int:
+    """Смета комплекта в очередь бота: бот пришлёт её пользователю файлом Excel."""
+    from psycopg.types.json import Jsonb
+    return conn.execute("""INSERT INTO notification (subscription_id, user_id, product_id, text, payload)
+                           VALUES (NULL, %s, 0, %s, %s) RETURNING id""", (uid, text, Jsonb({"kit": request}))).fetchone()[0]
 
 
 def mark_sent(conn, nid: int) -> None:

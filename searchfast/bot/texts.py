@@ -175,3 +175,35 @@ def photo_head(d: dict) -> str:
     return (f"На фото, похоже, {escape(v.get('label', 'не оборудование'))}. Такого в каталоге нет.\n"
             "Пришлите фото коммутатора, камеры, регистратора, диска, SFP-модуля или кабеля — "
             "лучше вместе с наклейкой, где указана модель.")
+
+
+# Запрос на подбор системы: «собери видеонаблюдение на 8 камер», «смета на 4 камеры в офис», «комплект…»
+KIT_INTENT = r"(?i)(собер|комплект|смет|систем\w* видеонаблюд|видеонаблюдени\w* на \d|под объект)[^\n]{0,200}камер|\d+\s*(?:уличн\w*|ip\s*)?камер[^\n]{0,80}(архив|запис|дн|сут|бюджет)"
+KIT_HELP = ("Опишите объект одной фразой — я соберу систему видеонаблюдения и пришлю смету:\n"
+            "<code>/kit 8 уличных камер 4 Мп, запись 30 дней, трасса 25 м, бюджет 100 тысяч</code>\n\n"
+            "Подберу камеры, регистратор, диски, PoE-коммутатор и кабель у поставщиков Крыма и проверю, "
+            "что всё совместимо: каналы, поток, объём архива, бюджет PoE, медь в кабеле.")
+_ICON = {"ok": "✅", "check": "❓", "fail": "⛔"}
+
+
+def kit(k: dict) -> str:
+    from ..kit_export import kit_title
+    out = [f"<b>{escape(kit_title(k))}</b>"]
+    if k.get("understood"):
+        out.append("Понял: " + escape(", ".join(k["understood"])))
+    if not k["items"]:
+        out.append("\nСобрать комплект не получилось.")
+    for l in k["items"]:
+        out.append(f"• {escape(l['role_ru'])}: {escape(l['title'][:70])}\n   {l['qty']} {escape(l.get('unit', 'шт'))} × "
+                   f"{price(l['unit_price'])} = <b>{price(l['sum'])}</b> · {escape(l['supplier'])}")
+    if k["items"]:
+        out.append(f"\n<b>Итого: {price(k['total'])}</b> · магазинов: {len(k['shops'])}")
+    if k.get("note"):
+        out.append(escape(k["note"]))
+    out.append("\n<b>Проверки</b>")
+    for c in k["checks"]:
+        out.append(f"{_ICON[c['status']]} {escape(c['name'])}: {escape(c['detail'])}")
+    s = k["summary"]
+    out.append(f"\nВыполнено {s['ok']}, уточнить {s['check']}, не выполнено {s['fail']}. Потоки и потребление — "
+               "типовые оценки, где у товара не указано.")
+    return "\n".join(out)

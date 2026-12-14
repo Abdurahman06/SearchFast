@@ -35,7 +35,7 @@ CREATE TABLE IF NOT EXISTS subscription (
 -- Уведомления к отправке; бот забирает их через API и подтверждает доставку
 CREATE TABLE IF NOT EXISTS notification (
     id              bigserial PRIMARY KEY,
-    subscription_id bigint NOT NULL REFERENCES subscription (id) ON DELETE CASCADE,
+    subscription_id bigint REFERENCES subscription (id) ON DELETE CASCADE,
     user_id         bigint NOT NULL,
     product_id      bigint NOT NULL,
     text            text NOT NULL,
@@ -43,3 +43,7 @@ CREATE TABLE IF NOT EXISTS notification (
     sent_at         timestamptz
 );
 CREATE INDEX IF NOT EXISTS notification_pending_idx ON notification (created_at) WHERE sent_at IS NULL;
+
+-- Данные уведомления, кроме текста (например, параметры комплекта: бот присылает смету файлом)
+ALTER TABLE notification ADD COLUMN IF NOT EXISTS payload jsonb;
+ALTER TABLE notification ALTER COLUMN subscription_id DROP NOT NULL;
